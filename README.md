@@ -50,6 +50,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t3.js` | スマホ3機種を想定した実際のタップ操作 |
 | `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
+| `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
 | `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全50体のデータと文字切れ |
 | `node sim.js '{}' 30` | 自動プレイでの難度確認 |

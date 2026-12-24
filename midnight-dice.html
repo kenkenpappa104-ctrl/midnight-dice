@@ -1521,10 +1521,11 @@ const flash=()=>S.fx&&el('<div class="flash"></div>',fx,230);
 const wipe=async f=>{const w=$('#wipe');w.className='a';w.style.pointerEvents='auto';sfx('wipe');$$('i',w).forEach((n,i)=>n.style.animationDelay=i*.03+'s');await new Promise(r=>setTimeout(r,440));f();w.className='b';await new Promise(r=>setTimeout(r,300));w.style.pointerEvents='';setTimeout(()=>{if(w.className==='b')w.className=''},200)};
 let locked=0;const cutin=async(id,t)=>{locked++;el(`<div class="cut"><div class="st"></div>${id>=0?art(id,'',1):''}<b>${t}</b></div>`,fx,860);sfx('weak');await sleep(700);locked--};
 const showDie=async n=>{locked++;sfx('roll');const d=el(`<div class="bigd">${die(d6())}</div>`,fx);for(let i=0;i<5;i++){await sleep(70);d.innerHTML=die(d6())}d.innerHTML=die(n);sfx('land');await sleep(480);d.remove();locked--};
-let res_=null;
-const ask=(h,o,cl='')=>new Promise(r=>{modal.innerHTML=`<div class="ov ${cl}">${h}${o.map((b,i)=>b?`<button class="btn ${b.c||''}" data-a="ans" data-v="${i}" ${b.off?'disabled':''}>${b.t}${b.s?`<small>${b.s}</small>`:''}</button>`:'').join('')}</div>`;modal.classList.add('on');res_=r});
-ACT.ans=v=>{const r=res_;if(!r)return;res_=null;modal.classList.remove('on');modal.innerHTML='';r(+v)};
-const say=async(who,lines,ttl)=>{let n=0;for(const t of lines){n++;await new Promise(r=>{modal.innerHTML=`<div class="ov dlg ${ttl?'tal':''}" data-a="ans" data-v="0">${ttl?`<div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div>`:''}<div class="who">${who<0?NAVI:art(who)}</div><div class="nmw">${who<0?'ダイス卿':SP[who].n}</div><div class="box">${t}${ttl?`<i class="pgn">${n}/${lines.length}</i>`:''}</div></div>`;modal.classList.add('on');res_=r})}};
+let res_=null,keep_=false;
+const ask=(h,o,cl='')=>new Promise(r=>{keep_=false;modal.innerHTML=`<div class="ov ${cl}">${h}${o.map((b,i)=>b?`<button class="btn ${b.c||''}" data-a="ans" data-v="${i}" ${b.off?'disabled':''}>${b.t}${b.s?`<small>${b.s}</small>`:''}</button>`:'').join('')}</div>`;modal.classList.add('on');res_=r});
+ACT.ans=v=>{const r=res_;if(!r)return;res_=null;if(keep_)return r(+v);modal.classList.remove('on');modal.innerHTML='';r(+v)};
+// 会話：台詞だけを入れ替え、画面は作り直さない（作り直すとチラつく）
+const say=async(who,lines,ttl)=>{let n=0;for(const t of lines){n++;const h=`${t}${ttl?`<i class="pgn">${n}/${lines.length}</i>`:''}`;await new Promise(r=>{if(n>1&&$('.dlg .box',modal))$('.box',modal).innerHTML=h;else{modal.innerHTML=`<div class="ov dlg ${ttl?'tal':''}" data-a="ans" data-v="0">${ttl?`<div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div>`:''}<div class="who">${who<0?NAVI:art(who)}</div><div class="nmw">${who<0?'ダイス卿':SP[who].n}</div><div class="box">${h}</div></div>`;modal.classList.add('on')}keep_=n<lines.length;res_=r})}};
 const tut=async(k,lines)=>{if(S.tut[k])return;S.tut[k]=1;save();await say(-1,lines)};
 const note=(t,h,btn='次へ')=>ask(`<div class="mt">${rs(t)}</div><div class="pane">${h}</div>`,[{t:btn,c:'r'}]);
 const trophies=()=>{for(const t of TRO)if(!S.tro[t[0]]&&t[3](S.st)){S.tro[t[0]]=1;S.coin+=t[4];setTimeout(()=>{toast(`実績「${t[1]}」 +${t[4]}枚`);sfx('get')},300)}save()};
