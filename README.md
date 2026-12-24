@@ -6,6 +6,8 @@
 
 記録は、遊んだスマホのブラウザに保存されます。
 
+**ホーム画面に追加**すると、アプリのように全画面で開き、電波がなくても遊べます。やり方は、ゲームの「設定」→「ホーム画面に追加」で見られます。
+
 すごろく、キャラクターの収集と育成、カードバトルを組み合わせた、スマホ向けのゲームです。
 完成品は `midnight-dice.html` の1ファイルだけで、ブラウザで開くと遊べます。
 
@@ -19,6 +21,8 @@
 | `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（全200話） |
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
+| `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
+| `game/icon.py`、`icons/` | アプリのアイコン |
 | `game/img/` | 元の絵（jpg）と、切り抜いた絵（webp） |
 | `game/cut.py`、`game/addfix.py` | 絵の切り抜きと手直し |
 | `docs/` | 絵の指示文 |
@@ -46,6 +50,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t3.js` | スマホ3機種を想定した実際のタップ操作 |
 | `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
+| `node pwa_t.js` | インストール、電波なしでの起動、更新 |
 | `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全50体のデータと文字切れ |
 | `node sim.js '{}' 30` | 自動プレイでの難度確認 |
 

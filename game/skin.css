@@ -164,3 +164,4 @@ body,html{color:#f3ead6}
 .dlg .pgn{position:absolute;right:16px;bottom:8px;font:400 13px/1 var(--num);color:#7a5a2c}
 
 .dlg.tal{background:linear-gradient(#0a0a14aa,#0a070c66 45%,#0a070cd9),var(--city) 24% 100%/auto 100% #0d0b10}.dlg.tal .who{width:78%;max-width:330px;margin-left:auto!important;filter:drop-shadow(0 10px 16px #000)}
+.ov.g2>.btn.wd{grid-column:1/-1}
