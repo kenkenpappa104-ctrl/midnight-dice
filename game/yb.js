@@ -7,7 +7,7 @@ async function one(b,n,w,h){
   const E=(f,a)=>g.evaluate(f,a),W=t=>g.waitForTimeout(t);let c=0;
   const shot=async(t=350)=>{await W(t);c++;await g.screenshot({path:'yb'+n+c+'.png'})};
   // 全200話を枠に入れて、はみ出しと文字数を調べる
-  ok('全200話が箱に収まる',true,JSON.stringify(await E(async()=>{const bad=[];let k=0;S.intro=1;for(let id=0;id<50;id++)for(let i=0;i<4;i++){const T=tale(id,i);k++;for(const l of T.l){say(id,[l],[TN[i],T.t]);const x=$('.box',modal).getBoundingClientRect(),o=$('.ov',modal),t=$('.tlt',modal).getBoundingClientRect();if(o.scrollHeight>o.clientHeight+1||x.right>innerWidth||x.top<innerHeight*.35||t.right>innerWidth)bad.push([id,i,Math.round(x.height)]);ACT.ans(0)}}return{k,bad}})));
+  ok('全204話が箱に収まる',true,JSON.stringify(await E(async()=>{const bad=[];let k=0;S.intro=1;for(let id=0;id<SP.length;id++)for(let i=0;i<4;i++){const T=tale(id,i);k++;for(const l of T.l){say(id,[l],[TN[i],T.t]);const x=$('.box',modal).getBoundingClientRect(),o=$('.ov',modal),t=$('.tlt',modal).getBoundingClientRect();if(o.scrollHeight>o.clientHeight+1||x.right>innerWidth||x.top<innerHeight*.35||t.right>innerWidth)bad.push([id,i,Math.round(x.height)]);ACT.ans(0)}}return{k,bad}})));
   await E(()=>{for(const t of TRO)S.tro[t[0]]=1;S.coin=100;gain(19,5);S.party=[0,4,19];save();ACT.noct(19)});
   ok('Lv5では開かない',await E(()=>$$('.tls button:not(:disabled)').length===0&&!talkOK(19)));
   await E(()=>{S.own[19].lv=28;ACT.noct(19)});await shot();

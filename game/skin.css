@@ -165,3 +165,13 @@ body,html{color:#f3ead6}
 
 .dlg.tal{background:linear-gradient(#0a0a14aa,#0a070c66 45%,#0a070cd9),var(--city) 24% 100%/auto 100% #0d0b10}.dlg.tal .who{width:78%;max-width:330px;margin-left:auto!important;filter:drop-shadow(0 10px 16px #000)}
 .ov.g2>.btn.wd{grid-column:1/-1}
+/* 外伝と掛け合い */
+.dlg.scn{background:linear-gradient(#0a0a1499,#0a070c55 45%,#0a070cd9),var(--city) 24% 100%/auto 100% #0d0b10}
+.cast{position:relative;height:min(56vh,430px);margin:auto 0 -26px!important}.cast>div{position:absolute;bottom:0;width:68%;filter:brightness(.42) saturate(.7);transform:scale(.9);transform-origin:50% 100%;transition:transform .18s var(--ease)}
+.cast>div.on{filter:drop-shadow(0 8px 14px #000);transform:scale(1.12);z-index:3}
+.scn .box{z-index:5}.scn .nmw{z-index:6}.scn .tlt{right:92px;padding-right:10px;font-size:min(24px,6vw)}.stg.sd .nxt{top:auto;bottom:0}.scn .box{height:154px}.box.nar{text-align:center;font-family:var(--disp)}
+.skp{position:absolute;right:14px;top:calc(18px + env(safe-area-inset-top));min-height:44px;padding:0 16px;font:400 15px/1 var(--disp);color:#fbf0d8;background:#120c10cc;box-shadow:0 0 0 1.5px #c9a25a;z-index:6}
+.dxt.stt{grid-template-columns:1fr 1fr;margin-bottom:12px}.stt button{position:relative}.stt em{position:absolute;right:8px;top:6px;font:400 13px/1 var(--disp);background:#a3202f;color:#fbf0d8;padding:4px 7px}
+.stg.sd{min-height:190px}.stg.sd svg{width:150px}.stg.sd .grd{right:112px}.stg.sd .slh{filter:brightness(0) opacity(.75)}.ptr{display:flex;gap:6px;margin-top:10px}.ptr i{width:50px;height:50px;overflow:hidden;background:var(--e);box-shadow:0 0 0 1.5px #0b0706,0 0 0 3px #c9a25a}.stg.sd .ptr svg{position:static;width:100%;filter:none}
+.ptl{display:flex;gap:8px;margin:10px 0;font-size:12.5px;line-height:1.5;text-align:center}.ptl>div{flex:1;background:#1b1416;color:#f6ecd8;padding:4px 2px 6px}.ptl b{display:block}
+.hand .gc.th{filter:brightness(.62)}.hand .gc.th::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(32deg,#0000 47%,#d8ffe8 48% 50%,#0000 51%),linear-gradient(-28deg,#0000 40%,#d8ffe8 41% 43%,#0000 44%),linear-gradient(-34deg,#0000 62%,#bfeed4 63% 65%,#0000 66%)}

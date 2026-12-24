@@ -1,0 +1,83 @@
+// 外伝の試験：開放、一覧、会話、固定編成、中断と再開、操り糸、踏破と報酬、敗北
+const {chromium}=require('playwright');
+const run=async(b,n,w,h)=>{
+  const g=await b.newPage({viewport:{width:w,height:h}});
+  const W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a);
+  let c=0;
+  g.on('pageerror',e=>console.log('ERR',n,e.message.slice(0,200)));
+  const ok=(t,v,x='')=>console.log(v?'OK':'NG',n,t,v?'':x);
+  const shot=async(t=450)=>{await W(t);c++;await g.screenshot({path:'sd'+n+c+'.png'})};
+  const seen=[];
+  const talk=async first=>{
+    for(let k=0;k<20;k++){
+      const s=await E(()=>{
+        const o=$('.scn',modal);if(!o)return null;
+        const x=$('.box',modal),r=x.getBoundingClientRect(),m=$('.cast .on',modal);
+        return{t:x.textContent,over:x.scrollHeight>x.clientHeight+1||r.bottom>innerHeight||r.top<0,on:m?+m.dataset.w:null,n:$('.nmw',modal).textContent};
+      });
+      if(!s)return k;
+      seen.push(s);if(k===first)await shot(300);
+      await g.mouse.click(w/2,h-60);await W(60);
+    }
+    return 99;
+  };
+  try{
+    await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
+    ok('はじめは開いていない',await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.sd=undefined;save();S=norm(JSON.parse(localStorage.getItem(KEY)));hub();ACT.stages();return !$('.stt')&&!sdNew()&&typeof S.sd==='object'}));
+    await E(()=>{S.clear=1;S.own[41]=N(3);S.own[0].lv=9;S.tro.g1=0;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};save();hub()});
+    ok('アジトに印',await E(()=>/外伝あり/.test(scr.innerText)));
+    await g.click('[data-a=stages]');await W(300);await shot();
+    await g.click('.stt button:nth-child(2)');await shot();
+    ok('一覧と姿かくし',await E(()=>!!$('.stg.sd .slh')&&/編成固定/.test(scr.innerText)));
+    await g.click('.stg.sd');await shot();
+    ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));
+    await g.click('#modal .btn.r');await W(1100);
+    const n0=await talk(2);ok('始まりの会話9つ',n0===9,n0);
+    ok('三人の固定編成',await E(()=>PT().join()==='41,48,46'&&deck().filter(k=>k.o>=0).length===15&&S.party.join()==='0,4,8'&&S.own[41].lv===3&&S.run.hp===maxHP()));
+    await shot(200);
+    const mx=await E(()=>maxHP());
+    await E(()=>wipe(hub));await W(900);
+    ok('アジトでは自分の編成',await E(m=>PT().join()==='0,4,8'&&maxHP()!==m&&/つづき/.test(scr.innerText),mx));
+    await E(()=>{S.coin=1000;ACT.train(41)});ok('自分の仲間は特訓できる',await E(()=>S.own[41].lv===4));
+    await E(()=>save());await g.reload();await W(300);
+    await E(()=>{hub();ACT.stages()});await W(200);
+    ok('再開ボタン',await E(()=>/つづきから：ほどけない人形館/.test(scr.innerText)));
+    ok('引き継ぎコード',await E(()=>{const d=dec(enc());return !!d&&d.run.st==='s0'&&!!d.sd}));
+    await g.click('[data-a=resume]');await W(1000);
+    ok('再開しても三人',await E(m=>PT().join()==='41,48,46'&&maxHP()===m,mx));
+    await E(()=>{const r=S.run;r.pos=r.ns.length-1;r.hp=maxHP();window.P=settle();return 1});await W(500);await shot(200);
+    await g.mouse.click(w/2,h-60);await W(1500);await shot(1500);
+    ok('糸で1枚縛られる',await E(()=>B.h.filter(k=>k.th).length===1&&!!$('.gc.th')));
+    ok('縛られた札は使えない',await E(async()=>{const i=B.h.findIndex(k=>k.th),e=B.en,z=B.h.length;await playC(i);return B.h.length===z&&B.en===e}));
+    ok('弱点で切れる',await E(async()=>{B.en=9;const k=B.h.find(q=>!q.th);k.s='c1';await playC(B.h.indexOf(k));return B.h.every(q=>!q.th)}));
+    await E(()=>{S.run.hp=maxHP();B.es[0].hp=Math.floor(B.es[0].max*.4);B.ask=1;ACT.endt();return 1});await W(4200);
+    ok('後半は2枚',await E(()=>!!B&&B.es[0].ph===1&&B.h.filter(k=>k.th).length===2),await E(()=>JSON.stringify(B&&[B.es[0].ph,B.h.map(k=>k.th),B.turn])));
+    await shot(200);
+    const own=await E(()=>[S.own[0].xp+S.own[0].lv*1000,S.coin]);
+    await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});await W(900);await shot(200);
+    await g.click('#modal .btn.r');await W(900);
+    const n1=await talk(6);ok('終わりの会話10',n1===10,n1);
+    ok('台詞がすべて箱に収まる',seen.length===19&&seen.every(s=>!s.over),JSON.stringify(seen.filter(s=>s.over)));
+    const NM={41:'ゼンマイ姫',48:'ウツロ鎧',46:'イトマキ',50:'マリエッタ'};
+    ok('話し手の表示',seen.every(s=>s.on==null||s.n===NM[s.on]));
+    await shot(500);
+    ok('マリエッタが仲間入り',await E(()=>!!S.own[50]&&S.dex[50]===2&&S.sd.s0===1&&!S.run&&/仲間になった/.test(modal.innerText)));
+    ok('経験値は自分の編成へ',await E(o=>S.own[0].xp+S.own[0].lv*1000>o[0]&&S.coin>o[1]+500,own));
+    await g.click('#modal .btn.r');await W(1300);
+    ok('アジトへ戻り実績',await E(()=>mode==='hub'&&!!$('.menu')&&S.tro.g1===1));
+    await E(()=>{S.own[50].lv=28;ACT.noct(50)});await shot(300);
+    await E(()=>{ACT.dexi(50);return 1});await shot(300);await E(()=>ACT.ans(1));
+    await E(()=>{stT=1;ACT.stages()});await shot(300);
+    await g.click('.stg.sd');await W(200);
+    ok('読み返しボタン',await E(()=>$$('#modal .btn').length)===3);
+    await g.click('#modal .btn.k');await W(200);await g.click('.skp');await W(100);await g.click('.skp');await W(100);
+    ok('とばせる',await E(()=>!modal.classList.contains('on')&&!keep_));
+    await E(async()=>{newRun('s0');await wipe(board);S.run.pos=S.run.ns.length-1;lose();return 1});await W(400);
+    ok('敗北の助言',await E(()=>/操り糸/.test(modal.innerText)&&/ほどけない人形館/.test(modal.innerText)));await shot(200);
+    await E(()=>ACT.ans(1));await W(1000);
+    ok('すぐ再挑戦',await E(()=>!!S.run&&S.run.st==='s0'&&PT().length===3&&S.run.hp===maxHP()));
+    ok('ふつうの夜は元どおり',await E(async()=>{await wipe(hub);newRun(0);await wipe(board);return PT().join()==='0,4,8'&&S.run.hp===maxHP()&&!sideS()}));
+    ok('もう一度踏破で共鳴',await E(()=>{const p=S.own[50].plus;gain(50,1);return S.own[50].plus===p+1}));
+  }catch(e){console.log('NG',n,'停止',e.message.slice(0,300))}
+};
+(async()=>{const b=await chromium.launch();await Promise.all([run(b,'s',320,568),run(b,'m',412,892)]);await b.close()})();
