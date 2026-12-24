@@ -1,0 +1,38 @@
+const {chromium}=require('playwright');
+async function one(b,n,w,h){
+  const g=await b.newPage({viewport:{width:w,height:h}});
+  const ok=(x,v,z='')=>console.log(n,v?'OK':'NG',x,z);
+  g.on('pageerror',e=>console.log('ERR',e.message));
+  await g.goto('file://'+__dirname+'/../midnight-dice.html');await g.waitForTimeout(500);
+  let c=0;const E=f=>g.evaluate(f),W=t=>g.waitForTimeout(t);
+  const shot=async(t=300)=>{await W(t);c++;await g.screenshot({path:'bx'+n+c+'.png'})};
+  const close=()=>E(()=>{modal.classList.remove('on');modal.innerHTML=''});
+  await E(()=>{S.intro=1;for(const k of['b','bt','bs','n','tw','cn'])S.tut[k]=1;for(const t of TRO)S.tro[t[0]]=1;S.clear=3;S.coin=2000;for(const i of[2,6,14,21,29,33,40,44,8,11,12,17])gain(i,9);S.party=[2,21,14];save();ACT.gacha()});
+  await W(200);const n0=await E(()=>S.coin);
+  await g.locator('[data-a=pull][data-v="5"]').click();await W(3300);await shot();
+  ok('5体召喚の支払い',await E(()=>S.coin)===n0-550,await E(()=>S.coin));
+  ok('5枚の結果に★3以上',await E(()=>$$('.g5c').length===5&&$$('.g5c').some(c=>+c.querySelector('.nc').dataset.v>=0&&SP[c.querySelector('.nc').dataset.v].r>2)));
+  await g.locator('#modal > .ov > .btn').nth(1).click();
+  await E(()=>ACT.dex());await g.locator('[data-a=dxf][data-v="4"]').click();
+  ok('図鑑の絞り込み',await E(()=>$$('.grid .nc').length===10));await shot();
+  await E(()=>{const i=SP.find(s=>s.r===3&&S.dex[s.id]!==2).id;S.dex[i]=0;ACT.dexi(i)});await shot(500);await g.locator('#modal .btn').last().click();
+  ok('会いかたが全員にある',await E(()=>SP.every(p=>p.id===30||where(p.id))));
+  ok('合体の候補が正しい',await E(()=>recipes().every(q=>fuseRes(q.a,q.b)===q.f&&!S.own[q.f]&&q.a!==q.b)));
+  await E(()=>ACT.fuse());await g.locator('[data-a=rcp]').first().click();
+  ok('候補を押すと2体が入る',await E(()=>fz.length===2&&!!$('[data-a=dofuse]')));
+  await E(()=>hub());await W(700);await g.mouse.click(w*.78,h*.3);await shot(250);
+  ok('つつくと話す',await E(()=>/「/.test($('.navi p').textContent)));
+  await E(()=>{newRun(1);board()});await W(300);ok('最初は戻るボタンなし',await E(()=>!$('.here')));
+  await E(()=>{$('.bview').scrollTop=100});await shot();ok('見回すと出る',await E(()=>!!$('.here')));
+  await g.locator('.here').click();await W(1500);ok('押すと戻って消える',await E(()=>!$('.here')));
+  await E(()=>{fight(0)});await W(3500);
+  await E(()=>{B.en=9;B.es.forEach(e=>{e.hp=e.max=999});B.h[0]={s:'p2',pip:3,o:14,m:1.3,k:'x'};B.busy=0;upd();playC(0)});await shot(900);
+  await W(600);
+  await E(()=>{S.run.hp=1;B.bl=0;B.es.forEach(e=>{e.a=99;e.it={k:'at',m:1,h:1}});B.ask=1;ACT.endt()});await W(2200);await shot();
+  ok('敗北の見立て',await E(()=>modal.innerText.includes('見立て')));
+  await g.locator('#modal .btn').nth(1).click();await W(1500);
+  ok('同じ夜へ再挑戦',await E(()=>!!S.run&&S.run.st===1&&S.run.pos===0&&S.run.hp===maxHP()&&!busy&&!B&&!!$('.roll')));
+  const q=await g.locator('.roll').boundingBox();await g.mouse.click(q.x+q.width/2,q.y+q.height/2);await W(3500);ok('再挑戦後に動ける',await E(()=>S.run.pos>0));
+  await close();await E(()=>{shop()});await shot(500);await close();await E(()=>{ACT.opt()});await shot(500);
+}
+(async()=>{const b=await chromium.launch();await Promise.all([one(b,'s',360,640),one(b,'m',412,892)]);await b.close()})();

@@ -1,0 +1,13 @@
+# 作り直せるもの・確認用の出力
+game/b0_img.js
+game/*.png
+game/*.txt
+game/tmpart/
+__pycache__/
+node_modules/
+# 切り抜き用モデル
+*.onnx
+# 秘密情報
+.env*
+*.pem
+*.key

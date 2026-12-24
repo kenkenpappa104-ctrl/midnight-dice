@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const g=await b.newPage({viewport:{width:390,height:780}});g.on('pageerror',e=>console.log('ERR',e.message));await g.goto('file://'+__dirname+'/../midnight-dice.html');await g.waitForTimeout(500);
+let n=90;const o=(f,ms=700)=>g.evaluate(f).then(()=>g.waitForTimeout(ms)).then(()=>g.screenshot({path:`v${n++}.png`}));
+await g.evaluate(()=>{S.intro=1;S.tut={b:1,bt:1,bs:1,n:1,tw:1,cn:1};for(const t of TRO)S.tro[t[0]]=1;S.clear=3;for(const i of[1,2,3])gain(i,16);S.party=[3,2,1]});
+await o(()=>{hub()});await o(()=>{ACT.team()});await o(()=>{ACT.noct(1)});await g.evaluate(()=>{newRun(3);S.run.pos=S.run.ns.length-2;board();fight(2)});await g.waitForTimeout(300);await g.evaluate(()=>ACT.ans(0));await g.waitForTimeout(2300);await o(()=>{});await o(()=>{cutin(2,'アンコール！')},300);await o(()=>{B.es=[1,2].map(i=>mkE(i,12,0));B.es.forEach(inten);B.k=0;drawB()},900);await b.close()})()

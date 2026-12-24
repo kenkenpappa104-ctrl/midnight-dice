@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const g=await b.newPage({viewport:{width:390,height:780}});g.on('pageerror',e=>console.log('ERR',e.message));await g.goto('file://'+__dirname+'/../midnight-dice.html');await g.waitForTimeout(500);
+const o=(i,f,ms=600)=>g.evaluate(f).then(()=>g.waitForTimeout(ms)).then(()=>g.screenshot({path:`v${i}.png`}));
+await g.evaluate(()=>{S.intro=1;S.tut={b:1,bt:1,bs:1,n:1};gain(11,8);S.party=[0,11,8];S.run=null;hub()});
+await g.evaluate(()=>{S.party=[4,0,8];hub()});await o(40,()=>1);await o(41,()=>ACT.team());await o(42,()=>ACT.noct(8));await o(43,()=>{say(-1,['ようこそ、怪盗クン。吾輩はダイス卿。'])});await g.evaluate(()=>{ACT.ans(0);newRun(0);S.run.pos=1;fight(0)});await g.waitForTimeout(2600);await o(44,()=>{B.es=[4,8].map(i=>mkE(i,2,0));B.es.forEach(inten);B.busy=0;drawB()});await o(45,()=>{cutin(8,'アンコール！')},300);await o(46,()=>{allout()},600);await b.close()})()

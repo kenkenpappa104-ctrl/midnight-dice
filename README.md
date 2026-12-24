@@ -1,1 +1,46 @@
-# midnight-dice
+# 真夜中ダイス（midnight-dice）
+
+すごろく、キャラクターの収集と育成、カードバトルを組み合わせた、スマホ向けのゲームです。
+完成品は `midnight-dice.html` の1ファイルだけで、ブラウザで開くと遊べます。
+
+## 構成
+
+| 場所 | 内容 |
+|---|---|
+| `midnight-dice.html` | 完成品。`game/build.sh` で作る |
+| `game/a_head.html`、`game/skin.css` | 画面の土台と見た目 |
+| `game/b_art.js` | アイコンと絵の表示 |
+| `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（全200話） |
+| `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
+| `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
+| `game/img/` | 元の絵（jpg）と、切り抜いた絵（webp） |
+| `game/cut.py`、`game/addfix.py` | 絵の切り抜きと手直し |
+| `docs/` | 絵の指示文 |
+
+## 作り方
+
+```sh
+cd game
+sh build.sh
+```
+
+Python 3 と Pillow が必要です。
+
+絵の切り抜き（`python3 cut.py n43` など）には、ほかに numpy、scipy、onnxruntime と、
+切り抜き用モデル `isnet-anime.onnx` が必要です。モデルは入れていないので、`/tmp/isnet-anime.onnx` に置いてください。
+
+`gen_art.js` と `ring.py` は、昔の仮の絵を作るためのものです。実行すると本番の絵を上書きするので、使わないでください。
+
+## 試験
+
+Node.js と Playwright（Chromium）が必要です。`game` の中で実行します。
+
+| 命令 | 内容 |
+|---|---|
+| `node t3.js` | スマホ3機種を想定した実際のタップ操作 |
+| `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
+| `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
+| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全50体のデータと文字切れ |
+| `node sim.js '{}' 30` | 自動プレイでの難度確認 |
+
+`t15.js` に出る `ERR test` は、わざと起こした不具合です。

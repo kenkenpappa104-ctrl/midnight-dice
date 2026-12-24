@@ -1,0 +1,192 @@
+/* ===== データ ===== */
+// 相性の輪：炎 ← 氷 ← 雷 ← 風 ← 呪 ← 炎（右の属性に弱い）
+const EL=[{n:'炎',c:'#c4502a'},{n:'氷',c:'#5aa6c8'},{n:'雷',c:'#cf9f36'},{n:'風',c:'#5a9a72'},{n:'呪',c:'#9678c4'},{n:'斬',c:'#a9abb4'},{n:'援',c:'#c08a92'}];
+const weakOf=e=>(e+1)%5;
+const elB=(e)=>`<span class="el" style="--e:${EL[e].c}">${EL[e].n}</span>`;
+// c:コスト p:威力 t:one/all/self h:ヒット数
+const SK={
+f1:{n:'火花',e:0,c:1,p:8,t:'one'},f2:{n:'火炎輪',e:0,c:2,p:9,t:'all'},f3:{n:'紅蓮撃',e:0,c:2,p:19,t:'one'},
+i1:{n:'氷針',e:1,c:1,p:8,t:'one'},i2:{n:'吹雪',e:1,c:2,p:9,t:'all'},i3:{n:'氷結槍',e:1,c:2,p:19,t:'one'},
+t1:{n:'電撃',e:2,c:1,p:8,t:'one'},t2:{n:'放電',e:2,c:2,p:9,t:'all'},t3:{n:'雷轟',e:2,c:2,p:19,t:'one'},
+w1:{n:'疾風',e:3,c:1,p:8,t:'one'},w2:{n:'旋風',e:3,c:2,p:9,t:'all'},w3:{n:'嵐刃',e:3,c:2,p:19,t:'one'},
+c1:{n:'呪詛',e:4,c:1,p:8,t:'one'},c2:{n:'黒霧',e:4,c:2,p:9,t:'all'},c3:{n:'深淵',e:4,c:2,p:19,t:'one'},
+p1:{n:'斬撃',e:5,c:1,p:9,t:'one'},p2:{n:'連撃',e:5,c:1,p:4,h:3,t:'one'},
+g1:{n:'構え',e:6,c:1,t:'self',bl:8},g2:{n:'鉄壁',e:6,c:2,t:'self',bl:19},
+h1:{n:'癒し',e:6,c:1,t:'self',hl:7},h2:{n:'大癒し',e:6,c:2,t:'self',hl:16},
+b1:{n:'鼓舞',e:6,c:1,t:'self',mi:3},d1:{n:'先読み',e:6,c:1,t:'self',dr:3},en:{n:'充電',e:6,c:0,t:'self',eg:1},
+wk:{n:'威嚇',e:6,c:1,t:'foes',wk:2},po:{n:'毒牙',e:4,c:1,p:5,t:'one',po:5},ls:{n:'吸命',e:4,c:2,p:13,t:'one',ls:.5},
+gb:{n:'賭け札',e:5,c:1,t:'one',dp:3},rr:{n:'振り直し',e:6,c:0,t:'self',rr:1,dr:1},
+q0:{n:'火走り',e:0,c:1,p:6,t:'one',dr:1},q1:{n:'霜走り',e:1,c:1,p:6,t:'one',dr:1},q2:{n:'稲走り',e:2,c:1,p:6,t:'one',dr:1},q3:{n:'風走り',e:3,c:1,p:6,t:'one',dr:1},q4:{n:'影走り',e:4,c:1,p:6,t:'one',dr:1},
+bs:{n:'盾撃',e:5,c:1,p:5,t:'one',bd:1},wl:{n:'万能札',e:5,c:1,p:7,t:'one',wl:1},xk:{n:'とどめ',e:5,c:2,p:14,t:'one',xk:1},ds:{n:'仕込み賽',e:6,c:1,t:'self',ds:1,dr:1},cl:{n:'浄め火',e:6,c:1,t:'self',cl:1,hl:5,bl:5},gg:{n:'前口上',e:6,c:1,t:'self',ug:22,bl:4},
+z0:{n:'極意・焔',e:0,c:3,p:36,t:'one'},z1:{n:'極意・氷',e:1,c:2,p:11,t:'all',bl:9},z2:{n:'極意・雷',e:2,c:2,t:'all',dp:3.5},z3:{n:'極意・嵐',e:3,c:2,p:8,h:3,t:'rnd',dr:1},z4:{n:'極意・呪',e:4,c:2,p:15,t:'one',ls:.5,po:5},u5:{n:'運命の一投',e:2,c:2,t:'all',dp:5,dr:1},
+u0:{n:'竜の咆哮',e:0,c:3,p:24,t:'all'},u1:{n:'大海嘯',e:1,c:3,p:18,t:'all',bl:12},u2:{n:'大当たり',e:2,c:2,t:'one',dp:7},u3:{n:'千羽鶴',e:3,c:2,p:6,h:5,t:'rnd'},k0:{n:'火種',e:0,c:1,p:6,t:'one',ug:10},k1:{n:'氷鏡',e:1,c:1,p:5,t:'one',bl:5},k2:{n:'静電気',e:2,c:0,p:4,t:'one'},k3:{n:'つむじ風',e:3,c:1,p:3,h:3,t:'rnd'},k4:{n:'道連れ',e:4,c:2,p:11,t:'one',wk:2},
+u6:{n:'不死の舞',e:0,c:3,p:17,t:'all',hl:11},u7:{n:'絶対零度',e:1,c:3,p:33,t:'one',bl:14},u8:{n:'神渡し',e:3,c:3,p:18,t:'all',dr:2},u9:{n:'終幕の鐘',e:4,c:3,p:16,t:'all',po:6},
+u4:{n:'月蝕',e:4,c:3,p:19,t:'all',wk:2}};
+// r:説明 / s:[スキル,出目] Lv1で3枚, Lv4・Lv8で追加
+const SP=[
+['ヒダネコ',1,'左右の瞳に、炎と月を宿す路地裏の猫。',[['f1',2],['g1',5],['p1',1],['f2',4],['f3',6]]],
+['チョウチン頭',2,'宴の終わりが許せない赤提灯。',[['f1',3],['f2',5],['d1',2],['f3',6],['b1',1]]],
+['ホムラダチ',3,'負けた数だけ刀を研ぐ鎧武者。',[['f1',1],['f3',4],['p2',6],['f2',3],['b1',5]]],
+['クリムゾン',4,'月を焦がした真紅の竜。',[['u0',6],['f3',3],['f1',1],['g2',4],['b1',2]]],
+['ユキミミ',1,'凍った噂を聞き集める兎。',[['i1',1],['h1',4],['g1',6],['i2',3],['i3',5]]],
+['ヒョウガメ',2,'百年に一度だけ急ぐ氷の亀。',[['i1',6],['g2',3],['i2',2],['h1',5],['i3',1]]],
+['ツララクジラ',3,'空の底を泳ぐ、歌う氷山。',[['i1',4],['i3',2],['h2',5],['i2',6],['wk',1]]],
+['ネレイド',4,'沈んだ水族館のさみしい女王。',[['u1',5],['i3',1],['i2',3],['h2',6],['i1',2]]],
+['ビリガエル',1,'鳴き声だけは大物の雷蛙。',[['t1',3],['en',6],['p1',5],['t2',2],['t3',4]]],
+['ライデン狐',2,'嘘をつくと尾が光る。',[['t1',1],['t2',4],['rr',5],['t3',3],['en',2]]],
+['イカヅチ丸',3,'太鼓の代わりに空を叩く獣。',[['t1',5],['t3',6],['wk',2],['t2',1],['p2',4]]],
+['ハーレク',4,'勝敗より拍手がほしい道化師。',[['u2',6],['t3',2],['gb',5],['rr',1],['t2',3]]],
+['ハネボウ',1,'夜更かしが得意すぎる梟。',[['w1',4],['d1',1],['p1',3],['w2',6],['w3',2]]],
+['カザグルマ',2,'止まると泣いてしまう。',[['w1',5],['w2',1],['en',3],['w3',4],['d1',6]]],
+['テングレイヴ',3,'高い鼻は折れたことがない。',[['w1',2],['w3',5],['b1',4],['w2',3],['p2',1]]],
+['ソラ',4,'朝を運ぶと噂される大鶴。',[['u3',4],['w3',6],['w1',2],['d1',5],['h2',1]]],
+['クロテル',1,'雨の日にだけ笑う布人形。',[['c1',5],['po',2],['g1',3],['c2',1],['c3',6]]],
+['ドクロ紳士',2,'礼儀正しく命を奪う。',[['c1',4],['ls',6],['gb',1],['c2',5],['c3',3]]],
+['ヨルノガ',3,'眠れない人の窓に降りる蛾。',[['c1',3],['ls',1],['c2',4],['po',6],['wk',5]]],
+['エクリプス',4,'時計を止めた月蝕の王。',[['u4',6],['c3',4],['ls',2],['wk',3],['c2',5]]],
+['ランプ魔人',2,'願いごとを三つ聞いて、全部忘れる。',[['q0',3],['cl',5],['f1',1],['f2',6],['gg',2]]],
+['ホオズキ姫',3,'赤い実の中で百年眠っていた姫。',[['f2',2],['q0',5],['cl',4],['f3',6],['wl',1]]],
+['ペンギン執事',2,'お茶会の時刻だけは、必ず守る。',[['bs',4],['g1',2],['q1',6],['i2',5],['g2',1]]],
+['グラシア',3,'歌うたび、客席を凍らせる歌姫。',[['i2',4],['gg',1],['q1',3],['i3',6],['h2',5]]],
+['ネオンラット',2,'看板の裏で電気をかじる鼠。',[['q2',2],['wl',4],['en',1],['t2',5],['t1',6]]],
+['デンパ博士',3,'月と交信したと言い張る。',[['ds',6],['t2',3],['q2',4],['t3',1],['gb',5]]],
+['オリガミ鴉',2,'手紙から折られた。宛先はもうない。',[['q3',1],['wl',3],['w1',6],['w2',4],['xk',5]]],
+['フウセン男爵',3,'風船ひとつで海を渡ったらしい。',[['w2',5],['g2',1],['q3',2],['w3',6],['ds',4]]],
+['ツギハギ熊',2,'持ち主をずっと待つ縫いぐるみ。',[['g1',1],['bs',3],['c1',6],['po',4],['q4',5]]],
+['カンオケ番',3,'開けるなと言いながら、開ける。',[['xk',5],['q4',2],['wk',1],['c3',6],['c2',3]]],
+['ダイス卿',5,'朝を恐れ、時計を止めた案内人。',[['u5',6],['ds',1],['t3',3],['wl',4],['rr',2]]],
+// 31以降は [名前,★,説明,札,属性,性格]
+['マッチ小僧',1,'一本につき、夢をひとつ見せてくれる。',[['k0',3],['g1',6],['f1',4],['b1',1],['f3',5]],0,0],
+['カマド婆',2,'食べ残しと嘘を、決して許さない。',[['f1',5],['h2',2],['k0',4],['f2',1],['cl',6]],0,2],
+['ヒクイドリ',3,'火を食べ、火の卵を産む大鳥。',[['q0',4],['f3',2],['k0',6],['p2',3],['f2',5]],0,0],
+['フェニカ',4,'燃え尽きるたび、前より美しくなる踊り子。',[['u6',6],['q0',2],['f3',5],['k0',1],['h1',3]],0,2],
+['ユキダル',1,'春が来る話だけは、聞こえないふりをする。',[['k1',2],['p1',5],['i1',3],['g2',6],['bs',1]],1,0],
+['シロクマ門番',2,'大きな体で、いちばんの怖がり。',[['g2',4],['k1',1],['bs',6],['i3',2],['wk',3]],1,1],
+['シグレ',3,'触れたものを、思い出ごと凍らせる雪女。',[['k1',5],['i2',1],['q1',4],['i3',3],['wk',6]],1,1],
+['フェンリス',4,'月を追いかけ続ける、氷の大狼。',[['u7',6],['q1',1],['p2',4],['xk',5],['k1',3]],1,2],
+['マメデンキ',1,'切れかけの電球に宿る、心配性の灯り。',[['k2',4],['t1',2],['en',5],['d1',1],['t2',6]],2,1],
+['カミナリ屋',2,'夕立を量り売りする、あやしい商人。',[['k2',3],['t2',6],['gb',4],['t1',5],['rr',1]],2,0],
+['ゼンマイ姫',3,'三千年巻かれ続けた、機械仕掛けの姫。',[['k2',1],['t3',5],['ds',2],['q2',6],['g2',3]],2,2],
+['コノハ',1,'葉に化けたまま、戻り方を忘れた子狸。',[['k3',2],['h1',5],['w1',1],['d1',4],['w2',3]],3,1],
+['カマイタチ',2,'三兄弟のはずが、いつも一人で来る。',[['k3',5],['p2',3],['q3',6],['xk',1],['w3',4]],3,0],
+['ハーピア',3,'風に歌詞をつけて歩く、翼の吟遊詩人。',[['w2',4],['gg',6],['k3',1],['w3',2],['b1',5]],3,2],
+['シルフィ',4,'風の止む場所をただひとり知る、精霊の女王。',[['u8',6],['k3',3],['h2',4],['q3',1],['w3',5]],3,0],
+['イトマキ',1,'切れた縁を、こっそり結び直す小さな蜘蛛。',[['po',1],['c1',6],['q4',4],['k4',3],['g1',2]],4,1],
+['ヒトツメ和尚',2,'三つ目の質問にだけ、本当のことを答える。',[['k4',5],['c1',2],['h1',3],['po',6],['c2',4]],4,0],
+['ウツロ鎧',3,'着る者のいない、魂だけの鎧。',[['g2',5],['k4',2],['xk',6],['c3',1],['bs',4]],4,2],
+['ネクロア',4,'死者の舞踏会を開く、夜の指揮者。',[['u9',6],['k4',4],['gg',2],['ls',5],['c3',3]],4,2]
+].map((a,i)=>({id:i,n:a[0],r:a[1],d:a[2],s:a[3],e:i<20?i>>2:i<30?i-20>>1:i<31?2:a[4],tr:TALK[i][0],per:[0,1,2,2,1,1,0,2,0,0,2,0,1,0,2,1,1,2,1,2,0,1,2,1,0,0,2,0,1,2,2,...Array(19).fill(a[5])][i]}));
+const HEROSK=[['p1',1],['g1',4],['p2',6]];
+const stars=r=>`<span class="stars">${'★'.repeat(r)}</span>`;
+const STAGES=[
+{n:'不夜の歓楽街',d:'ネオンが眠りを奪う街。主は道化師ハーレク。',a:'#8e1626',o:'#f6ecd8',len:20,lv:1,pool:[0,4,8,12,16,0,4,8,12,16,24,28,31,35,39,42,46],boss:11},
+{n:'沈黙の水族館',d:'水槽の中で時が止まっている。女王ネレイドが待つ。',a:'#1f5478',o:'#f6ecd8',len:23,lv:5,pool:[1,5,9,13,17,0,8,12,22,23,20,26,35,36,40,47],boss:7},
+{n:'零時の時計塔',d:'針を止めた王エクリプス。夜を終わらせに行こう。',a:'#80601c',o:'#f6ecd8',len:26,lv:10,pool:[2,6,10,14,18,1,5,9,13,17,25,29,32,41,43,48],boss:19},
+{n:'灼熱の大劇場',d:'幕の下りない舞台。竜クリムゾンが喝采を待つ。',a:'#9a3d18',o:'#f6ecd8',len:26,lv:15,pool:[1,2,20,21,20,21,17,29,10,9,28,13,33,32,41,44],boss:3},
+{n:'雲上の遊園地',d:'観覧車は止まらない。大鶴ソラが空を閉ざす。',a:'#285f49',o:'#f6ecd8',len:28,lv:20,pool:[13,14,26,27,26,27,24,25,6,23,18,43,44,37,40],boss:15},
+{n:'賽の目の間',d:'最後の部屋。待っているのは、よく知る声。',a:'#4c2f7c',o:'#f6ecd8',len:30,lv:25,pool:[2,6,10,14,18,21,23,25,27,29,33,37,41,44,48],boss:30},
+{n:'終わらない夜',d:'踏破するほど深くなる無限の盤。',a:'#742250',o:'#f6ecd8',len:26,lv:13,pool:[2,6,10,14,18,1,5,9,13,17,20,21,22,23,24,25,26,27,28,29,32,33,36,37,40,41,43,44,47,48],boss:-1}];
+const RARE=[34,38,45,49]; // 深い夜の強敵にまれに混じる★4
+const END=6; // 終わらない夜の番号
+// 夜ごとの名物マス
+const SPT=[['casino'],['lift'],['clock'],['show'],['lift','casino'],['show','clock','casino'],['casino','lift','clock','show']];
+const TILE={
+casino:['賭場','大小を当てて倍々に増やす','#2f6b4a',W],lift:['抜け道','ターンを使わず、出目のぶん進む','#2f6480',W],clock:['古時計','時間を賭けて賽を振る','#d9a441',K],show:['舞台','お題つきの戦闘。こなせばお宝','#6b4a9c',W],
+battle:['敵','カゲに支配されたノクトとの戦闘',K,W],elite:['強敵','手強いが、必ずお宝を落とす','#7a1020',W],coin:['宝箱','コインや道具が手に入る','#d9a441',K],train:['修練','サイコロの出目で仲間が成長','#d9ccb0',K],shop:['闇市','道具とお宝が買える','#d9ccb0',K],rest:['隠れ家','HP回復＋疲れたカードが復活','#d9ccb0',K],event:['？','何が起こるかはダイス次第','#d9ccb0',R],trap:['罠','賽で跳び越えるか、カードで防ぐ','#3d3a46',W],recruit:['出会い','戦わずにノクトを勧誘できる','#8a5268',W],start:['出発','ここから始まる',W,K],boss:['主','この夜の主。必ず止まる',R,W]};
+const RELIC=[['偶','偶数のカフス','戦闘で偶数が出たターン、エナジー+1'],['血','血染めのコイン','敵を倒すたびHPを5回復'],['羽','黒い羽根','毎ターン、引くカード+1'],['鉄','鉄のトランプ','ターン開始時に防御5'],['欺','イカサマ賽','戦闘の出目「1」が「6」になる'],['糸','赤い糸','弱点へのダメージがさらに+25%'],['砂','逆さ砂時計','夜明けまでのターン+4'],['招','銀の招待状','勧誘ダイスの出目+1'],['靴','真夜中の靴','盤でサイコロを振るたびHPを4回復'],['響','共鳴石','共鳴カードの威力+50%'],['捻','ゆるんだ賽','「ひねる」がエナジー0で使える'],['段','螺旋階段','「階段」のボーナスが2倍'],['盾','騎士の駒','各ターン最初の攻撃カードで防御4'],['影','影ぼうし','疲れたカードが戦闘に出られる'],['月','三日月の耳飾り','総攻撃の威力+50%'],['薬','薬草の小袋','戦闘に勝つたびHPを6回復'],['鏡','割れた手鏡','戦闘の1ターン目、エナジー+1'],['鎖','封じの鎖','強敵と主の攻撃力-12%'],['眼','千里眼の目薬','戦闘の1ターン目、引くカード+2'],['毒','紫の小瓶','「斬」のカードに毒2がつく'],['王','王様の切り札','出目が6のターン、威力+30%'],['盗','盗賊の手袋','戦闘のコイン+50%'],['心','燃える心臓','HPが半分以下のとき、威力+25%'],['奥','奥義の巻物','奥義ゲージが1.5倍たまる'],['套','氷よけの外套','凍結・突風・攻撃低下を受けない'],['蝋','消えない蝋燭','朝日のダメージを受けない']];
+const ITEM={po:['回復薬','HPを40%回復',40],tw:['双子ダイス','次はサイコロを2個振る',45],sm:['煙幕','次に止まる敵マスを素通り',35],hg:['夜更かし珈琲','夜明けまでのターン+2',50],mg:['魔法の絵筆','カード1枚の数字を今夜だけ変える',45],fr:['打ち上げ花火','次の戦闘開始時、敵全体のHPを2割削る',55]};
+const TRO=[['w1','はじめての一勝','戦闘に1回勝つ',s=>s.win>=1,50],['w30','常勝の怪盗','戦闘に30回勝つ',s=>s.win>=30,300],['a10','喝采','総攻撃を10回決める',s=>s.all>=10,150],['r5','口説き上手','勧誘に5回成功',s=>s.rec>=5,150],['f1','禁断の実験','はじめて合体する',s=>s.fus>=1,80],['m10','一歩ずつ確実に','移動カードを10回使う',s=>s.mv>=10,100],['q10','運命の共鳴','共鳴カードを25回使う',s=>s.res>=25,120],['d10','仲間は十人力','ノクトを10種見つける',()=>dexN()>=10,200],['d20','夜の集会','ノクトを20種集める',()=>dexN()>=20,1000],['c3','朝を取り戻せ','時計塔を踏破する',()=>S.clear>=3,500],['e5','まだ眠らない','終わらない夜を5回踏破',()=>S.endless>=5,800],['d31','夜の住人、勢ぞろい','ノクトを31種集める',()=>dexN()>=31,2000],['d50','真夜中の大舞踏会','ノクトを全50種集める',()=>dexN()>=50,4000],['c4','幕引き','大劇場を踏破する',()=>S.clear>=4,400],['c6','最後の一投','ダイス卿に勝つ',()=>S.clear>=6,1000],['w100','夜の伝説','戦闘に100回勝つ',s=>s.win>=100,800],['s30','階段の達人','階段を2段以上つなげる（30回）',s=>(s.sc||0)>=30,300],['t5','聞き上手','夜話を5話聞く',()=>talkN()>=5,200],['t31','千夜一夜','夜話を31話聞く',()=>talkN()>=31,1500],['t50','五十夜物語','全50体から夜話を聞く',()=>Object.keys(S.talk).length>=50,3000],['t200','夜明けの語り部','夜話を全200話聞く',()=>talkN()>=200,5000],['k5','ゴーストバスター','強敵を15体倒す',s=>(s.eli||0)>=15,300],['j3','賭場荒らし','賭場で4連勝する',s=>(s.jp||0)>=1,300],['q10b','頼れる怪盗','依頼を10件こなす',s=>(s.qd||0)>=10,400],['lv30','真夜中の頂','ノクトをLv30にする',()=>Object.values(S.own).some(o=>o.lv>=30),500],['r1','もっと深くへ','深さ1の夜を踏破する',()=>Object.values(S.rk).some(v=>v>=1),500],['r18','夜の底','6つの夜を深さ3で踏破する',()=>[0,1,2,3,4,5].every(i=>S.rk[i]>=3),3000]];
+const NEG=[
+{q:['ねえねえ、キミ何しに来たの？ 遊び？','あ、あの…どうして、わたしを倒すの…？','ほう。この我に膝をつかせるとは、何者だ？'],a:[['一緒に大騒ぎしに来た！',0],['怖がらせてごめんね',1],['あなたに見合う者だ',2]]},
+{q:['ついてったら、何かいいことある？','つ、ついて行っても…いじめない…？','我を従えたいなら、相応の理由を示せ。'],a:[['毎晩がパーティーだよ',0],['ずっと隣で守るよ',1],['あなたの力が必要だ',2]]},
+{q:['ボクの特技、当ててみて！','わたしなんて…何の役にも立たないよ…','我が力、いかほどと見る？'],a:[['腹踊りでしょ！',0],['いてくれるだけでいい',1],['この夜で一番だ',2]]}];
+const PERS=['陽気','臆病','尊大'];
+// 性格ごとの、勝ったときのひとこと／アジトでつついたときのひとこと
+const WL=[['やったね！ もう一戦いく？','ほら、笑ったほうが勝つんだって！','いまの見た？ 見てたよね？'],['か、勝てた…。よかった…','足、まだ震えてます…','みんなが無事なら、それで…'],['当然の結果だ。','我が前に立つには、百年早い。','拍手はまだか？']];
+const PL=[['ひまー！ 夜はまだ長いよ、出かけよう！','キミの賽の音、けっこう好きなんだ。','つっつくなら、おやつも持ってきて！'],['わっ…！ び、びっくりした…','ここは静かで、落ち着きます…','つぎの夜も、いっしょに行っていいですか…？'],['気安く触れるでない。……まあ、よい。','次の獲物は決めたのか？','退屈だ。賽を振れ。']];
+const LINK=p=>{const e=p.map(i=>SP[i].e),u=new Set(e).size;return u===1?['一色染め','全ダメージ+30%',1.3]:u===2?['双刃','全ダメージ+12%',1.12]:['三色の夜','最大HP+15・勧誘+1',1]};
+
+// 主の癖：[名前, 前半, 後半(HP半分以下)]
+const GIM={11:['いかさま','半分まで追いつめると本気を出す','毎ターン、手札2枚の数字がすり替わる'],7:['凍る指先','毎ターン、手札1枚が凍る（コスト+1・共鳴しない）','毎ターン、手札2枚が凍る'],19:['月蝕','3ターンごとに出目が隠れ、共鳴できない','2ターンごとに出目が隠れる'],3:['逆鱗','毎ターン攻撃力が少しずつ上がる','攻撃力の上がり方が激しくなる'],30:['賽は投げられた','毎ターン、出目に応じて弱点が変わる','さらに手札1枚が凍り、3ターンごとに出目が隠れる'],15:['羽の衣','毎ターン最初に受けるダメージを半減','さらに引くカードが1枚減る']};
+// 今夜の掟（踏破済みの夜と、終わらない夜）
+const LAW=[['共鳴の夜','共鳴カードの威力+50%。それ以外は-15%'],['黄金の夜','盤と戦闘のコイン2倍。敵のHP+15%'],['短い夜','戦闘の経験値+50%。夜明けまでのターン-2'],['強者の夜','敵の一部が強敵に。そのぶんお宝が増える']];
+const lawIs=i=>S.run&&S.run.law===i;
+// 敵の強さの倍率 [通常,強敵,主]（sim.jsで調整）
+const EH=[1.2,1.25,1.2],EA=[2,1.7,1.15];
+
+/* ===== 保存 ===== */
+const KEY='midnight-dice-v1';let S;
+const fresh=()=>({v:1,coin:100,m:2,q:[],talk:{},rk:{},it:{po:1,tw:1,sm:0,hg:0,mg:0,fr:0},own:{0:N(1),4:N(1),8:N(1)},party:[0,4,8],dex:{0:2,4:2,8:2},clear:0,endless:0,run:null,snd:1,mus:1,fx:1,vib:1,so:0,gr:{},spd:1,intro:0,tut:{},st:{win:0,all:0,rec:0,fus:0,mv:0,res:0},tro:{}});
+const N=lv=>({lv,xp:0,plus:0,ex:null});
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+// 古い記録に足りない項目を補う
+const norm=d=>{const f=fresh();for(const k of['q','talk','rk','gr'])d[k]=d[k]||f[k];if(d.mus==null)d.mus=d.snd;for(const k of['fx','vib','so'])if(d[k]==null)d[k]=f[k];d.it={mg:0,fr:0,...d.it};if(!d.m){d.m=2;if(d.run&&d.run.st===3)d.run.st=END}if(d.run)d.run={law:-1,hot:[],pm:{},dup:[],el:0,...d.run};return d};
+try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.v===1)S=norm(d)}catch(e){}
+// 引き継ぎコード：記録を文字にする／読みもどす（こわれたコードは null）
+const enc=()=>'MD1.'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+const dec=t=>{try{const j=decodeURIComponent(escape(atob(t.replace(/\s/g,'').replace(/^MD1\./,''))));if(/[<>]/.test(j))return null;const d=JSON.parse(j),ok=i=>Number.isInteger(+i)&&!!SP[i];if(d.v!==1||!Number.isFinite(d.coin)||!Array.isArray(d.party)||d.party.length!==3||new Set(d.party).size!==3||!d.party.every(i=>ok(i)&&d.own[i])||!Object.keys(d.own).every(i=>ok(i)&&Number.isFinite(d.own[i].lv)&&d.own[i].lv>0&&d.own[i].lv<=CAP)||!d.st||!d.dex||!d.tut||!d.tro)return null;if(d.run&&!(STAGES[d.run.st]&&d.run.ns&&d.run.ns[d.run.pos]&&Number.isFinite(d.run.hp)))d.run=null;return norm(d)}catch(e){return null}};
+S=S||fresh();
+const dexN=()=>Object.values(S.dex).filter(v=>v===2).length;
+const need=lv=>10+lv*9,CAP=60;
+const disp=id=>(S.own[id]&&S.own[id].lv>=8?'真・':'')+SP[id].n;
+const skills=id=>{const o=S.own[id]||N(1);const a=SP[id].s.filter((_,i)=>i<3||(i===3&&o.lv>=4)||(i===4&&o.lv>=8));if(o.lv>=15)a.push(['z'+SP[id].e,1+id%6]);return o.ex?a.concat([o.ex]):a};
+const pow=(id)=>{const o=S.own[id];return (1+.1*(o.lv-1))*(1+.08*(SP[id].r-1))*(o.lv>=8?1.12:1)*(o.lv>=15?1.08:1)*(1+.06*o.plus)};
+const avgLv=()=>S.party.reduce((a,i)=>a+S.own[i].lv,0)/S.party.length;
+const maxHP=()=>Math.round(46+S.party.reduce((a,i)=>a+7+S.own[i].lv*3+SP[i].r*2,0)+(LINK(S.party)[2]===1?15:0)+tr('hp')*12);
+const deck=()=>{const a=HEROSK.map((s,i)=>({k:'h'+i,o:-1,s:s[0],pip:s[1],m:1+.1*(avgLv()-1)}));S.party.forEach(id=>skills(id).forEach((s,i)=>a.push({k:id+':'+i,o:id,s:s[0],pip:s[1],m:pow(id)})));const r=S.run;if(r){for(const q of r.dup||[]){const k=a.find(z=>z.k===q);if(k)a.push({...k,k:q+'*'})}if(r.pm)a.forEach(k=>{if(r.pm[k.k])k.pip=r.pm[k.k]})}return a};
+const sdesc=(k,m=1)=>{const s=SK[k],v=x=>Math.round(x*m),a=[];if(s.p)a.push(`${s.t==='all'?'全体に':s.t==='rnd'?'ランダムに':''}${v(s.p)}${s.h?'×'+s.h:''}ダメージ`);if(s.dp)a.push(`${s.t==='all'?'全体に':''}出目×${v(s.dp)}ダメージ`);if(s.bl)a.push(`防御${v(s.bl)}`);if(s.hl)a.push(`HP${v(s.hl)}回復`);if(s.mi)a.push('3ターン攻撃+40%');if(s.dr)a.push(`${s.dr}枚引く`);if(s.eg)a.push('エナジー+1');if(s.wk)a.push('敵全体の攻撃低下');if(s.po)a.push(`毒${v(s.po)}`);if(s.ls)a.push('半分を吸収');if(s.rr)a.unshift('出目を振り直す');if(s.bd)a.push('+防御の値');if(s.wl)a.push('必ず階段');if(s.xk)a.push('ダウンに2倍');if(s.ds)a.unshift('出目→この数字');if(s.cl)a.push('凍結と呪い解除');if(s.ug)a.push(`奥義+${s.ug}%`);return a.join('・')};
+const cardH=(k,big)=>{const s=SK[k.s];return `<span class="f" style="--e:${EL[s.e].c}">${k.o>=0?art(k.o,'',1):pic('hero','',1)}</span><span class="c">${big?big.cost:s.c}</span><span class="d">${die(k.pip)}</span>${big&&big.tag?`<span class="tg">${big.tag}</span>`:''}<span class="t">${s.n}</span>${(x=>`<span class="x${!x.includes("<")&&x.length>(big?10:14)?" s":""}">${x}</span>`)(big&&big.x?big.x:sdesc(k.s,k.m))}`};
+
+/* ===== 音 ===== */
+let AC,mg,mu,bus,bgmT,mode='hub',step=0,nt=0;
+const initA=()=>{if(AC)return AC.state==='suspended'&&AC.resume();try{AC=new (window.AudioContext||window.webkitAudioContext)();mg=AC.createGain();mg.gain.value=.5;mg.connect(AC.destination);mu=AC.createGain();mu.gain.value=S.mus?.5:0;mu.connect(AC.destination);bus=mg;nt=AC.currentTime+.1;bgmT=setInterval(seq,60)}catch(e){AC=null}};
+const osc=(f,t,d,ty='square',v=.12,f2,flt)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0008,t+d);let n=o;if(flt){const b=AC.createBiquadFilter();b.type='lowpass';b.frequency.setValueAtTime(flt,t);b.Q.value=6;b.frequency.exponentialRampToValueAtTime(200,t+d);o.connect(b);n=b}n.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.02)};
+let nb;const noise=(t,d,v=.15,hp=5000)=>{if(!nb){nb=AC.createBuffer(1,AC.sampleRate*.5,AC.sampleRate);const a=nb.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1}const s=AC.createBufferSource(),g=AC.createGain(),b=AC.createBiquadFilter();s.buffer=nb;b.type='highpass';b.frequency.value=hp;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0008,t+d);s.connect(b);b.connect(g);g.connect(bus);s.start(t);s.stop(t+d)};
+const hz=n=>55*2**(n/12);
+const TR={hub:{b:104,bs:[0,,,0,,3,,5,,,7,,10,,7,,-4,,,-4,,-1,,3,-2,,,-2,,2,5,7],ch:[[24,27,31,34],[20,24,27,31]]},board:{b:122,bs:[0,,0,12,,10,,7,3,,3,5,,7,,10,5,,5,17,,15,,12,7,,7,5,,3,2,],ch:[[24,27,31,34],[29,32,36,39]]},battle:{b:146,bs:[0,0,12,0,,0,10,0,3,0,12,0,,7,6,5,-4,-4,8,-4,,-4,6,,-2,-2,10,-2,,2,5,7],ch:[[24,27,30,34],[20,24,27,34]]},boss:{b:160,bs:[0,0,0,12,0,0,11,0,1,1,1,13,1,1,12,1,0,0,0,12,0,0,15,0,-2,-2,10,-2,-1,-1,11,-1],ch:[[24,27,31,35],[25,28,32,36]]}};
+// 夜ごとに調・速さ・旋律を変える
+const KEYS=[0,-3,2,-1,4,-5,1],RIFF=[7,5,3,11,9,13,7];
+function seq(){if(!AC||AC.state!=='running'||document.hidden){if(AC)nt=AC.currentTime+.1;return}bus=mu;const T=TR[mode],sn=mode!=='hub'&&S.run?S.run.st:0,kz=KEYS[sn],hz=n=>55*2**((n+kz)/12),d=60/(T.b+(mode==='hub'?0:sn*1.5))/4;if(nt<AC.currentTime-.3)nt=AC.currentTime+.05;while(nt<AC.currentTime+.18){const i=step%32,q=i%16,b=T.bs[i];if(b!=null)osc(hz(b),nt,d*1.7,'sawtooth',.17,0,900);if(q%4===0&&(mode!=='hub'||q%8===0))osc(150,nt,.13,'sine',.4,42);if(q%8===4)noise(nt,.12,.16,1800);if(q%2===0||(mode!=='hub'&&Math.random()<.4))noise(nt,.035,.05,8000);if(q===3||q===6||(q===11&&mode!=='hub'))T.ch[i>>4].forEach(n=>osc(hz(n),nt,d*2.2,'triangle',.045));if(step%64>31&&[0,3,6,10,12].includes(q)&&mode!=='hub')osc(hz(T.ch[i>>4][(step*RIFF[sn]+(sn>>1)*(step>>3))%4]+12),nt,d*2,'square',.022);nt+=d;step++}bus=mg}
+const sfx=(k)=>{if(!AC||!S.snd)return;const t=AC.currentTime;try{({tap(){osc(700,t,.05,'square',.08,1100)},hop(){osc(320,t,.08,'triangle',.25,620)},roll(){for(let i=0;i<7;i++)noise(t+i*.055,.03,.3,2500+i*300)},land(){osc(160,t,.2,'sine',.5,50);noise(t,.08,.2,900)},hit(){noise(t,.14,.4,700);osc(220,t,.14,'sawtooth',.2,60)},weak(){noise(t,.25,.5,500);osc(900,t,.3,'sawtooth',.2,90);osc(1400,t+.03,.2,'square',.1,300)},block(){osc(420,t,.15,'triangle',.3,300);noise(t,.05,.15,4000)},heal(){[0,4,7,12].forEach((n,i)=>osc(hz(36+n),t+i*.06,.2,'triangle',.18))},hurt(){osc(180,t,.25,'sawtooth',.3,45);noise(t,.2,.25,300)},all(){for(let i=0;i<9;i++){noise(t+i*.07,.12,.4,500+i*200);osc(300+i*60,t+i*.07,.1,'sawtooth',.14,80)}},win(){[0,3,7,12,15,19].forEach((n,i)=>osc(hz(36+n),t+i*.08,.35,'square',.11))},lose(){[12,8,5,0].forEach((n,i)=>osc(hz(24+n),t+i*.18,.4,'sawtooth',.14))},get(){[0,7,12,16].forEach((n,i)=>osc(hz(41+n),t+i*.07,.25,'square',.09))},wipe(){noise(t,.3,.25,1200)}})[k]()}catch(e){}};
+
+/* ===== 共通UI ===== */
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const scr=$('#scr'),modal=$('#modal'),fx=$('#fx'),app=$('#app');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms/S.spd));
+const rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)],d6=()=>1+rnd(6),shuf=a=>{for(let i=a.length;i>1;){const j=rnd(i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const rs=t=>{const st=[['var(--pp)','var(--ink)'],['var(--lt)','#f1e6cf'],['var(--acc)','var(--on)'],['var(--pp)','var(--ink)'],['var(--lt)','#e2b250']];return `<span class="rs" role="text" aria-label="${t}">${[...t].map((ch,i)=>{const s=st[(i*3+ch.charCodeAt(0))%5];return `<b style="background:${s[0]};color:${s[1]};transform:rotate(${[-7,4,-3,8,-5][(i+ch.charCodeAt(0))%5]}deg) scale(${[1,.86,1.1,.94][(i*3+t.length)%4]})">${ch}</b>`}).join('')}</span>`};
+// 背景：キャラクターの絵と同じ、霧の夜の街。c='bt'は戦闘（石畳が見える位置）、'dim'は一覧用の暗め
+const FEA='<svg viewBox="0 0 60 20" aria-hidden="true"><path d="M1 14Q14 3 32 3q16 0 27 5-9 7-24 9-14 2-22-2zM1 14l32-5" fill="#14121c" stroke="#4a4660" stroke-width=".8"/></svg>';
+const bg=(c='')=>`<div class="bg ${c}"><i class="ct"></i><i class="tn"></i><i class="fg"></i>${[0,1,2,3,4,5,6].map(i=>`<b class="em" style="left:${(i*37+8)%96}%;animation-delay:${-i*1.7}s;animation-duration:${8+i%3*3}s"></b>`).join('')}${[0,1].map(i=>`<b class="fe" style="animation-delay:${-i*9-3}s">${FEA}</b>`).join('')}</div>`;
+app.style.setProperty('--city',`url(${PIC.bg})`);
+const theme=i=>{const s=STAGES[i];app.style.setProperty('--acc',s.a);app.style.setProperty('--on',s.o);app.style.setProperty('--pop','#d9a441')};
+const ACT={};let lpT=0;
+document.addEventListener('click',e=>{initA();if(locked)return;const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const f=ACT[b.dataset.a];if(lpT===2){lpT=0;return}if(f){sfx('tap');f(b.dataset.v,b)}});
+const el=(h,par,ms)=>{const d=document.createElement('div');d.innerHTML=h;const n=d.firstElementChild;par.append(n);if(ms)setTimeout(()=>n.remove(),ms);return n};
+const toast=t=>{$$('.toast',fx).forEach(n=>n.remove());el(`<div class="toast">${t}</div>`,fx,1500)};
+const buzz=p=>{if(S.vib)try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+const shake=()=>{buzz(35);if(!S.fx)return;app.classList.remove('shake');void app.offsetWidth;app.classList.add('shake')};
+const flash=()=>S.fx&&el('<div class="flash"></div>',fx,230);
+const wipe=async f=>{const w=$('#wipe');w.className='a';w.style.pointerEvents='auto';sfx('wipe');$$('i',w).forEach((n,i)=>n.style.animationDelay=i*.03+'s');await new Promise(r=>setTimeout(r,440));f();w.className='b';await new Promise(r=>setTimeout(r,300));w.style.pointerEvents='';setTimeout(()=>{if(w.className==='b')w.className=''},200)};
+let locked=0;const cutin=async(id,t)=>{locked++;el(`<div class="cut"><div class="st"></div>${id>=0?art(id,'',1):''}<b>${t}</b></div>`,fx,860);sfx('weak');await sleep(700);locked--};
+const showDie=async n=>{locked++;sfx('roll');const d=el(`<div class="bigd">${die(d6())}</div>`,fx);for(let i=0;i<5;i++){await sleep(70);d.innerHTML=die(d6())}d.innerHTML=die(n);sfx('land');await sleep(480);d.remove();locked--};
+let res_=null;
+const ask=(h,o,cl='')=>new Promise(r=>{modal.innerHTML=`<div class="ov ${cl}">${h}${o.map((b,i)=>b?`<button class="btn ${b.c||''}" data-a="ans" data-v="${i}" ${b.off?'disabled':''}>${b.t}${b.s?`<small>${b.s}</small>`:''}</button>`:'').join('')}</div>`;modal.classList.add('on');res_=r});
+ACT.ans=v=>{const r=res_;if(!r)return;res_=null;modal.classList.remove('on');modal.innerHTML='';r(+v)};
+const say=async(who,lines,ttl)=>{let n=0;for(const t of lines){n++;await new Promise(r=>{modal.innerHTML=`<div class="ov dlg ${ttl?'tal':''}" data-a="ans" data-v="0">${ttl?`<div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div>`:''}<div class="who">${who<0?NAVI:art(who)}</div><div class="nmw">${who<0?'ダイス卿':SP[who].n}</div><div class="box">${t}${ttl?`<i class="pgn">${n}/${lines.length}</i>`:''}</div></div>`;modal.classList.add('on');res_=r})}};
+const tut=async(k,lines)=>{if(S.tut[k])return;S.tut[k]=1;save();await say(-1,lines)};
+const note=(t,h,btn='次へ')=>ask(`<div class="mt">${rs(t)}</div><div class="pane">${h}</div>`,[{t:btn,c:'r'}]);
+const trophies=()=>{for(const t of TRO)if(!S.tro[t[0]]&&t[3](S.st)){S.tro[t[0]]=1;S.coin+=t[4];setTimeout(()=>{toast(`実績「${t[1]}」 +${t[4]}枚`);sfx('get')},300)}save()};
+const gain=(id,lv)=>{ // 仲間入り（重複は共鳴）
+ S.dex[id]=2;const o=S.own[id];if(o){if(o.plus<5){o.plus++;return `${SP[id].n}との共鳴が+${o.plus}になった！（威力アップ）`}S.coin+=100;return `共鳴は最大。かわりにコイン100枚を得た`}S.own[id]=N(Math.min(CAP,Math.max(1,lv)));return `${SP[id].n}（Lv${Math.max(1,lv)}）が仲間になった！`};
+const addXP=(id,x)=>{const o=S.own[id],a=o.lv,b=skills(id).length;o.xp+=x;while(o.lv<CAP&&o.xp>=need(o.lv)){o.xp-=need(o.lv);o.lv++}if(o.lv>=CAP)o.xp=0;return{id,a,b:o.lv,nw:skills(id).length>b?SK[a<15&&o.lv>=15?'z'+SP[id].e:SP[id].s[o.lv>=8&&a<8?4:3][0]].n:''}};
+const lvRow=u=>{const o=S.own[u.id];return `<div class="lvup">${art(u.id,'',1)}<div style="flex:1">${disp(u.id)} <span class="n">Lv${o.lv}</span>${u.b>u.a?' <b style="color:#e2b250">UP！</b>':''}<div class="bar xp"><i style="width:${o.xp/need(o.lv)*100}%"></i></div>${tAv(u.b)>tAv(u.a)&&talkOK(u.id)?`<span style="color:#e2b250">夜話・${TN[tAv(u.b)-1]}が聞けるようになった</span><br>`:''}${u.nw?`<span style="color:#e2b250">新カード「${u.nw}」${u.a<8&&u.b>=8?'・覚醒！':''}</span>`:''}</div></div>`};
+
+/* 長押しでカードの詳細 */
+const KW=s=>[s.e<5&&`<b>${EL[s.e].n}属性</b>：${EL[(s.e+4)%5].n}の敵の弱点を突ける。${EL[s.e].n}の敵には半減`,s.bl&&'<b>防御</b>：次の自分のターンまで、受けるダメージを肩代わりする',s.po&&'<b>毒</b>：敵の行動前に、その数字ぶんのダメージ。毎ターン2ずつ減る',s.mi&&'<b>攻撃UP</b>：3ターンのあいだ威力+40%',s.wk&&'<b>弱体</b>：2ターンのあいだ、敵の攻撃力-30%',s.ls&&'<b>吸収</b>：与えたダメージの半分だけ回復',s.dp&&'<b>出目×</b>：いまのサイコロの目が大きいほど強い',s.wl&&'<b>必ず階段</b>：どの数字のあとでも階段がつながる'].filter(Boolean).map(t=>`<p>${t}</p>`).join('');
+const cinfo=k=>{const s=SK[k.s];return ask(`<div class="mt">${rs(s.n)}</div><div class="pane cinf"><div class="gc">${cardH(k)}</div><div><p><b>${sdesc(k.s,k.m)}</b></p><p>コスト ${s.c}　数字 ${k.pip}<br>持ち主 ${k.o<0?'怪盗':disp(k.o)}</p>${KW(s)}</div></div>`,[{t:'とじる'}])};
+ACT.cinfo=v=>{const [o,i]=v.split(':'),k=skills(+o)[i];cinfo({s:k[0],pip:k[1],o:+o,m:pow(+o)})};
+let lpH=0;const lpOff=()=>{clearTimeout(lpH);lpH=0};
+document.addEventListener('pointerdown',e=>{lpT=0;lpOff();const c=e.target.closest('.gc[data-a=card],.gc[data-a=mv]');if(!c||locked||modal.classList.contains('on')||(B?B.busy:busy))return;const x=e.clientX,y=e.clientY;lpT=1;lpH=setTimeout(()=>{const k=c.dataset.a==='card'?B&&!B.busy&&B.h.find(q=>q.u===+c.dataset.v):!busy&&S.run&&deck().find(q=>q.k===c.dataset.v);if(!k||!c.isConnected){lpT=0;return}lpT=2;buzz(20);cinfo(k)},430)});
+for(const t of['pointerup','pointercancel','scroll'])document.addEventListener(t,()=>{lpOff();if(lpT===2)setTimeout(()=>{if(lpT===2)lpT=0},60)},true);
+document.addEventListener('contextmenu',e=>{if(!e.target.closest('textarea'))e.preventDefault()});

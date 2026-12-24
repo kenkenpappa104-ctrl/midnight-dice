@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const w of [320,360,412]){const g=await b.newPage({viewport:{width:w,height:700}});g.on('pageerror',e=>console.log('ERR',e.message));await g.goto('file://'+__dirname+'/../midnight-dice.html');
+await g.evaluate(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const s of SP){gain(s.id,16);S.dex[s.id]=2}ACT.dex()});await g.waitForTimeout(400);
+console.log(w,await g.evaluate(()=>$$('.nc .nm').filter(n=>n.scrollWidth>n.clientWidth).map(n=>n.textContent).join()||'名前切れなし'));if(w===360){await g.evaluate(()=>{$('.body').scrollTop=1980});await g.waitForTimeout(300);await g.screenshot({path:'w9.png'})}}await b.close()})()

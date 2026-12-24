@@ -1,0 +1,2 @@
+// node cmp.js 回数 JSON... : 各設定を greedy/smart で4並列実行
+const {execFile}=require('child_process');const [n,...c]=process.argv.slice(2);const q=c.flatMap(x=>['greedy','smart'].map(p=>[x,p]));const w=async()=>{while(q.length){const[x,p]=q.shift();await new Promise(r=>execFile('node',[__dirname+'/sim.js',x,n,p],{timeout:55000},(e,o)=>{console.log((o||'')+(e?'FAIL '+x+p+e.signal:''));r()}))}};Promise.all([w(),w(),w(),w()]);

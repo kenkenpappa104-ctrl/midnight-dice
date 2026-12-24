@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let n=0;
+const mk=async(w,h)=>{const g=await b.newPage({viewport:{width:w,height:h}});g.on('pageerror',e=>console.log('ERR',e.message));await g.goto('file://'+__dirname+'/../midnight-dice.html');await g.waitForTimeout(700);await g.mouse.click(w/2,h/2);await g.waitForTimeout(1100);return g};
+const E=(g,f,ms=600)=>g.evaluate(f).then(()=>g.waitForTimeout(ms)).then(()=>g.screenshot({path:`v${String(n++).padStart(2,0)}.png`}));
+const a=mk(390,780).then(async g=>{const o=(i,f,ms=600)=>g.evaluate(f).then(()=>g.waitForTimeout(ms)).then(()=>g.screenshot({path:`v${i}.png`}));
+await g.evaluate(()=>{modal.classList.remove("on");title()});await o(30,()=>1);await o(10,()=>{hub();say(-1,["ようこそ、怪盗クン。"])});await g.evaluate(()=>{modal.classList.remove('on');res_=null;S.intro=1;S.tut={b:1,bt:1,bs:1,n:1};[1,5,14,19].forEach(i=>gain(i,8));S.clear=1;S.coin=900;hub()});
+await o(11,()=>ACT.stages());await o(12,()=>ACT.team());await o(13,()=>{ACT.fuse();ACT.fsel(1);ACT.fsel(5)});await o(14,()=>{ACT.dofuse()});await g.evaluate(()=>ACT.ans(99));await o(15,()=>ACT.gacha());await o(16,()=>ACT.dex());await o(17,()=>{newRun(1);board();land('shop')});await o(18,()=>{ACT.ans(99);const i=S.run.ns.findIndex(n=>n.nx.length>1);S.run.pos=i;S.run.rel=[0,4,7];board();move(2)},900);
+await o(19,()=>{fk=document.querySelector('[data-a=fk]');newRun(1);S.run.g=100;fight(2)},700)});
+const c=mk(360,640).then(async g=>{const o=(i,f,ms=600)=>g.evaluate(f).then(()=>g.waitForTimeout(ms)).then(()=>g.screenshot({path:`v${i}.png`}));
+await g.evaluate(()=>{modal.classList.remove('on');res_=null;S.intro=1;S.tut={b:1,bt:1,bs:1,n:1};S.clear=2;hub()});await o(20,()=>1);await g.evaluate(()=>{newRun(2);S.run.hp=60;S.run.rel=[0,4];fight(2)});await g.waitForTimeout(500);await g.evaluate(()=>ACT.ans(0));await o(21,()=>1,2600);
+await o(22,()=>{B.es=[0,5,14].map(i=>mkE(i,3,0));B.es.forEach(inten);B.es[1].dn=1;B.busy=0;S.party=[0,11,8];S.own[11]=N(3);drawB();B.sel=1;upd()});await o(23,()=>{allout()},600);await g.waitForTimeout(1800);await o(24,()=>{nego(5)});await g.evaluate(()=>{modal.classList.remove('on');res_=null;B.es.forEach(e=>e.hp=0);win()});await o(25,()=>1,1000);await o(26,()=>{ACT.noct(0)});await o(27,()=>{help()},500);await o(28,()=>{modal.classList.remove('on');board()});
+const d=await g.evaluate(()=>{save();return JSON.parse(localStorage.getItem(KEY)).run.pos});await g.reload();await g.waitForTimeout(500);console.log('saved',d,await g.evaluate(()=>[S.run.pos,!!AC]))});
+const w=mk(1200,800).then(g=>g.screenshot({path:'v29.png'}));
+await Promise.all([a,c,w]);await b.close()})().catch(e=>{console.log(e);process.exit(1)})
