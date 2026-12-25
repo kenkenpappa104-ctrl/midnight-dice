@@ -126,6 +126,15 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   await shotM(g,n);
   const d=await f(0,1);ok('弱点を突けば外れる',d[0]>4&&!d[2]&&/音が戻った/.test(d[1][1]),JSON.stringify(d));
   ok('次のターンは数え直す',await E(async()=>{S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const z=B.uc===0&&!B.wh&&/あと4枚/.test($('.st',$$('.en')[0]).textContent);S.run.hp=maxHP();upd();return z}));
+}},s7:{boss:57,name:'ポスティーノ',tro:'g8',gim:async(g,E,W,ok,n)=>{
+  const see=()=>E(()=>{upd();const c=$$('.hand .gc');return[B.h.filter(k=>k.sl).length,B.h.every(k=>{const q=c.find(x=>+x.dataset.u===k.u).textContent;return k.sl?q.includes('封')&&!q.includes(SK[k.s].n):q.includes(SK[k.s].n)}),B.h.length]});
+  const a=await see();ok('2枚が封筒に入る',a[0]===2&&a[1],a.join());
+  ok('選んでも中身は出ない',await E(()=>{B.busy=0;const i=B.h.findIndex(k=>k.sl),k=B.h[i],o=k.s;k.s='f3';ACT.card(k.u);const t=$('.info').textContent,p=pred(k,B.es[0],0);k.s=o;B.sel=-1;upd();return /封がされている/.test(t)&&!t.includes(SK.f3.n)&&p===0}));
+  const b=await E(async()=>{B.en=9;B.busy=0;const i=B.h.findIndex(k=>k.sl),k=B.h[i];k.s='g1';const z=B.bl;await playC(i);return[B.bl>z,k.sl,B.h.filter(q=>q.sl).length]});ok('封のまま使える',b[0]&&!b[1]&&b[2]===1,b.join());
+  await E(async()=>{const e=B.es[0];e.ph=1;S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return 1});await W(400);await g.screenshot({path:'seal'+n+'.png'});
+  const c=await see();ok('後半は4枚',c[0]===Math.min(4,c[2])&&c[1],c.join());
+  ok('弱点で封が開く',await E(async()=>{B.en=9;B.busy=0;const k=B.h.find(q=>!q.sl);k.s='t1';k.fz=0;await playC(B.h.indexOf(k));const z=B.h.length>0&&B.h.every(q=>!q.sl);B.es[0].ph=0;return z}));
+  ok('捨てた札に封は残らない',await E(async()=>{B.h.forEach(k=>k.sl=1);S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const z=B.h.filter(k=>k.sl).length;S.run.hp=maxHP();upd();return z===2&&B.di.concat(B.dr).every(k=>!k.sl)}));
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 const more=async(b,n,w,h,id)=>{
