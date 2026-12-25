@@ -664,7 +664,42 @@ const TALK=[
 const tr=k=>PT().filter(i=>TK(i)&&SP[i].tr===k).length;
 
 /* ===== 主との会話・章の幕間 ===== */
-const BOSST={55:'「静粛に。嘘つきが三人とは、都合がよい。<b>判決は、もう決まっている</b>」',54:'「四人目……いや、数えるのはやめたのだった。<b>おれに勝つまで、帰さん</b>。さあ、抜け！」',53:'「あら、お客さま。お席はございますわ。けれど、<b>お帰りの扉はございませんの</b>。さあ、次のお皿を」',52:'「ご乗車、ありがとう！ この木馬、<b>降り口はないの</b>。さあ、もう一回！」',51:'「来ないで…。ここから春が出たら、また、だれかが泣いてしまう。<b>お願い</b>、帰って」',50:'「いらっしゃい、新しいお客さま！ だいじょうぶ、いたくないわ。<b>ずうっと</b>、ここにいるだけよ」',11:'「さあさあ、今宵の主役のお出ましだ！ 笑わせてくれるんだろうね？」',7:'「静かに…。ここでは、誰も朝を待っていないの」',19:'「時は止めた。それでも進むというのか、賽の子よ」',3:'「我が炎の前で、なお駒を進めるか」',15:'「朝が恋しいなら、その羽を奪ってごらん」',30:'「気づいていただろう？ 最初に時計を止めたのは……<b>吾輩だ</b>。さあ、最後の賽を振ろう」'};
+// 主の前の会話。話し手'p'は編成の仲間（主と同じ顔は除く）で、台詞は性格ごと［陽気,臆病,尊大］。外伝の分は SIDE の bo
+const BOSST={
+11:[[11,'「レディース・アンド・ジェントルメン！ 今宵の主役の、お出ましだ！」'],
+[-2,'客席から、どっと笑い声。……さっきと同じところで、同じ長さの笑い声だった。'],
+['p',['「ねえ、あのお客さんたち、ずっと同じ顔で笑ってるよ！」','「あ、あの…。お客さん、だれも、まばたきしてません…」','「つまらん客席だ。だれも、舞台を見ておらぬではないか」']],
+[11,'「しーっ。百回やれば、百回ウケる。こんなに幸せな舞台が、ほかにあるかい？」'],
+[11,'「さあ、つぎはキミたちの出番だ。<b>笑わせてくれるんだろうね？</b>」']],
+7:[[7,'「静かに…。ここでは、誰も朝を待っていないの」'],
+[-2,'魚たちは、泳ぐ姿のまま止まっている。水の底の女王だけが、ゆっくりと振り向いた。'],
+['p',['「こんばんは！ みんなを、起こしに来たよ！」','「お、おじゃまします…。あの、街の時間を、返してほしくて…」','「閉館の時刻だ、女王。街の時間を返してもらおう」']],
+[7,'「ここは、閉館しない水族館。だれも帰らないし、さよならも、言わなくていいのよ」'],
+[7,'「せっかく来てくれたのだもの。<b>あなたたちも、ここにいて</b>」']],
+19:[[19,'「足音か。……この塔で、余のほかに音を立てる者がいようとは」'],
+['p',['「時計、止まってるよ！ 直してあげようか？」','「あ、あの…。針が、零時の手前で、止まったままです…」','「その針を放せ。夜は、もう十分に長い」']],
+[19,'「ならぬ。あと、ひと目盛りなのだ。……<b>あとひと目盛りで、零時が来てしまう</b>」'],
+[-2,'王の手は、止まった針をつかんだまま、かすかに震えていた。'],
+[19,'「時は止めた。それでも進むというのか、賽の子よ」']],
+3:[[-2,'焼けこげた舞台のまん中で、竜が翼をひろげる。天井まで、火の粉が舞いあがった。'],
+[3,'「来たか、客よ。席につけ。我が炎を、とくと見よ！」'],
+['p',['「すごい火！ ……でも、幕はいつ下りるの？」','「あ、熱い…。あの、そろそろ、幕を下ろしませんか…？」','「見事な火だ。だが、長すぎる芝居は、客が眠るぞ」']],
+[3,'「幕は下りぬ。下ろしてなるものか。……下りれば、また、だれもいなくなる」'],
+[3,'「我が炎の前で、なお駒を進めるか。<b>ならば、舞台に上がれ！</b>」']],
+15:[[15,'「帰れ。この空は、もう開かぬ」'],
+['p',['「えー、朝が見たいのに！ みんな、待ってるよ？」','「で、でも…。朝が来ないと、みんな、困ってしまいます…」','「朝を運ぶ鳥が、朝をふさぐのか。妙な話だ」']],
+[15,'「『おはよう』を言う相手が、もういない者もいる。その者に、朝を見せろと言うのか」'],
+[-2,'羽のあいだに、古い手紙がはさまっている。紙の端は、濡れて丸まっていた。'],
+[15,'「それでも朝が恋しいなら、<b>この羽を奪ってごらん</b>」']],
+30:[[30,'「やあ、怪盗クン。思ったより早かったね。……いや、待ちくたびれた、と言うべきか」'],
+['p',['「あれ、案内の人？ どうして、ここにいるの？」','「ど、どうして…。ずっと、案内してくれてたのに…」','「案内役が、最後の扉の番か。笑えぬ冗談だ」']],
+[30,'「気づいていただろう？ 最初に時計を止めたのは……<b>吾輩だ</b>」'],
+[-2,'卓の上に、賽がひとつ。向かいの椅子には、長いあいだ、だれも座っていないようだった。'],
+[30,'「朝が来れば、キミも席を立つ。……だから、さあ。最後の賽を振ろう」']]};
+// 終わらない夜の主は影。こちらの声は届かず、同じ言葉をくり返す
+const ECHO={11:'「さあさあさあ、今宵の主役の、主役の、主役の……。あれ。<b>客席が、ない</b>」',7:'「またのお越しを。またのお越しを。……<b>どうして、だれも来ないの</b>」',19:'「鐘が、鳴りやまぬ。鳴りやまぬ。……<b>いまは、何時だ</b>」',3:'「見よ、見よ、見よ！ 我が火を見よ！ ……<b>なぜ、だれもおらぬ</b>」',15:'「おはよう。おはよう。おはよう。……<b>返事が、ない</b>」'};
+const preB=r=>{const s=STAGES[r.st],b=r.boss;if(s.bo)return s.bo;if(r.st===END)return[[-2,'闇の底で、見おぼえのある影が立ちあがる。こちらの声は、届いていないようだ。'],[b,ECHO[b]]];
+const w=PT().find(i=>SP[i]&&i!==b);return BOSST[b].filter(q=>q[0]!=='p'||w!=null).map(q=>q[0]==='p'?[w,q[1][SP[w].per]]:q)};
 const AFTER=[
 ['見事だ、怪盗クン！ 時計の針がひとつ進んだ。次は<b>沈黙の水族館</b>。女王は氷使い、雷がよく効くぞ。'],
 ['凍った時間がほどけていく…。残るは<b>零時の時計塔</b>。エクリプスには炎を持っていくといい。'],
@@ -682,7 +717,7 @@ const qN=q=>Math.min(QU[q.i][2],(S.st[QU[q.i][0]]||0)-q.b),qOK=q=>qN(q)>=QU[q.i]
 const inc=(k,n=1)=>{S.st[k]=(S.st[k]||0)+n};
 
 /* ===== 外伝：決まった三人で挑む物語 ===== */
-// pt:固定の編成 plv:そのLv bm:主のHPと攻撃の倍率 on/end:始まりと、主を倒したあとの会話 [話し手,台詞]（-2は語り）
+// pt:固定の編成 plv:そのLv bm:主のHPと攻撃の倍率 on/bo/end:始まり、主の前、主を倒したあとの会話 [話し手,台詞]（-2は語り）
 const SIDE={s0:{n:'ほどけない人形館',d:'入った者が、だれも帰ってこない館。窓という窓から、細い糸がのびている。',a:'#245a48',o:'#f6ecd8',len:18,lv:11,pt:[41,48,46],plv:8,bm:[2.1,1.6],pool:[12,13,16,20,22,26,27,28,35,42,43,22,26,27],boss:50,
 on:[[-2,'霧の奥に、地図にない館が建っている。窓という窓から、細い糸がのびていた。'],
 [46,'「あ、あの…。この糸、ぜんぶ、街のひとの指につながってます。三日前から、だれも帰ってこなくて…」'],
@@ -693,6 +728,11 @@ on:[[-2,'霧の奥に、地図にない館が建っている。窓という窓�
 [46,'「こ、こわいです。でも、ほどくのは、わたしがいちばん、じょうずなので…！」'],
 [48,'「ならば、我が前を行く。鎧に糸は効かぬ。……中身が、ないのでな」'],
 [41,'「それは、笑うところか？ ……よい、参るぞ。そなた、妾のねじを三度じゃ」']],
+bo:[[50,'「いらっしゃい、新しいお客さま！ お茶にする？ それとも、かくれんぼ？」'],
+[46,'「あ、あの…！ みなさんを、かえしてあげて、ください…！」'],
+[50,'「どうして？ みんな、ここにいたいって。ほら、うなずいてるでしょう？」'],
+[41,'「うなずかせておるのは、そなたの指じゃ。糸が、引かれておる」'],
+[50,'「だいじょうぶ、いたくないわ。<b>ずうっと</b>、ここにいるだけよ」']],
 end:[[50,'「いや、切らないで！ 糸がなくなったら、みんな、帰っちゃう！」'],
 [48,'「……待っている者が、いるのだな」'],
 [50,'「あの子、『また明日ね』って言ったの。だから、ずっと待ってるの。つぎに来たひとは、もう、帰さないって決めたの」'],
@@ -713,6 +753,12 @@ on:[[-2,'街はずれの丘に、ガラスの温室がある。雪の中で、�
 [35,'「……なんだよ、それ。泣くって、だれがだよ」'],
 [5,'「聞いてみるのが、いちばん早い。……わしが『早い』と言うのも、なんじゃがの」'],
 [35,'「わかったよ、行くよ！ コノハ、火の粉に気をつけろ。おまえ、葉っぱなんだからな」']],
+bo:[[-2,'花のしげみの奥で、だれかが背中を向けている。'],
+[51,'「来ないで…！ 戸を閉めて。風が、出ていってしまう」'],
+[42,'「あ、あの…。ぼくたち、こわいこと、しません。お話を、しに…」'],
+[51,'「ここから春が出たら、また、だれかが泣いてしまう。<b>お願い</b>、帰って」'],
+[5,'「ほっほ。花が、いっせいに棘を出しおった。やさしい子ほど、かたくなじゃの」'],
+[35,'「とけるまで待ってられるか。行くぞ！」']],
 end:[[51,'「お願い、戸を開けないで。春が出たら……また、だれかが、とけてしまう」'],
 [42,'「また、って…。まえにも、あったんですか」'],
 [51,'「街に着いた朝、とけた雪だるまの前で、女の子が泣いていました。マフラーと、まがった鼻だけ、残っていて」'],
@@ -733,6 +779,12 @@ on:[[-2,'古い百貨店の屋上。だれもいない夜空の下で、回転�
 [28,'「ぼく、しってる。おしまいがないと、おむかえも、こないんだよ」'],
 [16,'「わたしたち、みんな、おいていかれたこ、だもんね。……わかっちゃうね」'],
 [13,'「いこう。とまるの、こわくないよって、おしえてあげるの」']],
+bo:[[-2,'音楽が、速くなる。明かりの渦の中から、木馬の少女が、笑いながら駆けてくる。'],
+[52,'「ご乗車、ありがとう！ しっかりつかまって！ もう一回！ もう一回！」'],
+[16,'「あ、あの、とまって…。おはなし、したいの」'],
+[52,'「はい、もう一回！ たのしいね！ もう一回！ もう一回！」'],
+[28,'「……ぼくたちのこえ、きこえてないみたい」'],
+[52,'「この木馬、<b>降り口はないの</b>。さあ、もう一回！」']],
 end:[[52,'「まだまだ！ もう一回、もう一回！ ……あれ。おかしいな、足が、もつれちゃった」'],
 [28,'「ねえ。だれを、まってるの？」'],
 [52,'「最後のお客さん！ 『もう一回！』って言ったのに、閉店の鐘が鳴っちゃって。だから、いつ戻ってきてもいいように、回ってるの」'],
@@ -753,6 +805,12 @@ on:[[-2,'霧の奥に、明かりのついた屋敷がある。長い食卓に�
 [32,'「ああ、わかるよ。ありゃ、食べたいものが、食卓にのってない顔だ」'],
 [22,'「では、ご注文を伺いにまいりましょう。零時までには、片づけたく存じます」'],
 [32,'「腕が鳴るね。坊や、火をたのむよ。湯気の立つやつを、こしらえようじゃないか」']],
+bo:[[53,'「あら、お客さま。ちょうどよかった。いま、前菜をお出しするところですの」'],
+[22,'「奥様。前菜は、もう百皿ほど並んでおります」'],
+[53,'「あら、お客さま。ちょうどよかった。いま、前菜をお出しするところですの」'],
+[31,'「……だめだ。同じところを、ぐるぐる回ってる」'],
+[32,'「なら、こっちの皿で目をさまさせるまでさ。腹に、力を入れな」'],
+[53,'「お席はございますわ。けれど、<b>お帰りの扉はございませんの</b>」']],
 end:[[53,'「お下げしないで。まだ、終わっておりませんの。終わったら……みんな、席を立ってしまう」'],
 [22,'「奥様。どなたか、お待ちの方がいらっしゃるのですか」'],
 [53,'「……料理番ですわ。小さいころ、あの人のスープが、いっとう好きでした。なのにわたくし、『ごちそうさま』を、言いそびれて」'],
@@ -773,6 +831,11 @@ on:[[-2,'雷の鳴る丘の上に、古い道場がある。壁には、持ち�
 [43,'「え、なんでだよ。勝つほうがいいに決まってんだろ」'],
 [14,'「小僧、負けた者は『次こそ』と言って帰る。勝ってばかりの者には、だれが『次』をくれるのだ」'],
 [2,'「では、参ろう。負けの数なら、拙者に並ぶ者はおらぬ。ひとつ、分けてやらねばな」']],
+bo:[[54,'「また来たか。何人目だ……いや、数えるのは、やめたのだった」'],
+[2,'「一手、お手合わせ願いたい。拙者の名は」'],
+[54,'「名は要らん。覚えても、二度とは来ない。みな、そうだった」'],
+[43,'「なんだよ、感じ悪いな！ 負けてから、泣くなよ！」'],
+[54,'「負ける？ おれが？ ……それは、いい。<b>おれに勝つまで、帰さん</b>。さあ、抜け！」']],
 end:[[-2,'老剣豪の膝が、床についた。刀が手を離れ、からん、と鳴る。長い、長い静けさ。'],
 [54,'「……膝が、つめたい。なんだ、これは。床とは、こんなにつめたいものだったのか」'],
 [54,'「はは。ははは！ 負けた！ おれが、負けたぞ！ おい、だれか見ていたか！」'],
@@ -793,6 +856,12 @@ on:[[-2,'石の階段の上に、大きな法廷がある。扉には『嘘を�
 [47,'「『元気だよ』がいちばん多い嘘だからなあ。わしも、毎朝ついておる」'],
 [9,'「嘘のない街か。静かで、清潔で、……だれも、だれかをかばえない街だね」'],
 [27,'「では諸君、胸を張りたまえ。嘘つきが、ほんとうのことを言いに行くのだ」']],
+bo:[[55,'「静粛に。これより、開廷する」'],
+[27,'「裁判長、まずは弁明を聞いてくれたまえ。私は、生まれてこのかた」'],
+[55,'「嘘だ」'],
+[27,'「……まだ、何も言っておらんのだが」'],
+[9,'「ふふ。でも、言うつもりだったろう？」'],
+[55,'「嘘つきが三人とは、都合がよい。<b>判決は、もう決まっている</b>」']],
 end:[[55,'「なぜ、倒れぬ。嘘は、罪だ。罪でなければ、ならぬのだ」'],
 [47,'「裁判長、三つ聞くぞ。わしの流儀でな。一つ目。お前さん、嘘をついたことは？」'],
 [55,'「ない」'],
@@ -1781,7 +1850,7 @@ ACT.ans=v=>{const r=res_;if(!r)return;res_=null;if(keep_)return r(+v);modal.clas
 // 会話：台詞だけを入れ替え、画面は作り直さない（作り直すとチラつく）
 const say=async(who,lines,ttl)=>{let n=0;for(const t of lines){n++;const h=`${t}${ttl?`<i class="pgn">${n}/${lines.length}</i>`:''}`;await new Promise(r=>{if(n>1&&$('.dlg .box',modal))$('.box',modal).innerHTML=h;else{modal.innerHTML=`<div class="ov dlg ${ttl?'tal':''}" data-a="ans" data-v="0">${ttl?`<div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div>`:''}<div class="who">${who<0?NAVI:art(who)}</div><div class="nmw">${who<0?'ダイス卿':SP[who].n}</div><div class="box">${h}</div></div>`;modal.classList.add('on')}keep_=n<lines.length;res_=r})}};
 // 掛け合い：全員を並べておき、話し手だけを明るくする。c=[[話し手,台詞]…]（話し手-2は語り）
-const scene=async(c,ttl)=>{const ids=[...new Set(c.map(q=>q[0]))].filter(i=>i>=0).sort((a,b)=>(a>=50)-(b>=50)),n=ids.length,ow=PIC['bg_'+Object.keys(SIDE).find(k=>SIDE[k].n===ttl[1])];modal.innerHTML=`<div class="ov dlg scn${ow?' own':''}"${ow?` style="--city:url(${ow})"`:''} data-a="ans" data-v="0"><div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div><button class="skp" data-a="ans" data-v="9">とばす</button><div class="cast">${ids.map((i,q)=>`<div data-w="${i}" style="left:${n<2?16:-12+q*(56/(n-1))}%">${art(i)}</div>`).join('')}</div><div class="nmw"></div><div class="box"></div></div>`;modal.classList.add('on');
+const scene=async(c,ttl,bs)=>{const ids=[...new Set(c.map(q=>q[0]))].filter(i=>i>=0).sort((a,b)=>(a>=50||a===bs)-(b>=50||b===bs)),n=ids.length,ow=PIC['bg_'+Object.keys(SIDE).find(k=>SIDE[k].n===ttl[1])];modal.innerHTML=`<div class="ov dlg scn${ow?' own':''}"${ow?` style="--city:url(${ow})"`:''} data-a="ans" data-v="0"><div class="tlt"><small>${ttl[0]}</small>${ttl[1]}</div><button class="skp" data-a="ans" data-v="9">とばす</button><div class="cast">${ids.map((i,q)=>`<div data-w="${i}" style="left:${n<2?20:-12+q*(56/(n-1))}%">${art(i)}</div>`).join('')}</div><div class="nmw"></div><div class="box"></div></div>`;modal.classList.add('on');
 for(let k=0;k<c.length;k++){const [w,t]=c[k],m=$('.nmw',modal);$$('.cast>div',modal).forEach(d=>d.classList.toggle('on',+d.dataset.w===w));m.style.visibility=w<0?'hidden':'';m.textContent=w<0?'語り':SP[w].n;$('.box',modal).innerHTML=`${t}<i class="pgn">${k+1}/${c.length}</i>`;$('.box',modal).classList.toggle('nar',w<0);const v=await new Promise(r=>{keep_=k<c.length-1;res_=r});if(v===9){keep_=false;modal.classList.remove('on');modal.innerHTML='';return}}};
 const tut=async(k,lines)=>{if(S.tut[k])return;S.tut[k]=1;save();await say(-1,lines)};
 const note=(t,h,btn='次へ')=>ask(`<div class="mt">${rs(t)}</div><div class="pane">${h}</div>`,[{t:btn,c:'r'}]);
@@ -1825,7 +1894,7 @@ const got=i=>S.dex[i]===2,sdOpen=k=>S.clear>0&&(S.sd[k]>0||SIDE[k].pt.every(got)
 let stT=0;ACT.stt=v=>{stT=+v;ACT.stages()};
 const stTab=()=>`<div class="dxt stt"><button data-a="stt" data-v="0" class="${stT?'':'on'}">夜<small>ひと夜ずつ、朝へ</small></button><button data-a="stt" data-v="1" class="${stT?'on':''}">外伝${sdNew()?'<em>新</em>':''}<small>決まった三人の物語</small></button></div>`;
 const sdList=()=>Object.entries(SIDE).map(([k,s])=>{const lk=S.clear<1,nd=!lk&&!sdOpen(k);return `<button class="stg sd ${lk||nd?'lock':PIC['bg_'+k]?'own':''}" style="--sa:${s.a};--so:${s.o}${PIC['bg_'+k]?`;--city:url(${PIC['bg_'+k]})`:''}" data-a="side" data-v="${k}" ${lk?'disabled':''}>${S.dex[s.boss]===2||lk?art(s.boss):`<div class="slh">${art(s.boss)}</div>`}${S.gr[k]?`<span class="grd">${GR[S.gr[k]]}</span>`:''}<h2>${lk?'？？？':s.n}</h2><p>${lk?`「${STAGES[0].n}」を踏破すると開く`:nd?`<b>この三人を手に入れると開く（${s.pt.filter(got).length}/3）</b><br>押すと、会いかたがわかる`:`<b>編成固定・Lv${s.plv}</b>${S.sd[k]?` 踏破${S.sd[k]}回`:''}<br>${s.d}`}</p>${lk?'':`<span class="ptr">${s.pt.map(i=>`<i class="${nd&&!got(i)?'no':''}" style="--e:${EL[SP[i].e].c}">${art(i,'',1)}</i>`).join('')}</span>`}${!lk&&!nd&&!S.sd[k]?'<span class="nxt">新しい外伝</span>':''}</button>`}).join('')+'<div class="pane" style="font-size:14px">外伝では、決まった三人の力を借ります。自分の編成やLvは関係ありません。経験値とコインは、いつもの仲間が受け取ります。</div>';
-ACT.side=async k=>{const s=SIDE[k];if(!s||S.clear<1)return;if(!sdOpen(k)){await note('まだ開かない',`<b>${s.n}</b>へ向かう三人を、全員<b>一度でも手に入れる</b>と開きます。<div class="ptl">${s.pt.map(i=>`<div class="${got(i)?'':'no'}">${art(i,'',1)}<b>${SP[i].n}</b>${got(i)?'入手ずみ':'まだ'}</div>`).join('')}</div>${s.pt.filter(i=>!got(i)).map(i=>`<b>${SP[i].n}</b><ul class="whr">${where(i)}</ul>`).join('')}`,'わかった');return}const v=await ask(`<div class="mt">${rs('外伝')}</div><div class="pane"><h2>${s.n}</h2>${s.d}<div class="ptl">${s.pt.map(i=>`<div>${art(i,'',1)}<b>${SP[i].n}</b>${elB(SP[i].e)}Lv${s.plv}</div>`).join('')}</div>主を倒すと${S.dex[s.boss]===2?`<b>${SP[s.boss].n}</b>の共鳴が上がる。`:'、<b>★5の新しいノクト</b>が仲間になる。'}</div>`,[{t:'この三人で挑む',c:'r'},S.sd[k]?{t:'会話を読み返す',c:'k'}:null,{t:'もどる'}]);if(v===1){await scene(s.on,['はじまり',s.n]);await scene(s.end,['おわり',s.n]);return}if(v)return;if(S.run&&await ask('<div class="pane">途中の盤があります。外伝を始めると、その盤は消えます。</div>',[{t:'やめる'},{t:'外伝を始める',c:'r'}])!==1)return;newRun(k);await wipe(board);await scene(s.on,['外伝',s.n])};
+ACT.side=async k=>{const s=SIDE[k];if(!s||S.clear<1)return;if(!sdOpen(k)){await note('まだ開かない',`<b>${s.n}</b>へ向かう三人を、全員<b>一度でも手に入れる</b>と開きます。<div class="ptl">${s.pt.map(i=>`<div class="${got(i)?'':'no'}">${art(i,'',1)}<b>${SP[i].n}</b>${got(i)?'入手ずみ':'まだ'}</div>`).join('')}</div>${s.pt.filter(i=>!got(i)).map(i=>`<b>${SP[i].n}</b><ul class="whr">${where(i)}</ul>`).join('')}`,'わかった');return}const v=await ask(`<div class="mt">${rs('外伝')}</div><div class="pane"><h2>${s.n}</h2>${s.d}<div class="ptl">${s.pt.map(i=>`<div>${art(i,'',1)}<b>${SP[i].n}</b>${elB(SP[i].e)}Lv${s.plv}</div>`).join('')}</div>主を倒すと${S.dex[s.boss]===2?`<b>${SP[s.boss].n}</b>の共鳴が上がる。`:'、<b>★5の新しいノクト</b>が仲間になる。'}</div>`,[{t:'この三人で挑む',c:'r'},S.sd[k]?{t:'会話を読み返す',c:'k'}:null,{t:'もどる'}]);if(v===1){await scene(s.on,['はじまり',s.n]);await scene(s.bo,['決戦',s.n]);await scene(s.end,['おわり',s.n]);return}if(v)return;if(S.run&&await ask('<div class="pane">途中の盤があります。外伝を始めると、その盤は消えます。</div>',[{t:'やめる'},{t:'外伝を始める',c:'r'}])!==1)return;newRun(k);await wipe(board);await scene(s.on,['外伝',s.n])};
 ACT.stages=()=>{theme(Math.min(S.clear,5));draw(`${bg('dim')}${top_()}<div class="head">${rs('どの夜へ？')}</div><div class="body">${S.run?`<button class="btn" data-a="resume" style="margin-bottom:14px">つづきから：${STAGES[S.run.st].n}<small>夜明けまで ${Math.max(0,S.run.turn)} ターン</small></button>`:''}${S.clear>0||stT?stTab():''}${stT?sdList():STAGES.map((s,i)=>{const lk=i===END?S.clear<3:i>S.clear,rk=S.rk[i]||0,lv=stLv(i),nx=S.clear<END?S.clear:-1,nw=new Set([...s.pool,s.boss].filter(q=>q>=0&&S.dex[q]!==2)).size;return `<button class="stg ${lk?'lock':''}" style="--sa:${s.a};--so:${s.o}" data-a="go" data-v="${i}" ${lk?'disabled':''}>${s.boss===30&&S.dex[30]!==2&&!lk?`<div style="filter:brightness(0)">${art(30)}</div>`:s.boss>=0||!lk?art(s.boss>=0?s.boss:3):''}${S.gr[i]&&!lk?`<span class="grd">${GR[S.gr[i]]}</span>`:''}<h2>${lk?'？？？':s.n}</h2><p>${lk?'前の夜を踏破すると開く':`<b>推奨Lv${lv}</b>${i<S.clear&&i<END?(rk?` 深さ${rk}踏破`:' 踏破済み'):''}<br>${s.d}${nw?`<br><span class="nwn">まだ仲間にいないノクト ${nw}体</span>`:''}`}</p>${i===nx?'<span class="nxt">次の夜</span>':''}</button>`}).join('')}</div>`);const q=$('.stg .nxt');if(q){const B_=$('.body'),t=q.parentNode;B_.scrollTop=Math.max(0,t.offsetTop-B_.clientHeight*.3)}};
 const stLv=i=>STAGES[i].lv+(i===END?S.endless*5+(S.clear>=END?14:0):0);
 const RKN=['ふつうの夜','深さ1','深さ2','深さ3'];
@@ -2000,7 +2069,7 @@ const burst=(x,y,e)=>BRS[e]&&el(`<div class="brs" style="left:${x}px;top:${y}px;
 // 選んだカードで減るHPの見込み
 const pred=(k,e,i)=>{const s=SK[k.s];if(!(s.p||s.dp)||e.hp<=0)return 0;if(s.t==='rnd'&&alive().length>1||s.t==='one'&&i!==B.tg)return 0;const h=s.h||1,v=val(k,e);let t=v*h;if(gimB()&&e.id===15&&!B.fe)t-=Math.floor(v/2);return Math.max(0,t-(e.bl||0))};
 async function fight(k,qs){const r=S.run,P=STAGES[r.st].pool,prog=Math.round(ns_(r.pos).lv/r.ns[r.ns.length-1].lv*2),lv=r.lv+(k===2?2:prog);let ids;
- if(k===2){await say(r.boss,[BOSST[r.boss]]);const h=heal(maxHP()*.1);if(h)toast(`決戦前の差し入れ HP+${h}`);ids=[r.boss]}
+ if(k===2){await scene(preB(r),['決戦',STAGES[r.st].n],r.boss);const h=heal(maxHP()*.1);if(h)toast(`決戦前の差し入れ HP+${h}`);ids=[r.boss]}
  else if(k===1)ids=[(r.st===END||r.st===5||r.rank>0)&&rnd(100)<12?pick(RARE):pick(P.filter(i=>SP[i].r>1))];else{const n=r.st===0&&prog===0?1+rnd(2):2+(rnd(3)===0?1:0);ids=shuf([...new Set(P)]).slice(0,n)}
  if(qs)await ask(`<div class="mt">${rs('舞台')}</div><div class="pane">幕が上がる。今夜のお題は――<br><b style="font-size:20px">${qs[0]}</b><br>こなせば、お宝がひとつ贈られる。</div>`,[{t:'幕を開ける',c:'r'}]);ids.forEach(i=>S.dex[i]=S.dex[i]||1);const D=deck().filter(c=>has(13)||!r.tired.includes(c.k));D.forEach(c=>{if(r.hot.includes(c.k))c.hot=1});const O=shuf(D.filter(c=>!c.hot)).concat(D.filter(c=>c.hot));r.hot=[];
  B={k,lv,es:ids.map(i=>mkE(i,lv,k)),dr:O,lp:0,cn:0,tw:0,ecl:0,nfz:0,ngu:0,h:[],di:[],en:3,bl:0,mi:0,cu:0,die:1,turn:0,sel:-1,tg:0,uid:0,ue:[],jd:[],busy:1,qs,rs:0,mx:0,ac:0,hurt:0,lk:LINK(PT())[2]};

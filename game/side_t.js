@@ -51,8 +51,8 @@ const run=async(b,n,w,h)=>{
     ok('引き継ぎコード',await E(()=>{const d=dec(enc());return !!d&&d.run.st==='s0'&&!!d.sd}));
     await g.click('[data-a=resume]');await W(1000);
     ok('再開しても三人',await E(m=>PT().join()==='41,48,46'&&maxHP()===m,mx));
-    await E(()=>{const r=S.run;r.pos=r.ns.length-1;r.hp=maxHP();window.P=settle();return 1});await W(500);await shot(200);
-    await g.mouse.click(w/2,h-60);await W(1500);await shot(1500);
+    await E(()=>{const r=S.run;r.pos=r.ns.length-1;r.hp=maxHP();window.P=settle();return 1});await W(500);
+    const nb=await talk(1);ok('主の前の会話',nb===5,nb);await W(1500);await shot(1500);
     ok('糸で1枚縛られる',await E(()=>B.h.filter(k=>k.th).length===1&&!!$('.gc.th')));
     ok('縛られた札は使えない',await E(async()=>{const i=B.h.findIndex(k=>k.th),e=B.en,z=B.h.length;await playC(i);return B.h.length===z&&B.en===e}));
     ok('弱点で切れる',await E(async()=>{B.en=9;const k=B.h.find(q=>!q.th);k.s='c1';await playC(B.h.indexOf(k));return B.h.every(q=>!q.th)}));
@@ -63,7 +63,7 @@ const run=async(b,n,w,h)=>{
     await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});await W(900);await shot(200);
     await g.click('#modal .btn.r');await W(900);
     const n1=await talk(6);ok('終わりの会話10',n1===10,n1);
-    ok('台詞がすべて箱に収まる',seen.length===19&&seen.every(s=>!s.over),JSON.stringify(seen.filter(s=>s.over)));
+    ok('台詞がすべて箱に収まる',seen.length===24&&seen.every(s=>!s.over),JSON.stringify(seen.filter(s=>s.over)));
     const NM={41:'ゼンマイ姫',48:'ウツロ鎧',46:'イトマキ',50:'マリエッタ'};
     ok('話し手の表示',seen.every(s=>s.on==null||s.n===NM[s.on]));
     await shot(500);
@@ -76,7 +76,7 @@ const run=async(b,n,w,h)=>{
     await E(()=>{stT=1;ACT.stages()});await shot(300);
     await g.click('.stg.sd');await W(200);
     ok('読み返しボタン',await E(()=>$$('#modal .btn').length)===3);
-    await g.click('#modal .btn.k');await W(200);await g.click('.skp');await W(100);await g.click('.skp');await W(100);
+    await g.click('#modal .btn.k');await W(200);for(let i=0;i<3;i++){await g.click('.skp');await W(100)}
     ok('とばせる',await E(()=>!modal.classList.contains('on')&&!keep_));
     await E(async()=>{newRun('s0');await wipe(board);S.run.pos=S.run.ns.length-1;lose();return 1});await W(400);
     ok('敗北の助言',await E(()=>/操り糸/.test(modal.innerText)&&/ほどけない人形館/.test(modal.innerText)));await shot(200);
@@ -134,12 +134,12 @@ const more=async(b,n,w,h,id)=>{
     await g.click('#modal .btn.r');await W(1100);
     const a=await talk(3);
     ok('固定編成',await E(k=>PT().join()===SIDE[k].pt.join()&&S.run.st===k&&S.run.hp===maxHP(),id));
-    await E(()=>{const r=S.run;r.pos=r.ns.length-1;settle();return 1});await shot(700);
-    await g.mouse.click(w/2,h-60);await W(1500);await shot(1500);
+    await E(()=>{const r=S.run;r.pos=r.ns.length-1;settle();return 1});await W(700);
+    const m=await talk(2);ok('主の前の会話',m.length===await E(k=>SIDE[k].bo.length,id),m.length);await W(1500);await shot(1500);
     await x.gim(g,E,W,ok,n);await shot();
     await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});await W(900);await g.click('#modal .btn.r');await W(900);
     const z=await talk(5);await shot();
-    const all=a.concat(z);ok('会話の数',all.length===await E(k=>SIDE[k].on.length+SIDE[k].end.length,id),all.length);
+    const all=a.concat(m,z);ok('会話の数',all.length===await E(k=>SIDE[k].on.length+SIDE[k].bo.length+SIDE[k].end.length,id),all.length);
     ok('台詞が収まり、話し手が正しい',all.every(s=>!s.over&&(!s.on||s.on===s.n)),JSON.stringify(all.filter(s=>s.over||s.on&&s.on!==s.n)));
     ok('性格がある',await E(i=>!!PERS[SP[i].per]&&SP[i].e<5,x.boss));
     ok('主が仲間入り',await E(k=>!!S.own[k.boss]&&S.sd[k.id]===1&&!S.run,{boss:x.boss,id}));

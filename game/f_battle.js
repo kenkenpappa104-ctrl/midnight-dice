@@ -14,7 +14,7 @@ const burst=(x,y,e)=>BRS[e]&&el(`<div class="brs" style="left:${x}px;top:${y}px;
 // 選んだカードで減るHPの見込み
 const pred=(k,e,i)=>{const s=SK[k.s];if(!(s.p||s.dp)||e.hp<=0)return 0;if(s.t==='rnd'&&alive().length>1||s.t==='one'&&i!==B.tg)return 0;const h=s.h||1,v=val(k,e);let t=v*h;if(gimB()&&e.id===15&&!B.fe)t-=Math.floor(v/2);return Math.max(0,t-(e.bl||0))};
 async function fight(k,qs){const r=S.run,P=STAGES[r.st].pool,prog=Math.round(ns_(r.pos).lv/r.ns[r.ns.length-1].lv*2),lv=r.lv+(k===2?2:prog);let ids;
- if(k===2){await say(r.boss,[BOSST[r.boss]]);const h=heal(maxHP()*.1);if(h)toast(`決戦前の差し入れ HP+${h}`);ids=[r.boss]}
+ if(k===2){await scene(preB(r),['決戦',STAGES[r.st].n],r.boss);const h=heal(maxHP()*.1);if(h)toast(`決戦前の差し入れ HP+${h}`);ids=[r.boss]}
  else if(k===1)ids=[(r.st===END||r.st===5||r.rank>0)&&rnd(100)<12?pick(RARE):pick(P.filter(i=>SP[i].r>1))];else{const n=r.st===0&&prog===0?1+rnd(2):2+(rnd(3)===0?1:0);ids=shuf([...new Set(P)]).slice(0,n)}
  if(qs)await ask(`<div class="mt">${rs('舞台')}</div><div class="pane">幕が上がる。今夜のお題は――<br><b style="font-size:20px">${qs[0]}</b><br>こなせば、お宝がひとつ贈られる。</div>`,[{t:'幕を開ける',c:'r'}]);ids.forEach(i=>S.dex[i]=S.dex[i]||1);const D=deck().filter(c=>has(13)||!r.tired.includes(c.k));D.forEach(c=>{if(r.hot.includes(c.k))c.hot=1});const O=shuf(D.filter(c=>!c.hot)).concat(D.filter(c=>c.hot));r.hot=[];
  B={k,lv,es:ids.map(i=>mkE(i,lv,k)),dr:O,lp:0,cn:0,tw:0,ecl:0,nfz:0,ngu:0,h:[],di:[],en:3,bl:0,mi:0,cu:0,die:1,turn:0,sel:-1,tg:0,uid:0,ue:[],jd:[],busy:1,qs,rs:0,mx:0,ac:0,hurt:0,lk:LINK(PT())[2]};
