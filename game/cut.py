@@ -43,6 +43,7 @@ for n in sys.argv[1:]:
         K=Image.new('L',im.size,255); D=ImageDraw.Draw(K)
         for q in SUB[n]: D.polygon(X(q),fill=0)
         M=ImageChops.darker(M,K.filter(bl))
+    if n in addfix.FN: M=addfix.FN[n](im,M)
     U=np.asarray(M); h,c_=nd.label(U>90); z=np.bincount(h.ravel()); z[0]=0; M=ImageChops.darker(M,Image.fromarray((nd.binary_dilation(z[h]>900,iterations=3)*255).astype('u1')))  # 小さな破片を消す
     if n in addfix.BOLT:  # 稲妻は明るい黄色に光らせる
         K=Image.new('L',im.size,0); D=ImageDraw.Draw(K)

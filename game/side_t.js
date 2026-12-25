@@ -155,6 +155,56 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   ok('予告どおりの数字',await E(async()=>{const e=B.es[0];e.bl=0;B.en=9;B.busy=0;const k=B.h[0];k.s='i3';k.fz=0;const p=val(k,e),h=e.hp;await playC(0);const z=h-e.hp===p;e.hp=h;upd();return z}));
   await E(()=>{const e=B.es[0];e.ph=1;e.mi=1;return 1});await nx();const d=await st();await nx();const f=await st();await nx();const q=await st();ok('後半は満月が2ターン',d[0]===2&&f[0]===2&&q[0]===0&&d[3]==='満月→満月',[d[3],f[3],q[3]].join());
   await E(()=>{B.es[0].ph=0;B.es[0].mi=0;return 1});
+}},s10:{boss:60,name:'オモカゲ',tro:'gb',gim:async(g,E,W,ok,n)=>{
+  const st=()=>E(()=>{const e=B.es[0],k={...B.h[0],s:'i3',pip:B.hd},b=B.hd;const v=val(k,e);B.hd=0;const z=val(k,e);B.hd=b;return[v/z,$('.blm').textContent,$$('.en')[0].classList.contains('hid')]}),nr=(a,b)=>Math.abs(a-b)<.06;
+  const set=o=>E(o=>{B.hd=o.hd;B.lo=o.lo||1;B.hi=o.hi||6;B.fo=0;B.en=9;B.busy=0;B.wh=0;upd();return 1},o),use=(s,p)=>E(async([s,p])=>{const k=B.h[0];k.s=s;k.pip=p;k.fz=0;B.busy=0;B.en=9;const e=B.es[0];e.bl=0;const h=e.hp;await playC(0);const d=h-e.hp;e.hp=h;e.dn=0;e.gd=3;upd();return[B.lo,B.hi,B.fo,d]},[s,p]);
+  await set({hd:4});const a=await st();ok('隠れている間は半分',nr(a[0],.5)&&a[1]==='どこかな 1〜6'&&a[2],a.join());await g.screenshot({path:'hide'+n+'.png'});
+  ok('見つけていない札の見こみで、ばれない',await E(()=>{const e=B.es[0];return new Set([1,2,3,4,5,6].map(p=>{const l=B.lp;B.lp=0;const v=val({...B.h[0],s:'i3',pip:p,fz:1},e);B.lp=l;return v})).size===1}));
+  const b=await use('g1',2),b2=await use('g1',6);ok('上と下のヒント',b.slice(0,3).join()==='3,6,0'&&b2.slice(0,3).join()==='3,5,0',[b,b2].join('|'));
+  const c=await use('i3',4);ok('同じ数字で見つかる',c[2]===1&&nr((await st())[0],1.3)&&(await st())[1]==='見つけた！'&&!(await st())[2],c.join());await g.screenshot({path:'found'+n+'.png'});
+  await E(()=>{while(B.h.length<3)drawC(1);return 1});await set({hd:5});const d=await use('f1',2),m=await st();ok('弱点で場所がわかる',d[0]===5&&d[1]===5&&!d[2]&&m[1]==='5に隠れている',[d,m].join('|'));
+  ok('その数字の札に印',await E(()=>{B.h[0].pip=5;upd();return $$('.hand .gc')[0].classList.contains('hdk')&&/ここ/.test($$('.hand .gc')[0].textContent)}));await g.screenshot({path:'here'+n+'.png'});
+  await set({hd:3});ok('奥義で見つかる',await E(async()=>{const e=B.es[0],h=e.hp;S.run.g=100;B.busy=0;B.all=1;await ACT.ult();const f=B.fo;e.hp=h;e.dn=0;e.gd=3;S.run.g=0;upd();return f===1}));
+  await E(async()=>{const e=B.es[0];e.ph=1;e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return 1});const q=await st();ok('次のターンはまた隠れ、後半は3分の1',nr(q[0],.33)&&q[2],q.join());
+  await E(()=>{B.es[0].ph=0;return 1});
+}},s11:{boss:61,name:'テルミナス',tro:'gc',gim:async(g,E,W,ok,n)=>{
+  const nx=()=>E(async()=>{const e=B.es[0];if(!e.tr)e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const l=9999-S.run.hp;S.run.hp=maxHP();upd();return l}),st=()=>E(()=>{const e=B.es[0];return[e.tm,e.tr||0,e.it.k,$('.blm').textContent,$('.it').textContent]}),hit=()=>E(async()=>{B.en=9;B.busy=0;const e=B.es[0],k=B.h[0];k.s='c1';k.fz=0;const h=e.hp;e.bl=0;await playC(0);e.hp=h;if(e.gd<2)e.gd=2;upd();return 1});
+  const a=await st();ok('3から始まる',a[0]===3&&/発車まで3 止める0\/2/.test(a[3]),a.join());await g.screenshot({path:'tr3'+n+'.png'});
+  await hit();await nx();const b=await st();ok('弱点1枚では進む',b[0]===2,b.join());
+  await hit();await hit();const c=await st();ok('2枚で停車中',/停車中/.test(c[3]),c.join());await nx();ok('数字が止まる',(await st())[0]===2);
+  await nx();await nx();const d=await st();ok('0で汽車が来る',d[1]===1&&d[2]==='big'&&d[3]==='発車！'&&/汽車/.test(d[4]),d.join());await g.screenshot({path:'tr0'+n+'.png'});
+  ok('表示どおりのダメージ',await E(async()=>{const e=B.es[0],w=idmg(e);B.bl=0;S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const l=9999-S.run.hp;S.run.hp=maxHP();upd();return l===w}));
+  const f=await st();ok('また3から',f[0]===3&&!f[1],f.join());
+  await nx();await nx();await nx();ok('ダウンで急停車',await E(async()=>{const e=B.es[0];if(!e.tr)return false;e.gd=1;e.dn=0;B.all=1;B.en=9;B.busy=0;const k=B.h[0];k.s='c1';k.fz=0;const h=e.hp;e.bl=0;await playC(0);const z=e.dn===1&&e.it.k==='cu';e.hp=h;upd();return z}));
+  await E(()=>{B.es[0].ph=1;return 1});await nx();const q=await st();ok('後半は2から',q[0]===2,q.join());await E(()=>{B.es[0].ph=0;return 1});
+}},s12:{boss:62,name:'ユメハミ',tro:'gd',gim:async(g,E,W,ok,n)=>{
+  const nx=()=>E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return B.zz.slice()}),mk=()=>E(()=>$('.blm').textContent);
+  ok('一人眠る',await E(()=>B.zz.length===1&&PT().includes(B.zz[0]))&&/眠り 1人/.test(await mk()),await mk());
+  ok('攻撃も防御も半分',await E(()=>{const z=B.zz,k={...B.h[0],o:z[0],s:'i3'},e=B.es[0],a=val(k,e);B.zz=[];const b=val(k,e);B.zz=z;return Math.abs(a/b-.5)<.06&&mz({o:-1})===1}));
+  ok('札に印',await E(()=>{B.h[0].o=B.zz[0];B.h[0].th=0;upd();const c=$$('.hand .gc')[0];return c.classList.contains('zz')&&/眠/.test(c.textContent)}));await g.screenshot({path:'zz'+n+'.png'});
+  ok('表示どおりに防御が増える',await E(async()=>{const k=B.h[0];k.s='g1';k.fz=0;k.pip=1;B.lp=0;B.en=9;B.busy=0;const w=Math.round(SK.g1.bl*k.m*cm(k)*.5),b=B.bl;await playC(0);return B.bl-b===w}));
+  ok('弱点で目をさます',await E(async()=>{B.en=9;B.busy=0;const e=B.es[0],k=B.h[0];k.s='c1';k.fz=0;const h=e.hp;e.bl=0;await playC(0);e.hp=h;upd();return B.zz.length===0&&!$('.hand .gc.zz')})&&/みんな起きている/.test(await mk()),await mk());
+  let p=await nx(),same=0;for(let i=0;i<4;i++){const q=await nx();if(q[0]===p[0])same++;p=q}ok('続けて同じ仲間は眠らない',!same);
+  await E(()=>{B.es[0].ph=1;return 1});const q=await nx();ok('後半は二人',q.length===2&&q[0]!==q[1],q.join());await g.screenshot({path:'zzz'+n+'.png'});await E(()=>{B.es[0].ph=0;return 1});
+}},s13:{boss:63,name:'セコンダ',tro:'ge',gim:async(g,E,W,ok,n)=>{
+  const nx=()=>E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return 1}),mk=()=>E(()=>$('.blm').textContent);
+  ok('停止中の表示',/停止中/.test(await mk()),await mk());await g.screenshot({path:'st'+n+'.png'});
+  let bad=0;for(let i=0;i<4;i++){await E(()=>{B.di.push(...B.h.splice(2));window._d=B.die;window._h=[...B.h];return 1});await nx();if(!await E(()=>B.die===_d&&_h.every(k=>B.h.includes(k))&&B.h.length===5))bad++}ok('出目と手札が残り、5枚まで引く',!bad,bad);
+  ok('札は増えも減りもしない',await E(()=>new Set([...B.h,...B.dr,...B.di]).size===B.h.length+B.dr.length+B.di.length));
+  ok('弱点で時が動く',await E(async()=>{B.en=9;B.busy=0;const e=B.es[0],k=B.h[0];k.s='t1';k.fz=0;const h=e.hp;e.bl=0;await playC(0);e.hp=h;upd();window._h=[...B.h];window._n=B.di.length;return /時が動く/.test($('.blm').textContent)}));
+  await nx();ok('引き直す',await E(()=>B.st===0&&B.h.length===5&&!_h.every(k=>B.h.includes(k))));
+  const a=await E(()=>{B.es[0].ph=1;upd();return B.es[0].a});await nx();ok('後半は攻撃が上がる',await E(a=>Math.abs(B.es[0].a/a-1.08)<.001,a));ok('後半の表示',/攻撃/.test(await mk()),await mk());await g.screenshot({path:'sth'+n+'.png'});
+  await E(()=>{B.es[0].ph=0;return 1});
+}},s14:{boss:64,name:'ファロス',tro:'gf',gim:async(g,E,W,ok,n)=>{
+  const nx=()=>E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();e.it={k:'big',m:2.5,h:1};upd();return 1}),v=()=>E(()=>[$('.it').textContent,$('.it').className,$('.bh .bf').textContent,$('.blm').textContent,$$('.hand .qd').length].join('|'));
+  await E(()=>{B.es[0].it={k:'big',m:2.5,h:1};upd();return 1});
+  const a=await v();ok('行動が見えない',a.startsWith('？？？|it|')&&a.includes('来る？')&&a.endsWith('|闇夜|0'),a);await g.screenshot({path:'dk'+n+'.png'});
+  const hit=()=>E(async()=>{B.en=9;B.busy=0;const e=B.es[0],k=B.h[0];k.s='w1';k.fz=0;const h=e.hp;e.bl=0;e.gd=3;await playC(0);e.hp=h;upd();return 1});
+  await hit();const b=await v();ok('弱点で光がさす',b.includes('大技')&&!b.includes('来る？')&&b.includes('光がさす'),b);
+  await nx();const c=await v();ok('次のターンも見える',c.includes('大技')&&c.includes('光がさす'),c);await nx();ok('その次は闇夜',(await v()).includes('闇夜'));
+  await E(()=>{B.es[0].ph=1;upd();return 1});const d=await v();ok('後半は手札の数字も隠れる',await E(()=>$$('.hand .qd').length===B.h.length&&B.h.length>0),d);await g.screenshot({path:'dkh'+n+'.png'});
+  await hit();ok('光がさすと数字も戻る',(await v()).endsWith('|0'));
+  await E(()=>{B.es[0].ph=0;return 1});
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 const more=async(b,n,w,h,id)=>{
