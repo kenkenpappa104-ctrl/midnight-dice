@@ -179,3 +179,7 @@ body,html{color:#f3ead6}
 .st u.blm{background:#8c3f4e}
 @media(max-width:340px){.bh .l .n{font-size:20px}}
 @media(max-width:340px){.ptl b{font-size:12px;letter-spacing:-.04em}}
+/* 外伝の専用背景（縦長の絵） */
+.own .bg .ct{background-position:50% 70%;background-size:cover}.own .bg .tn{opacity:.12}.own .bg .fg{opacity:.55}.own .bg.bt .ct{background-position:50% 70%;filter:brightness(.92)}.own .bg.bd .ct{filter:brightness(.72)}
+.dlg.scn.own{background:linear-gradient(#0a0a1466,#0a070c22 45%,#0a070ccc),var(--city) 50% 70%/cover #0d0b10}
+.stg.sd.own{background:linear-gradient(90deg,#0b090ee6 25%,#0b090e55),var(--city) 50% 62%/cover}

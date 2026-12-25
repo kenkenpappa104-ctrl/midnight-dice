@@ -52,6 +52,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
 | `node lost_t.js` | 合体で手放した仲間が、もとのLvで戻るか |
 | `node side_t.js`、`node side_t.js s1 s2 s3` | 外伝（固定編成、会話、主、報酬） |
+| `node bg_t.js s0` | 外伝の専用背景（取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
 | `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全54体のデータと文字切れ |
