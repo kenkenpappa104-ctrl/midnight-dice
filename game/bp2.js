@@ -14,7 +14,7 @@ async function one(b,n,w,h){
   ok('5枚の結果に★3以上',await E(()=>$$('.g5c').length===5&&$$('.g5c').some(c=>+c.querySelector('.nc').dataset.v>=0&&SP[c.querySelector('.nc').dataset.v].r>2)));
   await g.locator('#modal > .ov > .btn').nth(1).click();
   await E(()=>ACT.dex());await g.locator('[data-a=dxf][data-v="4"]').click();
-  ok('図鑑の絞り込み',await E(()=>$$('.grid .nc').length===10));await shot();
+  ok('図鑑の絞り込み',await E(()=>dxE>=0&&$$('.grid .nc').length===SP.filter(s=>s.e===dxE).length));await shot();
   await E(()=>{const i=SP.find(s=>s.r===3&&S.dex[s.id]!==2).id;S.dex[i]=0;ACT.dexi(i)});await shot(500);await g.locator('#modal .btn').last().click();
   ok('会いかたが全員にある',await E(()=>SP.every(p=>p.id===30||where(p.id))));
   ok('合体の候補が正しい',await E(()=>recipes().every(q=>fuseRes(q.a,q.b)===q.f&&!S.own[q.f]&&q.a!==q.b)));

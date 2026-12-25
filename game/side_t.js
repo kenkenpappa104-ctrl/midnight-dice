@@ -97,6 +97,12 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
 }},s2:{boss:52,name:'カルーセラ',tro:'g3',gim:async(g,E,W,ok,n)=>{
   const f=p=>E(async p=>{B.es[0].ph=p;B.en=9;const k=B.h[0];k.s='g1';const a=B.h.slice(1).map(q=>q.pip);await playC(0);const z=B.h.slice(0,a.length).map(q=>q.pip);B.es[0].ph=0;return a.length>0&&a.every((v,i)=>z[i]===(v-1+(p?2:1))%6+1)},p);
   ok('札を使うと数字が進む',await f(0));ok('後半は2つ進む',await f(1));
+}},s3:{boss:53,name:'アペリーナ',tro:'g4',gim:async(g,E,W,ok,n)=>{
+  const f=(p,keep)=>E(async([p,keep])=>{const e=B.es[0];e.ph=p;e.hp=e.max-500;e.po=0;B.h=B.h.slice(0,keep);upd();const t=$('.blm').textContent,h=e.hp,w=eatH(e),m=eat(e);S.run.hp=9999;B.ask=1;await ACT.endt();const z=[h,e.hp,w,m,t,B.h.length+B.di.length+B.dr.length];e.ph=0;return z},[p,keep]);
+  const a=await f(0,5);ok('残すと1枚食べて回復',a[3]===1&&a[1]===a[0]+a[2]&&/^おかわり\d+$/.test(a[4]),a.join());
+  const c=await f(1,5);ok('後半は2枚食べる',c[3]===2&&c[1]===c[0]+c[2]&&c[2]===a[2]*2,c.join());
+  ok('食べた札は捨て札へ戻る',a[5]===c[5],a[5]+','+c[5]);
+  const z=await f(0,0);ok('使い切れば回復しない',z[0]===z[1]&&z[4]==='おかわりなし',z.join());await E(()=>{S.run.hp=maxHP();upd()});
 }}};
 const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;

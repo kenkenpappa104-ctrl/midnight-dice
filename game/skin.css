@@ -178,3 +178,4 @@ body,html{color:#f3ead6}
 .stg.sd.lock .ptr svg{filter:none}.stg.sd.lock .ptr .no svg,.ptl .no svg{filter:brightness(0) opacity(.7)}.stg.sd.lock .ptr .no{background:#4a4650}.ptl .no{color:#b9b0a2}
 .st u.blm{background:#8c3f4e}
 @media(max-width:340px){.bh .l .n{font-size:20px}}
+@media(max-width:340px){.ptl b{font-size:12px;letter-spacing:-.04em}}
