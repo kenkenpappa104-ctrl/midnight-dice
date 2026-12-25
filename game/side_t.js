@@ -25,6 +25,12 @@ const run=async(b,n,w,h)=>{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
     ok('はじめは開いていない',await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.sd=undefined;save();S=norm(JSON.parse(localStorage.getItem(KEY)));hub();ACT.stages();return !$('.stt')&&!sdNew()&&typeof S.sd==='object'}));
     await E(()=>{S.clear=1;S.own[41]=N(3);S.own[0].lv=9;S.tro.g1=0;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};save();hub()});
+    ok('三人がそろうまで開かない',await E(()=>{S.dex[41]=2;S.dex[48]=1;hub();stT=1;ACT.stages();return !sdNew()&&!!$('.stg.sd.lock')&&!$('.stg.sd .nxt')&&/1\/3/.test(scr.innerText)&&$$('.ptr .no').length===2}));await shot(500);
+    await g.click('.stg.sd');await shot();
+    ok('会いかたの案内',await E(()=>/ウツロ鎧/.test(modal.innerText)&&/まだ/.test(modal.innerText)&&$$('.whr',modal).length===2&&$('.ov',modal).scrollWidth<=$('.ov',modal).clientWidth&&!S.run));
+    await g.click('#modal .btn.r');
+    ok('手放した仲間も数える',await E(()=>{S.dex[48]=2;S.dex[46]=2;const r=!S.own[48]&&!S.own[46]&&sdOpen('s0')&&sdNew();stT=0;hub();return r}));
+    ok('踏破ずみなら開いたまま',await E(()=>{const d=S.dex;S.dex={0:2};S.sd.s0=1;const r=sdOpen('s0');S.dex=d;S.sd={};return r&&sdOpen('s0')}));
     ok('アジトに印',await E(()=>/外伝あり/.test(scr.innerText)));
     await g.click('[data-a=stages]');await W(300);await shot();
     await g.click('.stt button:nth-child(2)');await shot();
