@@ -25,7 +25,7 @@ const run=async(b,n,w,h)=>{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
     ok('はじめは開いていない',await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.sd=undefined;save();S=norm(JSON.parse(localStorage.getItem(KEY)));hub();ACT.stages();return !$('.stt')&&!sdNew()&&typeof S.sd==='object'}));
     await E(()=>{S.clear=1;S.own[41]=N(3);S.own[0].lv=9;S.tro.g1=0;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};save();hub()});
-    ok('三人がそろうまで開かない',await E(()=>{S.dex[41]=2;S.dex[48]=1;hub();stT=1;ACT.stages();return !sdNew()&&!!$('.stg.sd.lock')&&!$('.stg.sd .nxt')&&/1\/3/.test(scr.innerText)&&$$('.ptr .no').length===2}));await shot(500);
+    ok('三人がそろうまで開かない',await E(()=>{S.dex[41]=2;S.dex[48]=1;hub();stT=1;ACT.stages();return !sdNew()&&!!$('.stg.sd.lock')&&!$('.stg.sd .nxt')&&/1\/3/.test(scr.innerText)&&$$('.stg.sd[data-v=s0] .ptr .no').length===2}));await shot(500);
     await g.click('.stg.sd');await shot();
     ok('会いかたの案内',await E(()=>/ウツロ鎧/.test(modal.innerText)&&/まだ/.test(modal.innerText)&&$$('.whr',modal).length===2&&$('.ov',modal).scrollWidth<=$('.ov',modal).clientWidth&&!S.run));
     await g.click('#modal .btn.r');
@@ -86,4 +86,45 @@ const run=async(b,n,w,h)=>{
     ok('もう一度踏破で共鳴',await E(()=>{const p=S.own[50].plus;gain(50,1);return S.own[50].plus===p+1}));
   }catch(e){console.log('NG',n,'停止',e.message.slice(0,300))}
 };
-(async()=>{const b=await chromium.launch();await Promise.all([run(b,'s',320,568),run(b,'m',412,892)]);await b.close()})();
+// 2本目以降の外伝：会話、固定編成、主の癖、踏破と仲間入り
+const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
+  ok('回復の量が出る',await E(()=>/回復\d+/.test($('.blm').textContent)));
+  const r=await E(async()=>{B.es[0].hp-=300;const h=B.es[0].hp;S.run.hp=maxHP();B.wh=0;B.ask=1;await ACT.endt();return[h,B.es[0].hp,blm(B.es[0])]});
+  ok('突かないと回復',r[1]===r[0]+r[2],r.join());
+  const q=await E(async()=>{const k=B.h[0];k.s='i1';B.en=9;B.sel=-1;await playC(0);const h=B.es[0].hp,t=$('.blm').textContent;S.run.hp=maxHP();B.ask=1;await ACT.endt();return[h,B.es[0].hp,t]});
+  ok('突くと回復しない',q[0]===q[1]&&q[2]==='回復なし',q.join());
+  ok('後半は増える',await E(()=>{const e=B.es[0],a=blm(e);e.ph=1;const b=blm(e);e.ph=0;return b>a}));
+}},s2:{boss:52,name:'カルーセラ',tro:'g3',gim:async(g,E,W,ok,n)=>{
+  const f=p=>E(async p=>{B.es[0].ph=p;B.en=9;const k=B.h[0];k.s='g1';const a=B.h.slice(1).map(q=>q.pip);await playC(0);const z=B.h.slice(0,a.length).map(q=>q.pip);B.es[0].ph=0;return a.length>0&&a.every((v,i)=>z[i]===(v-1+(p?2:1))%6+1)},p);
+  ok('札を使うと数字が進む',await f(0));ok('後半は2つ進む',await f(1));
+}}};
+const more=async(b,n,w,h,id)=>{
+  const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;
+  g.on('pageerror',e=>console.log('ERR',n,e.message.slice(0,200)));
+  const ok=(t,v,q='')=>console.log(v?'OK':'NG',n,id,t,v?'':q),shot=async(t=350)=>{await W(t);await g.screenshot({path:'se'+id+n+(++c)+'.png'})};
+  const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();await g.mouse.click(w/2,h-60);await W(60)}return seen};
+  try{
+    await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
+    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
+    ok('一覧に出る',await E(k=>!!$(`.stg.sd[data-v=${k}]:not(.lock) .slh`),id));
+    await g.click(`.stg.sd[data-v=${id}]`);await shot();
+    ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));
+    await g.click('#modal .btn.r');await W(1100);
+    const a=await talk(3);
+    ok('固定編成',await E(k=>PT().join()===SIDE[k].pt.join()&&S.run.st===k&&S.run.hp===maxHP(),id));
+    await E(()=>{const r=S.run;r.pos=r.ns.length-1;settle();return 1});await shot(700);
+    await g.mouse.click(w/2,h-60);await W(1500);await shot(1500);
+    await x.gim(g,E,W,ok,n);await shot();
+    await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});await W(900);await g.click('#modal .btn.r');await W(900);
+    const z=await talk(5);await shot();
+    const all=a.concat(z);ok('会話の数',all.length===await E(k=>SIDE[k].on.length+SIDE[k].end.length,id),all.length);
+    ok('台詞が収まり、話し手が正しい',all.every(s=>!s.over&&(!s.on||s.on===s.n)),JSON.stringify(all.filter(s=>s.over||s.on&&s.on!==s.n)));
+    ok('性格がある',await E(i=>!!PERS[SP[i].per]&&SP[i].e<5,x.boss));
+    ok('主が仲間入り',await E(k=>!!S.own[k.boss]&&S.sd[k.id]===1&&!S.run,{boss:x.boss,id}));
+    await g.click('#modal .btn.r');await W(1300);
+    ok('実績',await E(t=>mode==='hub'&&S.tro[t]===1,x.tro));
+    await E(i=>{S.own[i].lv=9;S.party[0]=i;hub();return 1},x.boss);await shot(700);
+    await E(i=>{ACT.noct(i);return 1},x.boss);await shot();
+  }catch(e){console.log('NG',n,id,'停止',e.message.slice(0,300))}
+};
+(async()=>{const b=await chromium.launch();const L=process.argv.slice(2);if(L.length){await Promise.all(L.flatMap(q=>[more(b,'s',320,568,q),more(b,'m',412,892,q)]));await b.close();return}await Promise.all([run(b,'s',320,568),run(b,'m',412,892)]);await b.close()})();

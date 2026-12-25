@@ -55,5 +55,5 @@ for n in sys.argv[1:]:
     d=nd.distance_transform_edt(~al); ring=np.clip(RING+.5-d,0,1)*255
     o=Image.new('RGBA',pad.size,(232,222,200,0)); o.putalpha(Image.fromarray(ring.astype('u1'))); o.alpha_composite(pad)
     o.crop((0,0,1060,1030)).resize((1000,972),1) if 0 else None
-    o=o.resize((1000,1000),1) if n!='n46' else o.crop((129,132,922,925)).resize((1000,1000),1)  # イトマキは小さいので拡大
+    Z_=addfix.ZOOM.get(n);o=(o.crop(Z_) if Z_ else o).resize((1000,1000),1)  # 小さく描かれた絵は拡大
     o.save(f'img/{n}.webp',quality=70,method=6)
