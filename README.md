@@ -51,6 +51,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t3.js` | スマホ3機種を想定した実際のタップ操作 |
 | `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
+| `node lost_t.js` | 合体で手放した仲間が、もとのLvで戻るか |
 | `node side_t.js` | 外伝（固定編成、会話、主、報酬） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |

@@ -120,11 +120,11 @@ const EH=[1.2,1.25,1.2],EA=[2,1.7,1.15];
 
 /* ===== 保存 ===== */
 const KEY='midnight-dice-v1';let S;
-const fresh=()=>({v:1,coin:100,m:2,q:[],talk:{},rk:{},sd:{},it:{po:1,tw:1,sm:0,hg:0,mg:0,fr:0},own:{0:N(1),4:N(1),8:N(1)},party:[0,4,8],dex:{0:2,4:2,8:2},clear:0,endless:0,run:null,snd:1,mus:1,fx:1,vib:1,so:0,gr:{},spd:1,intro:0,tut:{},st:{win:0,all:0,rec:0,fus:0,mv:0,res:0},tro:{}});
+const fresh=()=>({v:1,coin:100,m:2,q:[],talk:{},rk:{},sd:{},lost:{},it:{po:1,tw:1,sm:0,hg:0,mg:0,fr:0},own:{0:N(1),4:N(1),8:N(1)},party:[0,4,8],dex:{0:2,4:2,8:2},clear:0,endless:0,run:null,snd:1,mus:1,fx:1,vib:1,so:0,gr:{},spd:1,intro:0,tut:{},st:{win:0,all:0,rec:0,fus:0,mv:0,res:0},tro:{}});
 const N=lv=>({lv,xp:0,plus:0,ex:null});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 // 古い記録に足りない項目を補う
-const norm=d=>{const f=fresh();for(const k of['q','talk','rk','gr','sd'])d[k]=d[k]||f[k];if(d.mus==null)d.mus=d.snd;for(const k of['fx','vib','so'])if(d[k]==null)d[k]=f[k];d.it={mg:0,fr:0,...d.it};if(!d.m){d.m=2;if(d.run&&d.run.st===3)d.run.st=END}if(d.run)d.run={law:-1,hot:[],pm:{},dup:[],el:0,...d.run};return d};
+const norm=d=>{const f=fresh();for(const k of['q','talk','rk','gr','sd','lost'])d[k]=d[k]||f[k];if(d.mus==null)d.mus=d.snd;for(const k of['fx','vib','so'])if(d[k]==null)d[k]=f[k];d.it={mg:0,fr:0,...d.it};if(!d.m){d.m=2;if(d.run&&d.run.st===3)d.run.st=END}if(d.run)d.run={law:-1,hot:[],pm:{},dup:[],el:0,...d.run};return d};
 try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.v===1)S=norm(d)}catch(e){}
 // 引き継ぎコード：記録を文字にする／読みもどす（こわれたコードは null）
 const enc=()=>'MD1.'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));
@@ -185,8 +185,10 @@ for(let k=0;k<c.length;k++){const [w,t]=c[k],m=$('.nmw',modal);$$('.cast>div',mo
 const tut=async(k,lines)=>{if(S.tut[k])return;S.tut[k]=1;save();await say(-1,lines)};
 const note=(t,h,btn='次へ')=>ask(`<div class="mt">${rs(t)}</div><div class="pane">${h}</div>`,[{t:btn,c:'r'}]);
 const trophies=()=>{for(const t of TRO)if(!S.tro[t[0]]&&t[3](S.st)){S.tro[t[0]]=1;S.coin+=t[4];setTimeout(()=>{toast(`実績「${t[1]}」 +${t[4]}枚`);sfx('get')},300)}save()};
+// 合体で手放したときのLv。もう一度手に入れると、このLvで戻る
+const lostLv=id=>S.own[id]?0:Math.min(CAP,Math.floor(+S.lost[id])||0);
 const gain=(id,lv)=>{ // 仲間入り（重複は共鳴）
- S.dex[id]=2;const o=S.own[id];if(o){if(o.plus<5){o.plus++;return `${SP[id].n}との共鳴が+${o.plus}になった！（威力アップ）`}S.coin+=100;return `共鳴は最大。かわりにコイン100枚を得た`}S.own[id]=N(Math.min(CAP,Math.max(1,lv)));return `${SP[id].n}（Lv${Math.max(1,lv)}）が仲間になった！`};
+ S.dex[id]=2;const o=S.own[id];if(o){if(o.plus<5){o.plus++;return `${SP[id].n}との共鳴が+${o.plus}になった！（威力アップ）`}S.coin+=100;return `共鳴は最大。かわりにコイン100枚を得た`}const b=lostLv(id),L=Math.min(CAP,Math.max(1,lv,b));S.own[id]=N(L);S.lost[id]=0;return b?`${SP[id].n}が、${L>b?'さらに強くなって':'別れたときの強さのまま'}帰ってきた！（Lv${L}）`:`${SP[id].n}（Lv${L}）が仲間になった！`};
 const addXP=(id,x)=>{const o=S.own[id],a=o.lv,b=skills(id,o).length;o.xp+=x;while(o.lv<CAP&&o.xp>=need(o.lv)){o.xp-=need(o.lv);o.lv++}if(o.lv>=CAP)o.xp=0;return{id,a,b:o.lv,nw:skills(id,o).length>b?SK[a<15&&o.lv>=15?'z'+SP[id].e:SP[id].s[o.lv>=8&&a<8?4:3][0]].n:''}};
 const lvRow=u=>{const o=S.own[u.id];return `<div class="lvup">${art(u.id,'',1)}<div style="flex:1">${disp(u.id)} <span class="n">Lv${o.lv}</span>${u.b>u.a?' <b style="color:#e2b250">UP！</b>':''}<div class="bar xp"><i style="width:${o.xp/need(o.lv)*100}%"></i></div>${tAv(u.b)>tAv(u.a)&&talkOK(u.id)?`<span style="color:#e2b250">夜話・${TN[tAv(u.b)-1]}が聞けるようになった</span><br>`:''}${u.nw?`<span style="color:#e2b250">新カード「${u.nw}」${u.a<8&&u.b>=8?'・覚醒！':''}</span>`:''}</div></div>`};
 
