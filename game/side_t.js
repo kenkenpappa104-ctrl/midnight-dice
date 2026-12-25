@@ -119,7 +119,15 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   const c=await f(100,0);ok('ほかの札は負わない',c[0]===0&&!c[2],c.join());
   const d=await f(3,1);ok('倒れはしない',d[0]===2,d.join());
   ok('後半は2つ',await E(async()=>{const e=B.es[0];e.ph=1;e.bl=0;S.run.hp=9999;B.ask=1;await ACT.endt();const z=B.jd.length;e.ph=0;S.run.hp=maxHP();upd();return z===2}));
+}},s6:{boss:56,name:'シランス',tro:'g7',gim:async(g,E,W,ok,n)=>{
+  const f=(p,wk)=>E(async([p,wk])=>{const e=B.es[0];e.ph=p;e.hp=e.max;B.uc=0;B.wh=0;upd();const u=[];let c=0;const tx=()=>$('.st',$$('.en')[0]).textContent;u.push(tx());for(let i=0;i<6;i++){B.busy=0;B.en=9;while(B.h.length<3)drawC(1);if(B.h.length<3)break;const k=B.h[0];k.s=wk&&i===0?'t1':'g1';k.th=k.fz=0;upd();const z=B.uc;await playC(0);if(B.uc>z)c++;u.push(tx())}upd();const r=[c,u,!!$$('.hand .gc').length&&$$('.hand .gc').every(q=>q.textContent.includes('消')),$('.endt').classList.contains('go')];e.ph=0;return r},[p,wk]);
+  const a=await f(0,0);ok('4枚で音が消える',a[0]===4&&a[2]&&a[3]&&/あと4枚/.test(a[1][0])&&/消音/.test(a[1][4]),JSON.stringify(a));
+  const c=await f(1,0);ok('後半は3枚',c[0]===3&&/あと3枚/.test(c[1][0]),JSON.stringify(c));
+  await shotM(g,n);
+  const d=await f(0,1);ok('弱点を突けば外れる',d[0]>4&&!d[2]&&/音が戻った/.test(d[1][1]),JSON.stringify(d));
+  ok('次のターンは数え直す',await E(async()=>{S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const z=B.uc===0&&!B.wh&&/あと4枚/.test($('.st',$$('.en')[0]).textContent);S.run.hp=maxHP();upd();return z}));
 }}};
+const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;
   g.on('pageerror',e=>console.log('ERR',n,e.message.slice(0,200)));
