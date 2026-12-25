@@ -135,6 +135,26 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   const c=await see();ok('後半は4枚',c[0]===Math.min(4,c[2])&&c[1],c.join());
   ok('弱点で封が開く',await E(async()=>{B.en=9;B.busy=0;const k=B.h.find(q=>!q.sl);k.s='t1';k.fz=0;await playC(B.h.indexOf(k));const z=B.h.length>0&&B.h.every(q=>!q.sl);B.es[0].ph=0;return z}));
   ok('捨てた札に封は残らない',await E(async()=>{B.h.forEach(k=>k.sl=1);S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();const z=B.h.filter(k=>k.sl).length;S.run.hp=maxHP();upd();return z===2&&B.di.concat(B.dr).every(k=>!k.sl)}));
+}},s8:{boss:58,name:'カンデラ',tro:'g9',gim:async(g,E,W,ok,n)=>{
+  const all=()=>E(()=>B.dr.length+B.di.length+B.h.length),end=o=>E(async o=>{const e=B.es[0];if(o.ph!=null)e.ph=o.ph;if(o.wh!=null)B.wh=o.wh;const a=e.a;e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return[B.dr.length+B.di.length+B.h.length,B.bn.length,e.a/a]},o),mk=()=>E(()=>$('.blm').textContent);
+  const n0=await all();ok('最初のターンは燃えない',await E(()=>B.bn.length===0));ok('予告が出る',/焚書 1枚/.test(await mk()),await mk());
+  const a=await end({wh:0});ok('1枚燃えて攻撃が上がる',a[0]===n0-1&&a[1]===1&&Math.abs(a[2]-1.04)<.001,[n0,...a].join());
+  ok('山札の欄に出る',await E(()=>/燃 1/.test($('.pile').textContent)));
+  await E(async()=>{B.en=9;B.busy=0;const k=B.h[0];k.s='i1';k.fz=0;await playC(0);return 1});ok('弱点で「燃えない」',/燃えない/.test(await mk()),await mk());
+  const b=await end({});ok('弱点のあとは燃えない',b[1]===1&&b[0]===n0-1,b.join());
+  const c=await end({wh:0,ph:1});ok('後半は2枚',c[1]===3&&c[0]===n0-3,c.join());await W(300);await g.screenshot({path:'burn'+n+'.png'});
+  let d;for(let i=0;i<12;i++)d=await end({wh:0});ok('8枚は必ず残る',d[0]===8&&await E(()=>B.h.length>0&&/燃えない/.test($('.blm').textContent)),d.join());
+  ok('戦闘のあとは元に戻る',await E(n=>deck().length===n,n0));await E(()=>{B.es[0].ph=0;return 1});
+}},s9:{boss:59,name:'ルナリア',tro:'ga',gim:async(g,E,W,ok,n)=>{
+  const st=()=>E(()=>{const e=B.es[0],h=B.h[0],k={...h,s:'i3'};const f=e.mi,r=val(k,e);e.mi=1;const z=val(k,e);const y={...e.it};e.it={k:'at',m:1,h:1};const a1=idmg(e);e.mi=f;const a2=idmg(e);e.it=y;return[moS(e),r/z,a2/a1,$('.blm').textContent]});
+  const nx=()=>E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=9999;B.busy=0;B.ask=1;await ACT.endt();S.run.hp=maxHP();upd();return 1});const nr=(a,b)=>Math.abs(a-b)<.08;
+  const a=await st();ok('新月は半分',a[0]===0&&nr(a[1],.5)&&nr(a[2],1)&&a[3]==='新月→半月',a.join());await g.screenshot({path:'moon0'+n+'.png'});
+  await nx();const b=await st();ok('半月',b[0]===1&&b[3]==='半月→満月',b.join());
+  await nx();const c=await st();ok('満月は攻撃も被ダメージも上がる',c[0]===2&&nr(c[1],1.5)&&nr(c[2],1.4)&&c[3]==='満月→新月',c.join());await g.screenshot({path:'moon2'+n+'.png'});
+  ok('奥義などにもかかる',await E(async()=>{const e=B.es[0],h=e.hp;e.bl=0;const z=await dmg(0,10,{raw:1,q:1});e.hp=h;upd();return z===15}));
+  ok('予告どおりの数字',await E(async()=>{const e=B.es[0];e.bl=0;B.en=9;B.busy=0;const k=B.h[0];k.s='i3';k.fz=0;const p=val(k,e),h=e.hp;await playC(0);const z=h-e.hp===p;e.hp=h;upd();return z}));
+  await E(()=>{const e=B.es[0];e.ph=1;e.mi=1;return 1});await nx();const d=await st();await nx();const f=await st();await nx();const q=await st();ok('後半は満月が2ターン',d[0]===2&&f[0]===2&&q[0]===0&&d[3]==='満月→満月',[d[3],f[3],q[3]].join());
+  await E(()=>{B.es[0].ph=0;B.es[0].mi=0;return 1});
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 const more=async(b,n,w,h,id)=>{
