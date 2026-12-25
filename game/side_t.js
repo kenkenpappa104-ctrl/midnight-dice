@@ -112,6 +112,13 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   const c=await f(0,['w1','g1','w1']);ok('援の札でも戻る',fu(c[0])&&fu(c[2]),JSON.stringify(c));
   const d=await f(1,['f1','w1','f1']);ok('後半は使った属性すべて',fu(d[0])&&fu(d[1])&&hf(d[2]),JSON.stringify(d));
   ok('見切りの印',await E(()=>{const e=B.es[0];e.ph=1;upd();const t=$('.blm').textContent;e.ph=0;return /炎/.test(t)&&/風/.test(t)}));
+}},s5:{boss:55,name:'ユスティス',tro:'g6',gim:async(g,E,W,ok,n)=>{
+  ok('はじめは数字1つ、手札にある',await E(()=>B.jd.length===1&&B.h.some(jd_)&&$('.blm').textContent.includes(B.jd[0])));
+  const f=(hp,sin)=>E(async([hp,sin])=>{const k=B.h[0];k.s='g1';B.jd=[sin?k.pip:k.pip%6+1];B.en=9;S.run.hp=hp;upd();const m=$$('.hand .gc.jd').some(c=>+c.dataset.u===k.u);await playC(0);return[hp-S.run.hp,jdH(),m]},[hp,sin]);
+  const a=await f(100,1);ok('罪の札は傷を負う',a[0]===a[1]&&a[2],a.join());
+  const c=await f(100,0);ok('ほかの札は負わない',c[0]===0&&!c[2],c.join());
+  const d=await f(3,1);ok('倒れはしない',d[0]===2,d.join());
+  ok('後半は2つ',await E(async()=>{const e=B.es[0];e.ph=1;e.bl=0;S.run.hp=9999;B.ask=1;await ACT.endt();const z=B.jd.length;e.ph=0;S.run.hp=maxHP();upd();return z===2}));
 }}};
 const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;

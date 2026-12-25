@@ -183,3 +183,4 @@ body,html{color:#f3ead6}
 .own .bg .ct{background-position:50% 70%;background-size:cover}.own .bg .tn{opacity:.12}.own .bg .fg{opacity:.55}.own .bg.bt .ct{background-position:50% 70%;filter:brightness(.92)}.own .bg.bd .ct{filter:brightness(.72)}
 .dlg.scn.own{background:linear-gradient(#0a0a1466,#0a070c22 45%,#0a070ccc),var(--city) 50% 70%/cover #0d0b10}
 .stg.sd.own{background:linear-gradient(90deg,#0b090ee6 25%,#0b090e55),var(--city) 50% 62%/cover}
+.hand .gc.jd::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;box-shadow:inset 0 0 0 3px #d4342a,inset 0 0 14px #d4342aaa}
