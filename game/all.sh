@@ -5,7 +5,7 @@ timeout 170 node side_t.js s5 s6 s7 > a7.txt 2>&1 &
 timeout 110 node side_t.js s8 s9 > a8.txt 2>&1 &
 wait
 timeout 110 node side_t.js > a9.txt 2>&1 &
-timeout 110 node side_t.js s10 s11 > a10.txt 2>&1 &
+timeout 110 node side_t.js s10 s11 s15 > a10.txt 2>&1 &
 timeout 110 node side_t.js s12 s13 s14 > a11.txt 2>&1 &
 wait
 timeout 60 node bg_t.js s8 > b8.txt 2>&1 &

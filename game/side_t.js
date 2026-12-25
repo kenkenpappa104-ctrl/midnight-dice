@@ -205,6 +205,17 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   await E(()=>{B.es[0].ph=1;upd();return 1});const d=await v();ok('後半は手札の数字も隠れる',await E(()=>$$('.hand .qd').length===B.h.length&&B.h.length>0),d);await g.screenshot({path:'dkh'+n+'.png'});
   await hit();ok('光がさすと数字も戻る',(await v()).endsWith('|0'));
   await E(()=>{B.es[0].ph=0;return 1});
+}},s15:{boss:65,name:'トモリビ',tro:'gg',gim:async(g,E,W,ok,n)=>{
+  const nx=()=>E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=maxHP();const h=S.run.hp,w=brN()*brD();B.busy=0;B.ask=1;await ACT.endt();const l=h-S.run.hp;S.run.hp=maxHP();upd();return[l,w,brN()]}),mk=()=>E(()=>$('.blm').textContent);
+  ok('1枚に火がつく',await E(()=>brN()===1&&$$('.hand .gc.br').length===1)&&/火 1枚 残すと-/.test(await mk()),await mk());await g.screenshot({path:'br'+n+'.png'});
+  ok('効き目1.5倍',await E(()=>{const e=B.es[0],k={...B.h[0],s:'i3',br:0},a=val(k,e);k.br=1;return Math.abs(val(k,e)/a-1.5)<.05}));
+  ok('火の札を使うと消える',await E(async()=>{B.en=9;B.busy=0;const i=B.h.findIndex(k=>k.br),k=B.h[i];k.s='p1';k.fz=0;const e=B.es[0],h=e.hp;e.bl=0;await playC(i);e.hp=h;upd();return brN()===0}));
+  const a=await nx();ok('使えばやけどしない',a[0]===0&&a[2]===1,a.join());
+  const b=await nx();ok('残すと表示どおりやけど',b[1]>0&&b[0]===b[1],b.join());
+  ok('やけどでは倒れない',await E(async()=>{const e=B.es[0];e.it={k:'gd'};S.run.hp=2;B.busy=0;B.ask=1;await ACT.endt();const v=S.run.hp;S.run.hp=maxHP();upd();return v===1}));
+  ok('弱点で火が消える',await E(async()=>{B.en=9;B.busy=0;const e=B.es[0],i=B.h.findIndex(k=>!k.br),k=B.h[i];k.s='i1';k.fz=0;const h=e.hp;e.bl=0;await playC(i);e.hp=h;upd();return brN()===0&&!$('.hand .gc.br')}));
+  let bad=0;for(let i=0;i<5;i++){await nx();if(await E(()=>brN()!==1||[...B.dr,...B.di].some(k=>k.br)))bad++}ok('火は手札だけ、毎ターン1枚',!bad,bad);
+  await E(()=>{B.es[0].ph=1;return 1});const c=await nx();ok('後半は2枚',c[2]===2,c.join());await g.screenshot({path:'brh'+n+'.png'});await E(()=>{B.es[0].ph=0;return 1});
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 const more=async(b,n,w,h,id)=>{
