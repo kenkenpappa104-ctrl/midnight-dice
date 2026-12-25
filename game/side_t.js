@@ -105,6 +105,13 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   const c=await f(1,5);ok('後半は2枚食べる',c[3]===2&&c[1]===c[0]+c[2]&&c[2]===a[2]*2,c.join());
   ok('食べた札は捨て札へ戻る',a[5]===c[5],a[5]+','+c[5]);
   const z=await f(0,0);ok('使い切れば回復しない',z[0]===z[1]&&z[4]==='おかわりなし',z.join());await E(()=>{S.run.hp=maxHP();upd()});
+}},s4:{boss:54,name:'ライゴウ',tro:'g5',gim:async(g,E,W,ok,n)=>{
+  const f=(p,l)=>E(async([p,l])=>{const e=B.es[0];e.ph=p;e.hp=e.max;e.bl=0;e.dn=0;B.ue=[];B.di.push(...B.h.splice(4));while(B.h.length<4)drawC(1);const out=[];B.h.forEach((k,i)=>{k.s=l[i]||'g2';k.pip=1;k.hot=0;k.fz=0});for(let i=0;i<l.length;i++){B.en=9;B.lp=6;B.cn=0;e.dn=0;e.gd=3;const k=B.h.find(q=>q.s===l[i]);B.die=6;const u=B.ue;B.ue=[];const full=val(k,e);B.ue=u;upd();const tag=!!$$('.hand .gc').find(c=>+c.dataset.u===k.u&&c.textContent.includes('半減'));const h=e.hp;await playC(B.h.indexOf(k));out.push([full,h-e.hp,tag])}e.ph=0;return out},[p,l]);
+  const hf=a=>Math.abs(a[1]-a[0]/2)<=1&&a[2],fu=a=>a[1]===a[0]&&!a[2];
+  const a=await f(0,['f1','f1','w1','f1']);ok('続けると半分、はさむと戻る',fu(a[0])&&hf(a[1])&&fu(a[2])&&fu(a[3]),JSON.stringify(a));
+  const c=await f(0,['w1','g1','w1']);ok('援の札でも戻る',fu(c[0])&&fu(c[2]),JSON.stringify(c));
+  const d=await f(1,['f1','w1','f1']);ok('後半は使った属性すべて',fu(d[0])&&fu(d[1])&&hf(d[2]),JSON.stringify(d));
+  ok('見切りの印',await E(()=>{const e=B.es[0];e.ph=1;upd();const t=$('.blm').textContent;e.ph=0;return /炎/.test(t)&&/風/.test(t)}));
 }}};
 const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;
