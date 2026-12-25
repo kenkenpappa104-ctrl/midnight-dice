@@ -93,6 +93,8 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   ok('突かないと回復',r[1]===r[0]+r[2],r.join());
   const q=await E(async()=>{const k=B.h[0];k.s='i1';B.en=9;B.sel=-1;await playC(0);const h=B.es[0].hp,t=$('.blm').textContent;S.run.hp=maxHP();B.ask=1;await ACT.endt();return[h,B.es[0].hp,t]});
   ok('突くと回復しない',q[0]===q[1]&&q[2]==='回復なし',q.join());
+  const v=await E(async()=>{const e=B.es[0],k=B.h[0];k.s='i1';e.bl=999;B.wh=0;B.en=9;B.sel=-1;const h=e.hp;await playC(0);const z=[h,e.hp,B.wh,$('.blm').textContent];e.bl=0;upd();return z});
+  ok('防がれても、弱点を突けば数える',v[0]===v[1]&&v[2]===1&&v[3]==='回復なし',v.join());
   ok('後半は増える',await E(()=>{const e=B.es[0],a=blm(e);e.ph=1;const b=blm(e);e.ph=0;return b>a}));
 }},s2:{boss:52,name:'カルーセラ',tro:'g3',gim:async(g,E,W,ok,n)=>{
   const f=p=>E(async p=>{B.es[0].ph=p;B.en=9;const k=B.h[0];k.s='g1';const a=B.h.slice(1).map(q=>q.pip);await playC(0);const z=B.h.slice(0,a.length).map(q=>q.pip);B.es[0].ph=0;return a.length>0&&a.every((v,i)=>z[i]===(v-1+(p?2:1))%6+1)},p);
