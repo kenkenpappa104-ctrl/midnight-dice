@@ -47,7 +47,7 @@ for n in sys.argv[1:]:
     if n in addfix.BOLT:  # 稲妻は明るい黄色に光らせる
         K=Image.new('L',im.size,0); D=ImageDraw.Draw(K)
         for w,q in addfix.BOLT[n]: D.line(X(q),fill=255,width=int(w*k)+3,joint='curve')
-        im=Image.composite(ImageChops.lighter(im,Image.new('RGB',im.size,(255,226,120))),im,K.filter(ImageFilter.GaussianBlur(2)))
+        im=Image.composite(ImageChops.lighter(im,Image.new('RGB',im.size,addfix.BOLTC.get(n,(255,226,120)))),im,K.filter(ImageFilter.GaussianBlur(2)))
     c=im.copy(); c.putalpha(M); c=c.resize((1000,1000),1); pad=Image.new('RGBA',(1060,1060)); pad.paste(c,(30,30))
     al=np.asarray(pad)[...,3]>110
     if n in addfix.BOLT:  # 稲妻の線にはフチをつけない

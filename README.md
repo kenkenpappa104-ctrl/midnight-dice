@@ -25,7 +25,6 @@
 | `game/icon.py`、`icons/` | アプリのアイコン |
 | `game/img/` | 元の絵（jpg）と、切り抜いた絵（webp） |
 | `game/cut.py`、`game/addfix.py` | 絵の切り抜きと手直し |
-| `game/doll.py` | マリエッタの仮の絵を作る（本番の絵が届いたら不要） |
 | `docs/` | 絵の指示文 |
 
 ## 作り方
