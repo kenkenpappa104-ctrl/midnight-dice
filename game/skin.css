@@ -204,3 +204,4 @@ body,html{color:#f3ead6}
 @media(max-width:340px){.bh .l .n{font-size:17px}.ov.g2>.btn:not(:last-child){padding:8px 4px;font-size:12.5px;letter-spacing:-.02em}.dock .gc .x{font-size:10px;letter-spacing:-.04em}.stt em{right:2px;top:2px;padding:2px 4px;font-size:11px}}
 .togo{margin-left:auto;white-space:nowrap}
 @media(max-width:340px){.hud .hpw>div:last-child{flex-wrap:wrap;row-gap:0}}
+@media(max-width:380px){.ens.n3 .en .nm{font-size:11px;padding:2px 4px;gap:2px;letter-spacing:-.03em}}

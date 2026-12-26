@@ -18,8 +18,9 @@
 | `midnight-dice.html` | 完成品。`game/build.sh` で作る |
 | `game/a_head.html`、`game/skin.css` | 画面の土台と見た目 |
 | `game/b_art.js` | アイコンと絵の表示 |
-| `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（全288話）、外伝 |
+| `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（番号0〜71）、外伝 |
 | `game/c4_act2.js` | 第二幕の夜と会話 |
+| `game/c5_book.js` | 第二幕の道中の36体（設定、夜話、仮の絵）。夜話は全108体で432話 |
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
 | `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
@@ -59,7 +60,8 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node bg_t.js s0` | 専用背景（本編は 0〜5、第二幕は t0〜t5、外伝は s0〜s15。取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
-| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全72体のデータと文字切れ |
+| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全108体のデータと文字切れ |
+| `node nb_t.js` | 第二幕の道中の36体（出会い、合体と召喚の開放、新しい札、画面） |
 | `node brush_t.js` | 出撃の三つのタブ、おまかせ、終わらない夜の影、第二幕の深さ、札とボタンの重なり |
 | `node tour.js`、`node tour2.js` | 全画面を大小2つの大きさで撮影（目で確かめる用） |
 | `node load.js` | 起動と画面切り替えの速さ |
