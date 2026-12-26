@@ -387,3 +387,44 @@ HPを減らされずに勝つ	Win without losing HP
 妬	Envy
 砲撃阻止！	Barrage stopped!
 武装3つ 次は一斉砲撃	All 3 armed, broadside next
+ツケ ⟦0⟧	Tab ⟦0⟧
+瓶に入った	Bottled
+をまるのみ	 swallowed whole
+エナジー+2	Energy +2
+はきだした！	Spat them out!
+ツケは帳消し！	Tab cleared!
+瓶が割れた！ ⟦0⟧	Bottle broke! ⟦0⟧
+ノルマ免除！	Quota waived!
+鐘が止まった！	The bell stopped!
+針が進んだ！	The hand moved on!
+残業！ 攻撃+1回	Overtime! +1 attack
+鐘⟦0⟧回 	Bell x⟦0⟧ 
+巻きもどし +	Wound back +
+おなかに⟦0⟧枚 攻撃+⟦1⟧%	Belly ⟦0⟧, Attack +⟦1⟧%
+おなかは空っぽ	Belly empty
+ツケ ⟦0⟧ 攻撃+⟦1⟧%	Tab ⟦0⟧, Attack +⟦1⟧%
+ツケなし	No tab
+瓶の中 ⟦0⟧<br>割れば ⟦1⟧	Bottled ⟦0⟧<br>⟦1⟧ if broken
+瓶は空っぽ	Bottle empty
+ノルマ達成 1.25倍	Quota met 1.25x
+ノルマ ⟦0⟧/⟦1⟧枚	Quota ⟦0⟧/⟦1⟧ cards
+鐘は鳴らない	Bell silent
+鐘⟦0⟧回 終わりに-⟦1⟧	Bell x⟦0⟧, end -⟦1⟧
+針 ⟦0⟧/3⟦1⟧<br>⟦2⟧	Hand ⟦0⟧/3⟦1⟧<br>⟦2⟧
+巻きもどらない	No winding back
+終わりに+⟦0⟧	End +⟦0⟧
+大きなおなか！ 札を<b>まるのみ</b>にされた|のまれるほど攻撃が上がる。弱点を突くと、強くなってもどる	Big Belly! It <b>swallowed</b> a card|Each one raises its attack. A weakness brings them back stronger
+大きなおなか！ <b>2枚ずつ</b>まるのみ|弱点を突いて、はきださせよう	Big Belly! It swallows <b>2 at a time</b>|Hit its weakness to make it spit them out
+お代はあとで！ エナジーを<b>2つ</b>貸してくれる|使うとツケがたまり、攻撃が上がる。弱点で帳消し	Pay Me Later! It lends you <b>2 Energy</b>|Spend it and a tab raises its attack. A weakness clears it
+お代はあとで！ ツケが<b>2つずつ</b>たまる|借りすぎに、ご用心	Pay Me Later! The tab grows <b>by 2</b>|Careful not to borrow too much
+宛先ちがい！ 最初の札は<b>瓶</b>に入る|弱点を突くと瓶が割れ、1.4倍になって届く	Wrong Address! The first card goes into a <b>bottle</b>|A weakness breaks it, and it arrives at 1.4x
+宛先ちがい！ 最初の<b>2枚</b>が瓶に入る|ためて、割ろう	Wrong Address! The first <b>2 cards</b> are bottled|Store it up, then break it
+残業！ 札の枚数に<b>ノルマ</b>がある|届けば1.25倍。届かないと、攻撃が1回ふえる	Overtime! There's a <b>quota</b> of cards|Meet it for 1.25x. Miss it and it attacks once more
+残業！ ノルマが<b>1枚</b>ふえた|弱点を突けば、届いたことになる	Overtime! The quota grew <b>by 1</b>|Hit its weakness and it counts as met
+鳴りなおし！ <b>最後の札の数字</b>だけ鐘が鳴る|小さい数字で終えよう。弱点を突けば鳴らない	Encore Bell! It rings <b>your last card's number</b> of times|End on a low number. A weakness keeps it silent
+鳴りなおし！ <b>最後の2枚</b>の合計だけ鳴る|弱点を突けば、鳴らない	Encore Bell! It rings the sum of your <b>last 2 cards</b>|Hit its weakness and it won't ring
+六時のまま！ 傷の<b>40%</b>が巻きもどる|弱点を突いたターンは巻きもどらず、針が進む	Forever Six! <b>40%</b> of the damage is wound back|Not on turns you hit its weakness, and the hand moves on
+六時のまま！ 傷の<b>70%</b>が巻きもどる|弱点を突けるターンに、たたみかけよう	Forever Six! <b>70%</b> of the damage is wound back|Go all out on turns when you can hit its weakness
+ツケ	Tab
+瓶	Bottle
+戻	Back

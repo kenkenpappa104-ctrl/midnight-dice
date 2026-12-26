@@ -54,3 +54,4 @@ s21:{boss:113,name:'ティラリス',tro:'i6',gim:async(g,E,W,ok,n)=>{const{play
   const q=async(d,l)=>{await set([d]);for(const p of l)await play('g1',{pip:p});return E(()=>!!B.bk)};
   ok('小さい順',!await q(0,[2,5])&&await q(0,[5,2]));ok('札は三枚まで',!await q(2,[2,2,2])&&await q(2,[2,2,2,2]));ok('同じ属性',await q(1,[2,3]));
   await end({ph:1});ok('後半は2つ',await E(()=>B.es[0].dc.length===2));await calm(E)}}};
+Object.assign(module.exports,require('./side_y.js')(H,mk,snap,calm));

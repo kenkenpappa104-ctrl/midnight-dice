@@ -16,7 +16,7 @@ if(q.right>l.right+z||q.left<l.left-z||q.right>innerWidth+4||(e.matches('.btn,.h
 const cl=()=>E(()=>{modal.classList.remove('on');modal.innerHTML='';return 1}),look=async(t,f,a)=>{await E(f,a);await W(260);await E(t=>chk(t),t)};
 await E(()=>{chk('表紙');for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;for(const k in ACT2)S.tut['bd'+ACT2[k].bd]=1;SP.forEach((s,i)=>{S.own[i]=N(35);S.dex[i]=2;S.talk[i]=1});S.clear=6;S.a2=3;S.coin=99999;S.party=[74,77,80];S.spd=1.8;newQ();return 1});
 const jm=await E(()=>{const j=JSON.stringify([SK,SP,EL,GIM,STAGES,TILE,RELIC,ITEM,TRO.map(t=>t.slice(0,3)),QU,TR_,LINES,BDT,ACT2,LAW,PERS,TN]);const m=j.match(/.{0,30}[\u3000-\u30ff\u3400-\u9fff\uff01-\uff5e].{0,30}/);return m?m[0]:''});ok('データに日本語が残っていない',!jm,jm);
-ok('夜話456話がすべて英語',await E(()=>{let k=0;for(let i=0;i<SP.length;i++)for(let q=0;q<4;q++){const t=tale(i,q);if(t&&t.l.length&&!/[\u3040-\u30ff\u3400-\u9fff]/.test(t.t+t.l.join('')))k++}return k===456}));
+ok('夜話480話がすべて英語',await E(()=>{let k=0;for(let i=0;i<SP.length;i++)for(let q=0;q<4;q++){const t=tale(i,q);if(t&&t.l.length&&!/[\u3040-\u30ff\u3400-\u9fff]/.test(t.t+t.l.join('')))k++}return k===480}));
 await look('アジト',()=>{hub();return 1});await look('設定',()=>{ACT.opt();return 1});await cl();await look('遊び方',()=>{help();return 1});await cl();await look('引き継ぎ',()=>{carry();return 1});await cl();
 for(const k of[0,1,2])await look('夜を選ぶ'+k,k=>{ACT.stt(k);return 1},k);
 for(const a of['team','sort','fuse','gacha','quest','dex'])await look(a,a=>{ACT[a]();return 1},a);

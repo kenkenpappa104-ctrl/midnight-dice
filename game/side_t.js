@@ -223,14 +223,14 @@ const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;
   g.on('pageerror',e=>console.log('ERR',n,e.message.slice(0,200)));
   const ok=(t,v,q='')=>console.log(v?'OK':'NG',n,id,t,v?'':q),shot=async(t=350)=>{await W(t);await g.screenshot({path:'se'+id+n+(++c)+'.png'})};
-  const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();await g.mouse.click(w/2,h-60);await W(60)}return seen};
+  const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();const p=await E(()=>$('.pgn',modal)?.textContent);await g.mouse.click(w/2,h-60);await g.waitForFunction(p=>!$('.scn',modal)||$('.pgn',modal)?.textContent!==p,p,{timeout:2500}).catch(()=>{});await W(60)}return seen};
   try{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
     await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
     ok('一覧に出る',await E(k=>!!$(`.stg.sd[data-v=${k}]:not(.lock) .slh`),id));
     await g.click(`.stg.sd[data-v=${id}]`);await shot();
     ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));
-    await g.click('#modal .btn.r');await W(1100);
+    await g.click('#modal .btn.r');await g.waitForFunction(()=>$('.scn',modal)&&!locked,null,{timeout:15000});await W(300);
     const a=await talk(3);
     ok('固定編成',await E(k=>PT().join()===SIDE[k].pt.join()&&S.run.st===k&&S.run.hp===maxHP(),id));
     await E(()=>{const r=S.run;r.pos=r.ns.length-1;settle();return 1});await W(700);

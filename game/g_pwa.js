@@ -7,8 +7,8 @@ add('link',{rel:'manifest',href:'manifest.webmanifest'});add('link',{rel:'icon',
 add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});add('meta',{name:'mobile-web-app-capable',content:'yes'});add('meta',{name:'apple-mobile-web-app-title',content:'真夜中ダイス'});add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'black'});
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
 addEventListener('appinstalled',()=>{ev=null;toast('ホーム画面に追加した')});
-if('serviceWorker'in navigator){const old=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').catch(()=>{});
-navigator.serviceWorker.addEventListener('controllerchange',()=>{if(old)toast('新しい版が届いた<br><span style="font-size:13px">次に開くと新しくなる</span>')})}
+if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});
+window.swTell=()=>toast('新しい版が届いた<br><span style="font-size:13px">次に開くと新しくなる</span>');if(window.swNew)addEventListener('load',()=>setTimeout(swTell,300))}
 if(app_&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}
 return{can:()=>on&&!app_,async ask(){if(ev){const e=ev;ev=null;e.prompt();await e.userChoice.catch(()=>{});return}
 await note('追加のしかた',ios?'<ol class="help" style="font-size:14px;padding-left:1.4em"><li>画面の<b>共有ボタン</b>（四角から上向きの矢印）を押す</li><li><b>「ホーム画面に追加」</b>を選ぶ</li><li>右上の<b>「追加」</b>を押す</li></ol><span style="font-size:13px">見つからないときは、Safariでこのページを開いてください。<br>記録はアプリの方へ移りません。先に「記録の引き継ぎ」でコードを作っておいてください。</span>':'<ol class="help" style="font-size:14px;padding-left:1.4em"><li>ブラウザの<b>メニュー</b>（︙など）を開く</li><li><b>「ホーム画面に追加」</b>か<b>「アプリをインストール」</b>を選ぶ</li></ol><span style="font-size:13px">見つからないときは、Chromeでこのページを開いてください。</span>','わかった')}}})();
