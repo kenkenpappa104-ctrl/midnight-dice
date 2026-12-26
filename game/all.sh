@@ -4,7 +4,8 @@ a7.txt node side_t.js s5 s6 s7
 act.txt node act_t.js
 rb.txt node brush_t.js
 rn.txt node nb_t.js
-la.txt node land_t.js
+la.txt node land_t.js phone
+lp.txt node land_t.js pc
 att0.txt node act2_t.js t0
 att1.txt node act2_t.js t1
 att2.txt node act2_t.js t2
@@ -29,6 +30,6 @@ b9.txt node bg_t.js s9
 r8.txt node chk50.js
 b7.txt node bg_t.js t5
 E
-grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt b8.txt b9.txt r7.txt r6.txt r3.txt r5.txt r9.txt rp.txt act.txt rb.txt b7.txt rn.txt la.txt att?.txt
+grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt b8.txt b9.txt r7.txt r6.txt r3.txt r5.txt r9.txt rp.txt act.txt rb.txt b7.txt rn.txt la.txt lp.txt att?.txt
 grep -c "overflow 0" r2.txt; tr -d '\n ' < r8.txt | cut -c1-200; echo
-grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt act.txt la.txt att?.txt
+grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt act.txt la.txt lp.txt att?.txt

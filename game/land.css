@@ -1,8 +1,6 @@
-
-/* ===== 横向きのスマホ（盤と戦闘は左右に分ける）。条件は c_data.js の LS と同じにする ===== */
-:root{--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-bottom,0px)}
-@media(orientation:landscape) and (max-height:560px) and (min-width:520px){
-#app{max-width:none;--pw:clamp(310px,50vw,460px)}
+/* ===== 横向きのスマホ（盤と戦闘は左右に分ける）。いつ使うかは c_data.js の fit が決める ===== */
+:root{--vh:calc(1dvh/var(--z,1));--vw:calc(1vw/var(--z,1));--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-bottom,0px)}
+#app{max-width:none;--pw:clamp(310px,50*var(--vw),460px)}
 .top{padding:8px calc(14px + var(--sr)) 6px calc(14px + var(--sl))}
 .head{position:absolute;z-index:3;left:50%;top:calc(11px + env(safe-area-inset-top));padding:0;transform:translateX(-50%) rotate(-2deg);white-space:nowrap}.head .rs{font-size:30px;flex-wrap:nowrap}
 .body{padding:6px max(14px + var(--sr),50% - 400px) calc(18px + var(--sb)) max(14px + var(--sl),50% - 400px)}
@@ -13,18 +11,18 @@
 /* 表紙 */
 .title .hero{left:auto;right:0;width:62%;height:100%;background-position:50% 8%}
 .title .hero{-webkit-mask:linear-gradient(90deg,#0000,#000 45%);mask:linear-gradient(90deg,#0000,#000 45%)}.title .hero::after{display:none}
-.title .logo{padding-left:calc(34px + var(--sl))}.title .logo .rs{font-size:min(18dvh,10vw)}
+.title .logo{padding-left:calc(34px + var(--sl))}.title .logo .rs{font-size:min(18*var(--vh),10*var(--vw))}
 .title .go{margin:30px 0 20px;padding-left:calc(44px + var(--sl));text-align:left}
 /* アジト */
 .menu{grid-template-columns:auto auto;gap:6px;left:calc(var(--sl) - 14px);bottom:calc(76px + var(--sb));transform:rotate(-2deg)}
-.menu button{height:min(48px,12dvh);line-height:min(48px,12dvh);font-size:25px;padding-left:30px!important;padding-right:50px!important;justify-self:stretch}
+.menu button{height:min(48px,12*var(--vh));line-height:min(48px,12*var(--vh));font-size:25px;padding-left:30px!important;padding-right:50px!important;justify-self:stretch}
 .menu button:nth-child(even){padding-left:44px!important}
-.menu button.main{grid-column:1/-1;height:min(68px,15.5dvh);line-height:min(68px,15.5dvh);font-size:40px;padding-left:44px!important}
-.hubart{right:calc(2% + var(--sr));top:auto;bottom:-3%;width:min(42%,94dvh);max-width:none}
+.menu button.main{grid-column:1/-1;height:min(68px,15.5*var(--vh));line-height:min(68px,15.5*var(--vh));font-size:40px;padding-left:44px!important}
+.hubart{right:calc(2% + var(--sr));top:auto;bottom:-3%;width:min(42%,94*var(--vh));max-width:none}
 .navi{left:calc(12px + var(--sl));right:calc(41% + var(--sr));bottom:calc(10px + var(--sb))}.navi p{font-size:13px;padding:8px 14px 8px 18px}
 /* 召喚 */
 .gch{display:grid;grid-template-columns:1fr 1.25fr;grid-template-rows:auto auto auto;align-content:safe center;gap:8px 18px;align-items:center}.gch>:first-child,.gch>:last-child{margin:0}
-.gch .gsh{grid-row:1/4;height:min(62dvh,260px)}.gch>:not(.gsh){grid-column:2}.gch>.pane{grid-row:1;padding:12px 18px}.gch>.btn{grid-row:2}.gch>.btn~.btn{grid-row:3}
+.gch .gsh{grid-row:1/4;height:min(62*var(--vh),260px)}.gch>:not(.gsh){grid-column:2}.gch>.pane{grid-row:1;padding:12px 18px}.gch>.btn{grid-row:2}.gch>.btn~.btn{grid-row:3}
 /* 盤：左に道、右に状態とサイコロ */
 .bview{left:var(--sl);right:auto;width:min(400px,100% - var(--pw) - var(--sl) - var(--sr));margin-left:max(0px,(100% - var(--pw) - var(--sl) - var(--sr) - 400px)/2)}
 .scr>.hud{position:absolute;right:var(--sr);top:env(safe-area-inset-top);width:var(--pw)}
@@ -36,7 +34,7 @@
 .bg.bt .ct{bottom:0;background-position:50% 72%}
 .scr:has(>.ens)>.hud{right:auto;left:var(--sl);width:calc(100% - var(--pw) - var(--sl) - var(--sr))}
 .ens,.ens.n1,.ens.n2,.ens.n3{left:var(--sl);right:calc(var(--pw) + var(--sr));bottom:calc(8px + var(--sb))}
-.ens .en .art,.ens.n2 .en .art,.ens.n3 .en .art,.ens.n1 .en:not(.boss) .art{max-width:min(210px,46dvh)}.ens .en.boss .art{max-width:min(290px,58dvh)}
+.ens .en .art,.ens.n2 .en .art,.ens.n3 .en .art,.ens.n1 .en:not(.boss) .art{max-width:min(210px,46*var(--vh))}.ens .en.boss .art{max-width:min(290px,58*var(--vh))}
 .bdock{left:auto;right:0;width:calc(var(--pw) + var(--sr));height:100%;padding:0;background:linear-gradient(90deg,#0b0706,#6e5023 1px,#e6c67c 3px,#8a6630 5px,#0b0706 6px,#0000 7px),radial-gradient(120% 70% at 50% 30%,#3a2b25,#1d1412 60%,#0f0b0c)}
 .bdock::before{left:12px;right:auto;top:8px;bottom:8px;border-top:0;border-left:1.5px dashed #a98a5c66}
 .stat,.bdock .pile{left:20px;right:calc(12px + var(--sr))}.stat{top:calc(50% - 136px)}
@@ -48,17 +46,20 @@
 .mt{font-size:28px}
 .ov.dlg{padding-left:calc(16px + var(--sl));padding-right:calc(16px + var(--sr));padding-bottom:var(--sb)}
 .dlg .box{margin-bottom:12px!important;min-height:104px;padding:20px 24px 16px;font-size:15px}
-.dlg .who,.dlg.tal .who{position:absolute;left:calc(8px + var(--sl));bottom:0;width:min(36%,88dvh);max-width:none;margin:0!important}
+.dlg .who,.dlg.tal .who{position:absolute;left:calc(8px + var(--sl));bottom:0;width:min(36%,88*var(--vh));max-width:none;margin:0!important}
 .dlg:not(.scn) .nmw{margin-top:auto;margin-left:calc(37% + 10px)}.dlg:not(.scn) .box{margin-left:37%;min-height:128px;margin-bottom:22px!important}
 .dlg.tal .tlt{left:calc(37% + 16px + var(--sl));top:calc(14px + env(safe-area-inset-top))}
 .dlg.tal,.dlg.scn{background-size:auto,cover;background-position:0 0,50% 60%}
 .scn .box{height:104px}.scn .nmw{margin-top:auto}
-.cast{position:absolute;left:50%;bottom:64px;width:min(100%,170dvh);height:auto;top:0;margin:0!important;transform:translateX(-50%)}.cast>div{width:min(46%,76dvh);margin-left:9%}.cast>div.on{transform:scale(1.06)}
+.cast{position:absolute;left:50%;bottom:64px;width:min(100%,170*var(--vh));height:auto;top:0;margin:0!important;transform:translateX(-50%)}.cast>div{width:min(46%,76*var(--vh));margin-left:9%}.cast>div.on{transform:scale(1.06)}
 .scn .tlt{left:calc(16px + var(--sl));right:auto}.skp{right:calc(14px + var(--sr))}
 .cut b{right:20%}
 .g5{flex-wrap:nowrap}.g5c{width:19%}.g5c .nm{font-size:11px;padding-inline:6px}.ov:has(>.g5){gap:7px}
-.pane:has(.lvup){padding:12px 18px}.pane>:not(.lvup):has(+.lvup){display:block}.lvup{display:inline-flex;vertical-align:top;width:calc(33.3% - 6px);margin-right:4px;padding:5px 9px;gap:6px;font-size:13px}.lvup svg{width:36px}.vic{bottom:-24px;width:min(30%,30dvh)}
-}
+.pane:has(.lvup){padding:12px 18px}.pane>:not(.lvup):has(+.lvup){display:block}.lvup{display:inline-flex;vertical-align:top;width:calc(33.3% - 6px);margin-right:4px;padding:5px 9px;gap:6px;font-size:13px}.lvup svg{width:36px}.vic{bottom:-24px;width:min(30%,30*var(--vh))}
+.mart{width:min(48%,26*var(--vh))}
+/* パソコン：スマホの横画面の配置を、窓いっぱいに拡大する */
+.pc #app{width:calc(100vw/var(--z));height:calc(100dvh/var(--z));margin:0;transform-origin:0 0;scale:var(--z)}
+.pc .body,.pc .ov{scrollbar-width:thin;scrollbar-color:#8d6a34 #0000}
 /* 横幅のせまい機種 */
 @media(orientation:landscape) and (max-height:560px) and (min-width:520px) and (max-width:700px){
 .rel{width:calc(var(--pw) - 76px);margin-right:58px}.stat{gap:5px}.dawn .n{font-size:28px}.hud{gap:5px;padding:6px 6px 0}.scr>.hud .dawn{padding:7px 13px 6px;white-space:nowrap}.hb{width:50px}.hpw{padding:7px 9px 9px}
