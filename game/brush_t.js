@@ -13,6 +13,8 @@ ok('タブの字がおさまる',await E(()=>$$('.stt button').every(e=>e.scroll
 await g.click('.stt button:nth-child(1)');await W(200);ok('第一幕と終わらない夜',await E(()=>$$('[data-a=go]').length===7&&!$('[data-a=go2]')));
 // アジト
 await E(()=>{hub();$('.navi p').innerHTML='外伝の扉が開いているぞ。「出撃」から入れる。仲間は向こうで待っているから、育っていなくても大丈夫だ。';return 1});await W(700);
+// 混んでいても測れるように、出てくる動きが終わる（位置が3回続けて同じになる）まで待つ
+for(let p='',n=0,i=0;i<30&&n<3;i++){await W(150);const q=await E(()=>Math.round($$('.menu button').pop().getBoundingClientRect().bottom)+'/'+Math.round($('.navi p').getBoundingClientRect().top));n=q===p?n+1:0;p=q}
 ok('図鑑が吹き出しに隠れない',await E(()=>$$('.menu button').pop().getBoundingClientRect().bottom<=$('.navi p').getBoundingClientRect().top+6));
 // 盤の札
 await E(()=>{newRun(0);board();return 1});await W(300);
