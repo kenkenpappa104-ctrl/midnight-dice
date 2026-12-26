@@ -2,7 +2,7 @@
 import json,hashlib,glob,os
 os.chdir('..')
 ic=[{'src':f'icons/{k}-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':p} for k,p in(('icon','any'),('maskable','maskable')) for n in(192,512)]
-json.dump({'id':'./','name':'真夜中ダイス','short_name':'真夜中ダイス','description':'賽を振れ、夜を盗め。すごろく、キャラ集め、カードバトルのゲーム。','lang':'ja','start_url':'midnight-dice.html','scope':'./','display':'standalone','orientation':'portrait','background_color':'#0d0b10','theme_color':'#0d0b10','categories':['games'],'icons':ic},open('manifest.webmanifest','w'),ensure_ascii=False,indent=1)
+json.dump({'id':'./','name':'真夜中ダイス','short_name':'真夜中ダイス','description':'賽を振れ、夜を盗め。すごろく、キャラ集め、カードバトルのゲーム。','lang':'ja','start_url':'midnight-dice.html','scope':'./','display':'standalone','orientation':'any','background_color':'#0d0b10','theme_color':'#0d0b10','categories':['games'],'icons':ic},open('manifest.webmanifest','w'),ensure_ascii=False,indent=1)
 F=['midnight-dice.html','manifest.webmanifest','index.html']+sorted(glob.glob('icons/*.png'))
 v=hashlib.sha256(b''.join(open(f,'rb').read() for f in F)).hexdigest()[:12]
 open('sw.js','w').write("""// 自動生成（game/pwa.py）。電波がなくても遊べるように、ゲームを端末に控えておく

@@ -196,6 +196,8 @@ const rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)],d6=()=>1+rnd(6
 const rs=t=>{const st=[['var(--pp)','var(--ink)'],['var(--lt)','#f1e6cf'],['var(--acc)','var(--on)'],['var(--pp)','var(--ink)'],['var(--lt)','#e2b250']];return `<span class="rs" role="text" aria-label="${t}">${[...t].map((ch,i)=>{const s=st[(i*3+ch.charCodeAt(0))%5];return `<b style="background:${s[0]};color:${s[1]};transform:rotate(${[-7,4,-3,8,-5][(i+ch.charCodeAt(0))%5]}deg) scale(${[1,.86,1.1,.94][(i*3+t.length)%4]})">${ch}</b>`}).join('')}</span>`};
 // 背景：キャラクターの絵と同じ、霧の夜の街。c='bt'は戦闘（石畳が見える位置）、'dim'は一覧用の暗め
 const FEA='<svg viewBox="0 0 60 20" aria-hidden="true"><path d="M1 14Q14 3 32 3q16 0 27 5-9 7-24 9-14 2-22-2zM1 14l32-5" fill="#14121c" stroke="#4a4660" stroke-width=".8"/></svg>';
+// 横向きのスマホか（条件は land.css と同じ）
+const LS=()=>matchMedia('(orientation:landscape) and (max-height:560px) and (min-width:520px)').matches;
 const bg=(c='')=>`<div class="bg ${c}"><i class="ct"></i><i class="tn"></i><i class="fg"></i>${[0,1,2,3,4,5,6].map(i=>`<b class="em" style="left:${(i*37+8)%96}%;animation-delay:${-i*1.7}s;animation-duration:${8+i%3*3}s"></b>`).join('')}${[0,1].map(i=>`<b class="fe" style="animation-delay:${-i*9-3}s">${FEA}</b>`).join('')}</div>`;
 app.style.setProperty('--city',`url(${PIC.bg})`);
 const theme=(i,hb)=>{const s=STAGES[i];app.style.setProperty('--acc',s.a);app.style.setProperty('--on',s.o);app.style.setProperty('--pop','#d9a441');const p=!hb&&PIC['bg_'+i];app.style.setProperty('--city',`url(${p||PIC.bg})`);app.classList.toggle('own',!!p)};

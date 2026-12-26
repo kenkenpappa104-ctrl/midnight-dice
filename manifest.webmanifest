@@ -7,7 +7,7 @@
  "start_url": "midnight-dice.html",
  "scope": "./",
  "display": "standalone",
- "orientation": "portrait",
+ "orientation": "any",
  "background_color": "#0d0b10",
  "theme_color": "#0d0b10",
  "categories": [

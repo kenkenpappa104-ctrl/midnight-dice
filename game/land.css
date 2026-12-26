@@ -1,0 +1,73 @@
+
+/* ===== 横向きのスマホ（盤と戦闘は左右に分ける）。条件は c_data.js の LS と同じにする ===== */
+:root{--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-bottom,0px)}
+@media(orientation:landscape) and (max-height:560px) and (min-width:520px){
+#app{max-width:none;--pw:clamp(310px,50vw,460px)}
+.top{padding:8px calc(14px + var(--sr)) 6px calc(14px + var(--sl))}
+.head{position:absolute;z-index:3;left:50%;top:calc(11px + env(safe-area-inset-top));padding:0;transform:translateX(-50%) rotate(-2deg);white-space:nowrap}.head .rs{font-size:30px;flex-wrap:nowrap}
+.body{padding:6px max(14px + var(--sr),50% - 400px) calc(18px + var(--sb)) max(14px + var(--sl),50% - 400px)}
+.grid{grid-template-columns:repeat(auto-fill,minmax(116px,1fr))}
+.fs{max-width:430px;margin-inline:auto}
+.body:has(>.stg){display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start;grid-auto-rows:max-content}.body:has(>.stg)>*{grid-column:1/-1;margin:0!important}.body:has(>.stg)>.stg{grid-column:auto}
+.bg .ct{background-size:cover;background-position:50% 72%}
+/* 表紙 */
+.title .hero{left:auto;right:0;width:62%;height:100%;background-position:50% 8%}
+.title .hero{-webkit-mask:linear-gradient(90deg,#0000,#000 45%);mask:linear-gradient(90deg,#0000,#000 45%)}.title .hero::after{display:none}
+.title .logo{padding-left:calc(34px + var(--sl))}.title .logo .rs{font-size:min(18dvh,10vw)}
+.title .go{margin:30px 0 20px;padding-left:calc(44px + var(--sl));text-align:left}
+/* アジト */
+.menu{grid-template-columns:auto auto;gap:6px;left:calc(var(--sl) - 14px);bottom:calc(76px + var(--sb));transform:rotate(-2deg)}
+.menu button{height:min(48px,12dvh);line-height:min(48px,12dvh);font-size:25px;padding-left:30px!important;padding-right:50px!important;justify-self:stretch}
+.menu button:nth-child(even){padding-left:44px!important}
+.menu button.main{grid-column:1/-1;height:min(68px,15.5dvh);line-height:min(68px,15.5dvh);font-size:40px;padding-left:44px!important}
+.hubart{right:calc(2% + var(--sr));top:auto;bottom:-3%;width:min(42%,94dvh);max-width:none}
+.navi{left:calc(12px + var(--sl));right:calc(41% + var(--sr));bottom:calc(10px + var(--sb))}.navi p{font-size:13px;padding:8px 14px 8px 18px}
+/* 召喚 */
+.gch{display:grid;grid-template-columns:1fr 1.25fr;grid-template-rows:auto auto auto;align-content:safe center;gap:8px 18px;align-items:center}.gch>:first-child,.gch>:last-child{margin:0}
+.gch .gsh{grid-row:1/4;height:min(62dvh,260px)}.gch>:not(.gsh){grid-column:2}.gch>.pane{grid-row:1;padding:12px 18px}.gch>.btn{grid-row:2}.gch>.btn~.btn{grid-row:3}
+/* 盤：左に道、右に状態とサイコロ */
+.bview{left:var(--sl);right:auto;width:min(400px,100% - var(--pw) - var(--sl) - var(--sr));margin-left:max(0px,(100% - var(--pw) - var(--sl) - var(--sr) - 400px)/2)}
+.scr>.hud{position:absolute;right:var(--sr);top:env(safe-area-inset-top);width:var(--pw)}
+.rel{left:auto;right:calc(10px + var(--sr));width:calc(var(--pw) - 90px);margin-right:70px;top:calc(88px + env(safe-area-inset-top))}
+.dock{left:auto;right:var(--sr);width:var(--pw);padding:0 10px calc(12px + var(--sb));background:none}
+.scr:has(>.dock)::after{content:"";position:absolute;z-index:2;right:0;top:0;bottom:0;width:calc(var(--pw) + var(--sr));pointer-events:none;background:linear-gradient(90deg,#0d0b1000,#0d0b10b0 30px,#0d0b10d9)}
+.here{left:calc(var(--sl) + (100% - var(--pw) - var(--sl) - var(--sr))/2);bottom:14px}
+/* 戦闘：左に敵、右に手札 */
+.bg.bt .ct{bottom:0;background-position:50% 72%}
+.scr:has(>.ens)>.hud{right:auto;left:var(--sl);width:calc(100% - var(--pw) - var(--sl) - var(--sr))}
+.ens,.ens.n1,.ens.n2,.ens.n3{left:var(--sl);right:calc(var(--pw) + var(--sr));bottom:calc(8px + var(--sb))}
+.ens .en .art,.ens.n2 .en .art,.ens.n3 .en .art,.ens.n1 .en:not(.boss) .art{max-width:min(210px,46dvh)}.ens .en.boss .art{max-width:min(290px,58dvh)}
+.bdock{left:auto;right:0;width:calc(var(--pw) + var(--sr));height:100%;padding:0;background:linear-gradient(90deg,#0b0706,#6e5023 1px,#e6c67c 3px,#8a6630 5px,#0b0706 6px,#0000 7px),radial-gradient(120% 70% at 50% 30%,#3a2b25,#1d1412 60%,#0f0b0c)}
+.bdock::before{left:12px;right:auto;top:8px;bottom:8px;border-top:0;border-left:1.5px dashed #a98a5c66}
+.stat,.bdock .pile{left:20px;right:calc(12px + var(--sr))}.stat{top:calc(50% - 136px)}
+.info{left:20px;right:calc(112px + var(--sr));top:calc(50% - 72px)}.endt{right:calc(10px + var(--sr));top:calc(50% - 80px);height:42px;line-height:42px}
+.hand{left:18px;right:calc(8px + var(--sr));top:calc(50% - 20px)}
+.tot{right:calc(var(--pw) + var(--sr));bottom:22%}.atk{left:auto;right:calc(var(--pw) + var(--sr) - 20px);bottom:24px}
+/* 会話 */
+.ov{padding:14px max(16px + var(--sr),50% - 300px) calc(14px + var(--sb)) max(16px + var(--sl),50% - 300px)}
+.mt{font-size:28px}
+.ov.dlg{padding-left:calc(16px + var(--sl));padding-right:calc(16px + var(--sr));padding-bottom:var(--sb)}
+.dlg .box{margin-bottom:12px!important;min-height:104px;padding:20px 24px 16px;font-size:15px}
+.dlg .who,.dlg.tal .who{position:absolute;left:calc(8px + var(--sl));bottom:0;width:min(36%,88dvh);max-width:none;margin:0!important}
+.dlg:not(.scn) .nmw{margin-top:auto;margin-left:calc(37% + 10px)}.dlg:not(.scn) .box{margin-left:37%;min-height:128px;margin-bottom:22px!important}
+.dlg.tal .tlt{left:calc(37% + 16px + var(--sl));top:calc(14px + env(safe-area-inset-top))}
+.dlg.tal,.dlg.scn{background-size:auto,cover;background-position:0 0,50% 60%}
+.scn .box{height:104px}.scn .nmw{margin-top:auto}
+.cast{position:absolute;left:50%;bottom:64px;width:min(100%,170dvh);height:auto;top:0;margin:0!important;transform:translateX(-50%)}.cast>div{width:min(46%,76dvh);margin-left:9%}.cast>div.on{transform:scale(1.06)}
+.scn .tlt{left:calc(16px + var(--sl));right:auto}.skp{right:calc(14px + var(--sr))}
+.cut b{right:20%}
+.g5{flex-wrap:nowrap}.g5c{width:19%}.g5c .nm{font-size:11px;padding-inline:6px}.ov:has(>.g5){gap:7px}
+.pane:has(.lvup){padding:12px 18px}.pane>:not(.lvup):has(+.lvup){display:block}.lvup{display:inline-flex;vertical-align:top;width:calc(33.3% - 6px);margin-right:4px;padding:5px 9px;gap:6px;font-size:13px}.lvup svg{width:36px}.vic{bottom:-24px;width:min(30%,30dvh)}
+}
+/* 横幅のせまい機種 */
+@media(orientation:landscape) and (max-height:560px) and (min-width:520px) and (max-width:700px){
+.rel{width:calc(var(--pw) - 76px);margin-right:58px}.stat{gap:5px}.dawn .n{font-size:28px}.hud{gap:5px;padding:6px 6px 0}.scr>.hud .dawn{padding:7px 13px 6px;white-space:nowrap}.hb{width:50px}.hpw{padding:7px 9px 9px}
+.scr:has(>.ens)>.hud .dawn{font-size:13px!important;padding:9px 11px!important}.gimb{font-size:12px;padding:0 9px!important;margin-right:0;white-space:nowrap}
+.roll{width:82px;height:82px;font-size:17px;margin:0 4px 6px}.roll svg{width:28px}.dock .gc .t{font-size:10.5px}.dock .gc .x{font-size:10px;letter-spacing:-.04em}
+.ens.n3 .en .nm,.ens.n2 .en .nm{font-size:10.5px;padding:2px 3px;gap:2px;letter-spacing:-.04em}.ens .en .it{padding:1px 6px;font-size:12px}
+.hubart{right:0}.menu button small{margin-left:6px;font-size:12px}
+.bh .l>span:first-child{display:none}.bh .l{justify-content:flex-end}.bh .l .n{font-size:18px}.hpw .togo{font-size:11.5px}
+.ens .wkn .el{width:15px;height:15px;font-size:9px}.ens.n3 .en .nm{flex-wrap:wrap;justify-content:center;row-gap:0;max-width:100%}
+.stg h2{font-size:21px}.stg p{font-size:13px}.stg.sd svg{width:104px}.stg.sd{min-height:0}
+.gch>.pane{padding:9px 14px;font-size:13px;line-height:1.4}.gch>.pane>span:last-child{display:none}.gch>.btn{min-height:44px;padding-block:5px}.gpr{margin:5px 0 0}
+}
