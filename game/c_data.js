@@ -113,6 +113,8 @@ Object.assign(STAGES,SIDE,ACT2); // 外伝は STAGES.s0 のように名前で引
 // 外伝の盤にいる間は、編成とLvが固定になる。自分の編成と記録には触れない
 const sideS=()=>mode!=='hub'&&S.run&&STAGES[S.run.st].pt?STAGES[S.run.st]:null,PT=()=>(sideS()||S).pt||S.party,OW=id=>{const s=sideS();return s&&s.pt.includes(id)?N(s.plv):S.own[id]},TK=i=>!!sideS()||S.talk[i];
 const RARE=[34,38,45,49]; // 深い夜の強敵にまれに混じる★4
+// 終わらない夜に出る影：第一幕の五人と、倒したことのある外伝・第二幕の主
+const shadows=()=>[3,7,11,15,19,...Object.keys(SIDE).filter(k=>S.sd[k]>0).map(k=>SIDE[k].boss),...A2K.slice(0,S.a2).map(k=>ACT2[k].boss)];
 const END=6; // 終わらない夜の番号
 // 夜ごとの名物マス
 const SPT=[['casino'],['lift'],['clock'],['show'],['lift','casino'],['show','clock','casino'],['casino','lift','clock','show']];

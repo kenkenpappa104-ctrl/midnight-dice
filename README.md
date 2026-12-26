@@ -2,7 +2,7 @@
 
 ![真夜中ダイス](cover.jpg)
 
-**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約12MBを読み込みます）
+**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約14MBを読み込みます）
 
 記録は、遊んだスマホのブラウザに保存されます。
 
@@ -60,6 +60,10 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
 | `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全72体のデータと文字切れ |
+| `node brush_t.js` | 出撃の三つのタブ、おまかせ、終わらない夜の影、第二幕の深さ、札とボタンの重なり |
+| `node tour.js`、`node tour2.js` | 全画面を大小2つの大きさで撮影（目で確かめる用） |
+| `node load.js` | 起動と画面切り替えの速さ |
+| `sh shad.sh 80` | 終わらない夜の影ごとの勝率 |
 | `node sim.js '{}' 30` | 自動プレイでの難度確認 |
 
 `t15.js` に出る `ERR test` は、わざと起こした不具合です。
