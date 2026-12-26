@@ -55,4 +55,5 @@ casino:p('M3 6l12-4 6 12-12 5zM8 8l2 2-2 2-2-2zM14 11l2 2-2 2-2-2z','currentColo
 lift:p('M12 1l8 9h-5v4H9v-4H4zM4 16h16v3H4zM4 21h16v2H4z','currentColor'),
 clock:p('M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM10.5 5h3v6l5 3-1.500 2.500-6.500-4z','currentColor','fill-rule="evenodd"'),
 show:p('M2 2h20v5q-3 1-4 6-3-2-4-6h-4q-1 4-4 6-1-5-4-6zM4 18h16v4H4z','currentColor'),
+flow:p('M12 9q-5-9 0-8t0 8q9-5 8 0t-8 0q5 9 0 8t0-8q-9 5-8 0t8 0zM11 15h2v8h-2zM13 20q4-5 8-3-2 5-8 5z','currentColor'),
 boss:p('M2 5l5 6 5-9 5 9 5-6-2 15H4z','currentColor')};

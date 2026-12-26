@@ -18,7 +18,8 @@
 | `midnight-dice.html` | 完成品。`game/build.sh` で作る |
 | `game/a_head.html`、`game/skin.css` | 画面の土台と見た目 |
 | `game/b_art.js` | アイコンと絵の表示 |
-| `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（全264話）、外伝 |
+| `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（全288話）、外伝 |
+| `game/c4_act2.js` | 第二幕の夜と会話 |
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
 | `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
@@ -53,11 +54,12 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node lost_t.js` | 合体で手放した仲間が、もとのLvで戻るか |
 | `node side_t.js`、`node side_t.js s1 s2`、`node side_t.js s3 s4`、`node side_t.js s5 s6 s7`・`s8 s9`・`s10 s11 s15`・`s12 s13 s14` | 外伝（固定編成、会話、主、報酬） |
 | `node act_t.js` | 第一幕の幕開けと幕切れの会話、主の癖の対処法、読み返し |
+| `node act2_t.js t0`（t0〜t5） | 第二幕（客演、盤の仕掛け、主の癖、会話、報酬） |
 | `node pre_t.js` | 本編と終わらない夜の、主の前の会話 |
 | `node bg_t.js s0` | 専用背景（本編は 0〜5、外伝は s0〜s15。取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
-| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全66体のデータと文字切れ |
+| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全72体のデータと文字切れ |
 | `node sim.js '{}' 30` | 自動プレイでの難度確認 |
 
 `t15.js` に出る `ERR test` は、わざと起こした不具合です。

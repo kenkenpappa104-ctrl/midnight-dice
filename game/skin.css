@@ -192,3 +192,6 @@ body,html{color:#f3ead6}
 .hand .gc.br{box-shadow:0 0 0 2px #ff7a2a,0 -4px 16px 2px #ff6a1acc}.hand .gc.br .tg{background:#d8481a;color:#fff}
 .sec.act{margin:4px 0 10px;letter-spacing:.12em}
 .stg+.sec.act{margin-top:20px}
+.hand .gc.snk .f,.hand .gc.snk .x,.hand .gc.snk .t{filter:saturate(.35) brightness(.72)}.hand .gc.snk{box-shadow:0 0 0 2px #4f9cc0}.hand .gc.snk .tg{background:#2f7396;color:#fff}.hand .gc.flw{box-shadow:0 0 0 2px #f2ead6,0 -4px 14px #f2ead688}.hand .gc.flw .tg{background:#f2ead6;color:#7c2436}
+#wolf{transition:transform .4s}#wolf image{filter:brightness(.42) drop-shadow(0 0 5px #e0402a)}.wet>path:nth-of-type(-n+2){opacity:.6}
+.ptl.gst{align-items:center;gap:10px}.ptl.gst p{flex:1;margin:0;text-align:left;font-size:13px;line-height:1.5}.pgl{display:block;margin:0 0 10px;padding:0 0 10px;border-bottom:1.5px solid #a0804866;font:400 17px/1.6 var(--disp)}
