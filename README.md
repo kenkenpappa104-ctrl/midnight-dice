@@ -75,7 +75,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node act_t.js` | 第一幕の幕開けと幕切れの会話、主の癖の対処法、読み返し |
 | `node act2_t.js t0`（t0〜t5） | 第二幕（客演、盤の仕掛け、主の癖、会話、報酬） |
 | `node pre_t.js` | 本編と終わらない夜の、主の前の会話 |
-| `node bg_t.js s0` | 専用背景（本編は 0〜5、第二幕は t0〜t5、外伝は s0〜s21。取り込みは `python3 addbg.py s0 元画像`） |
+| `node bg_t.js s0` | 専用背景（本編は 0〜5、第二幕は t0〜t5、外伝は s0〜s22。取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
 | `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全114体のデータと文字切れ |
