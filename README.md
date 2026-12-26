@@ -27,6 +27,7 @@
 | `game/icon.py`、`icons/` | アプリのアイコン |
 | `game/img/` | 元の絵（jpg）と、切り抜いた絵（webp） |
 | `game/cut.py`、`game/addfix.py` | 絵の切り抜きと手直し |
+| `game/plate.py` | 背景が共通の絵から背景だけを復元し、細部の切り抜きに使う |
 | `docs/` | 絵の指示文 |
 
 ## 作り方

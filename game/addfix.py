@@ -375,3 +375,27 @@ S['n69']=[P("826,470 834,440 840,470 838,500 846,522 834,512"),P("1062,1685 1080
 A['n70']=([P("440,1172 450,1215 468,1235 434,1282 428,1300 450,1298 480,1290 512,1262 545,1275 590,1340 610,1200 540,1150 480,1150")],[],[])
 # アリス：羽根ペンと手のあいだの霧を消す
 S['n71']=[P("1378,768 1392,772 1422,786 1418,832 1394,840 1380,818")]
+# --- 第二幕の道中: 背景が共通なので、背景だけの絵（plate.py）との差で細部を補う。範囲は1932px基準
+PL={'n75':[(460,500,905,960)],'n77':[(340,1560,560,1800)],'n73':[(620,1150,800,1480),(1240,1150,1400,1480)],'n74':[(660,832,800,1116),(1180,560,1300,700)],'n72':[(1140,1160,1420,1420)]}
+def _pl(boxes,th=26):
+    def f(im,M):
+        import numpy as np
+        from PIL import Image
+        from scipy import ndimage as nd
+        P=Image.open('img/plate.jpg').resize(im.size);N=np.asarray(Image.open('img/plate_no.png').resize(im.size))>0
+        P=np.asarray(P).astype(int);ix=nd.distance_transform_edt(N,return_distances=False,return_indices=True);P=P[ix[0],ix[1]]  # 背景が見えない所は近くの色
+        d=np.abs(np.asarray(im).astype(int)-P).max(2);d[N]-=14;k=im.size[0]/1932;R=np.zeros(d.shape,bool)
+        for b in boxes: x,y,X_,Y_=[int(v*k) for v in b];R[y:Y_,x:X_]=1
+        m=np.asarray(M);D=(d>th)&R;D=nd.binary_closing(D|(m>120),iterations=2)&R
+        l,_=nd.label(D|(m>120));z=np.bincount(l.ravel());z[0]=0;J=(l==z.argmax())&R
+        a=nd.gaussian_filter(nd.binary_erosion(nd.binary_dilation(J,iterations=2),iterations=1).astype('f4'),1)*255
+        return Image.fromarray(np.maximum(m,np.where(R,a,0)).astype('u1'))
+    return f
+for _n,_b in PL.items(): FN[_n]=_pl(_b)
+_p75=FN['n75']
+def _mk(im,M):
+    from PIL import Image,ImageDraw,ImageChops,ImageFilter
+    M=_p75(im,M);K=Image.new('L',im.size,0);k=im.size[0]/1932
+    ImageDraw.Draw(K).polygon([(x*k,y*k) for x,y in P("700,705 712,660 730,640 735,620 765,612 800,625 830,650 850,700 800,720 740,715")],fill=255)
+    return ImageChops.lighter(M,K.filter(ImageFilter.GaussianBlur(1.5)))
+FN['n75']=_mk
