@@ -2,7 +2,8 @@
 // 相性の輪：炎 ← 氷 ← 雷 ← 風 ← 呪 ← 炎（右の属性に弱い）
 const EL=[{n:'炎',c:'#c4502a'},{n:'氷',c:'#5aa6c8'},{n:'雷',c:'#cf9f36'},{n:'風',c:'#5a9a72'},{n:'呪',c:'#9678c4'},{n:'斬',c:'#a9abb4'},{n:'援',c:'#c08a92'}];
 const weakOf=e=>(e+1)%5;
-const elB=(e)=>`<span class="el" style="--e:${EL[e].c}">${EL[e].n}</span>`;
+const EN=document.documentElement.lang==='en';
+const elB=(e)=>`<span class="el" style="--e:${EL[e].c}">${EL[e].n[0]}${EN?`<i>${EL[e].n.slice(1)}</i>`:''}</span>`;
 // c:コスト p:威力 t:one/all/self h:ヒット数
 const SK={
 f1:{n:'火花',e:0,c:1,p:8,t:'one'},f2:{n:'火炎輪',e:0,c:2,p:9,t:'all'},f3:{n:'紅蓮撃',e:0,c:2,p:19,t:'one'},
@@ -174,7 +175,7 @@ const maxHP=()=>Math.round(46+PT().reduce((a,i)=>a+7+OW(i).lv*3+SP[i].r*2,0)+(LI
 const deck=()=>{const a=HEROSK.map((s,i)=>({k:'h'+i,o:-1,s:s[0],pip:s[1],m:1+.1*(avgLv()-1)}));PT().forEach(id=>skills(id).forEach((s,i)=>a.push({k:id+':'+i,o:id,s:s[0],pip:s[1],m:pow(id)})));const r=S.run;if(r){const g=STAGES[r.st];if(g.gs!=null)g.gk.forEach((q,i)=>a.push({k:'g'+i,o:g.gs,s:q[0],pip:q[1],m:gPow(g.lv)}));for(const q of r.dup||[]){const k=a.find(z=>z.k===q);if(k)a.push({...k,k:q+'*'})}if(r.pm)a.forEach(k=>{if(r.pm[k.k])k.pip=r.pm[k.k]})}return a};
 const sdesc=(k,m=1)=>{const s=SK[k],v=x=>Math.round(x*m),a=[];if(s.p)a.push(`${s.t==='all'?'全体に':s.t==='rnd'?'ランダムに':''}${v(s.p)}${s.h?'×'+s.h:''}ダメージ`);if(s.dp)a.push(`${s.t==='all'?'全体に':''}出目×${v(s.dp)}ダメージ`);if(s.bl)a.push(`防御${v(s.bl)}`);if(s.hl)a.push(`HP${v(s.hl)}回復`);if(s.mi)a.push('3ターン攻撃+40%');if(s.dr)a.push(`${s.dr}枚引く`);if(s.eg)a.push('エナジー+1');if(s.wk)a.push('敵全体の攻撃低下');if(s.po)a.push(`毒${v(s.po)}`);if(s.ls)a.push('半分を吸収');if(s.rr)a.unshift('出目を振り直す');if(s.bd)a.push('+防御の値');if(s.wl)a.push('必ず階段');if(s.xk)a.push('ダウンに2倍');if(s.ds)a.unshift('出目→この数字');if(s.cl)a.push('凍結と呪い解除');if(s.ug)a.push(`奥義+${s.ug}%`);if(s.fl)a.push('足音が近づく');if(s.ft)a.push('足音を遠ざける');if(s.tu)a.push('嘘を見やぶる');if(s.wv)a.push('潮を引かせる');if(s.op)a.push('棺を開く');if(s.be)a.push(`鐘を${s.be}つ進める`);if(s.pf)a.push('ページをめくる');return a.join('・')};
 const ENV='<svg viewBox="0 0 100 90"><path d="M4 14h92v66H4z" fill="#efe4c8" stroke="#2a1d14" stroke-width="4"/><path d="M4 80l36-34M96 80L60 46M4 14l46 40 46-40" fill="none" stroke="#2a1d14" stroke-width="3.5"/><circle cx="50" cy="52" r="12" fill="#a51c26" stroke="#4d0b12" stroke-width="3"/></svg>';
-const cardH=(k,big)=>{const s=SK[k.s];return `<span class="f" style="--e:${EL[s.e].c}">${k.o>=0?art(k.o,'',1):pic('hero','',1)}</span><span class="c">${big?big.cost:s.c}</span><span class="d">${die(k.pip)}</span>${big&&big.tag?`<span class="tg">${big.tag}</span>`:''}<span class="t">${s.n}</span>${(x=>`<span class="x${!x.includes("<")&&x.length>(big?10:14)?" s":""}">${x}</span>`)(big&&big.x?big.x:sdesc(k.s,k.m))}`};
+const cardH=(k,big)=>{const s=SK[k.s];return `<span class="f" style="--e:${EL[s.e].c}">${k.o>=0?art(k.o,'',1):pic('hero','',1)}</span><span class="c">${big?big.cost:s.c}</span><span class="d">${die(k.pip)}</span>${big&&big.tag?`<span class="tg">${big.tag}</span>`:''}<span class="t${EN&&s.n.length>9&&s.n.includes(' ')?' w':''}">${s.n}</span>${(x=>`<span class="x${!x.includes("<")&&x.length>(big?10:14)*(EN?1.6:1)?" s":""}">${x}</span>`)(big&&big.x?big.x:sdesc(k.s,k.m))}`};
 
 /* ===== 音 ===== */
 let AC,mg,mu,bus,bgmT,mode='hub',step=0,nt=0;
@@ -193,7 +194,7 @@ const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelecto
 const scr=$('#scr'),modal=$('#modal'),fx=$('#fx'),app=$('#app');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms/S.spd));
 const rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)],d6=()=>1+rnd(6),shuf=a=>{for(let i=a.length;i>1;){const j=rnd(i--);[a[i],a[j]]=[a[j],a[i]]}return a};
-const rs=t=>{const st=[['var(--pp)','var(--ink)'],['var(--lt)','#f1e6cf'],['var(--acc)','var(--on)'],['var(--pp)','var(--ink)'],['var(--lt)','#e2b250']];return `<span class="rs" role="text" aria-label="${t}">${[...t].map((ch,i)=>{const s=st[(i*3+ch.charCodeAt(0))%5];return `<b style="background:${s[0]};color:${s[1]};transform:rotate(${[-7,4,-3,8,-5][(i+ch.charCodeAt(0))%5]}deg) scale(${[1,.86,1.1,.94][(i*3+t.length)%4]})">${ch}</b>`}).join('')}</span>`};
+const rs=t=>{const st=[['var(--pp)','var(--ink)'],['var(--lt)','#f1e6cf'],['var(--acc)','var(--on)'],['var(--pp)','var(--ink)'],['var(--lt)','#e2b250']];return `<span class="rs" role="text" aria-label="${t}">${(a=>EN?`<span>${a.map(x=>x===' '?'</span><span>':x).join('')}</span>`:a.join(''))([...t].map((ch,i)=>{if(EN&&ch===' ')return ch;const s=st[(i*3+ch.charCodeAt(0))%5];return `<b style="background:${s[0]};color:${s[1]};transform:rotate(${[-7,4,-3,8,-5][(i+ch.charCodeAt(0))%5]}deg) scale(${[1,.86,1.1,.94][(i*3+t.length)%4]})">${ch}</b>`}))}</span>`};
 // 背景：キャラクターの絵と同じ、霧の夜の街。c='bt'は戦闘（石畳が見える位置）、'dim'は一覧用の暗め
 const FEA='<svg viewBox="0 0 60 20" aria-hidden="true"><path d="M1 14Q14 3 32 3q16 0 27 5-9 7-24 9-14 2-22-2zM1 14l32-5" fill="#14121c" stroke="#4a4660" stroke-width=".8"/></svg>';
 // 横画面の配置（land.css）を使うか。スマホは横に向けたとき、パソコンはいつも（設定で縦長にもできる）。Zはパソコンでの拡大率

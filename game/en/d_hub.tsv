@@ -1,0 +1,284 @@
+もどる	Back
+賽を振れ、夜を盗め	Roll the dice, steal the night
+タップではじめる	Tap to Start
+真夜中	Midnight
+ダイス	Dice
+ようこそ、怪盗クン。吾輩はダイス卿。この街の夜を取り仕切る……いや、取り仕切って<b>いた</b>者だ。	Welcome, my phantom thief. I am Lord Dice. I run this town by night... or rather, I <b>used to</b>.
+三人の「夜の主」が時計を止め、街から朝を奪ってしまった。	Three “Masters of the Night” stopped the clocks and stole the morning from this town.
+主へ続く道は<b>すごろくの盤</b>。キミの武器は、夜の住人「ノクト」と、彼らが宿る<b>カード</b>だ。	The road to each Master is a <b>board game</b>. Your weapons are the Nocts, residents of the night, and the <b>cards</b> they dwell in.
+さあ、最初の仲間を三体預けよう。賽を振りたまえ！	Now, I shall entrust you with your first three companions. Roll the dice!
+合体の相手に迷ったら、同じ星どうしがおすすめだ。	Not sure what to Fuse? Two of the same star rank is a good choice.
+カードの左上の数字、あれは移動にも共鳴にも使えるのだよ。	The number at a card's top left works for moving, and for Resonance too.
+カードを足に使えば、次の戦闘の手札が減る。悩ましいだろう？	Use a card as your feet, and you'll have fewer in the next battle. Quite the dilemma, no?
+小さい数字から順に出せば「階段」だ。威力がどんどん増すぞ。	Play numbers from low to high and you have “Stairs.” Your power will climb and climb.
+出目が悪ければ、賽をひねりたまえ。エナジーひとつで済む。	If you don't like the roll, Twist it. It costs only one Energy.
+弱点を突けばダウン。全員ダウンで総攻撃だ。	Hit a weakness for a Down. Down them all for an All-Out Attack.
+三色そろえるか、一色に染めるか。編成は美学だよ。	Three colors, or just one? Building a party is an art.
+陽気な者には冗談を、臆病な者には優しさを。	Jokes for the cheerful, kindness for the timid.
+溜めている敵は、ダウンさせれば止まる。	If an enemy is charging up, a Down will stop it.
+夜明けを過ぎると、体が灼けるぞ。急ぎたまえ。	Stay past dawn and the sun will burn you. Do hurry.
+楽な戦いは<b>おまかせ</b>にして、主のために頭を休めておくのも手だ。	Leave the easy fights to <b>Auto</b>, and save your wits for the Master.
+終わらない夜の影は、倒した主たちの名残だ。倒せば、その者との共鳴が深まる。	The shadows in the Endless Night are echoes of Masters you defeated. Beat one, and your Resonance with it deepens.
+<b>設定</b>の「ホーム画面に追加」を使うと、電波のない場所でも賽を振れるぞ。	Use “Add to Home Screen” in <b>Settings</b>, and you can roll even without a signal.
+盤が途中だ。準備ができたら、続きから戻りたまえ。	You left a board unfinished. Continue whenever you're ready.
+<b>第二幕</b>の、つぎのページが開いているぞ。「出撃」から入れる。	The next page of <b>Act 2</b> is open. You can enter from “Set Out.”
+……聞こえたかね。零時の鐘が、<b>十三回</b>鳴った。「出撃」に、見なれぬ<b>絵本</b>が開いているぞ。	...Did you hear that? The midnight bell rang <b>thirteen times</b>. An unfamiliar <b>picture book</b> lies open under “Set Out.”
+<b>外伝</b>の扉が開いているぞ。「出撃」から入れる。仲間は向こうで待っているから、育っていなくても大丈夫だ。	The door to the <b>Side Stories</b> is open. Enter from “Set Out.” Your companions are waiting there, so it's fine if yours are untrained.
+コインに余裕があるな。<b>⟦0⟧</b>を特訓してはどうだね？	You have coins to spare. Why not train <b>⟦0⟧</b>?
+仲間がまだ少ない。<b>召喚</b>で賽に運を託すのも一興だ。	You have few companions yet. You might <b>Summon</b>, and trust your luck to the dice.
+<b>⟦0⟧</b>が話したそうにしているぞ。仲間の画面から声をかけたまえ。	<b>⟦0⟧</b> seems to want to talk. Go and say hello from the Allies screen.
+<b>依頼</b>がひとつ片づいたようだ。報酬を受け取りたまえ。	It seems a <b>Request</b> is complete. Go and collect your reward.
+控えの<b>⟦0⟧</b>が育っている。編成を見直す頃合いだ。	<b>⟦0⟧</b>, on your bench, has grown strong. It may be time to rethink your party.
+設定	Settings
+<button class="hubart" data-a="poke" aria-label="話しかける">	<button class="hubart" data-a="poke" aria-label="Talk">
+出撃	Set Out
+つづきから	Continue
+第二幕	Act 2
+外伝あり	Side Stories
+仲間	Allies
+夜話あり	Tale ready
+⟦0⟧体	⟦0⟧ Nocts
+合体	Fuse
+新顔あり	New one
+召喚	Summon
+よべる	Ready
+依頼	Requests
+達成！	Done!
+図鑑	Codex
+音楽：	Music: 
+オン	On
+オフ	Off
+効果音：	Sound: 
+演出の速さ：	Speed: 
+はやい	Fast
+ふつう	Normal
+揺れと光：	Shake & flash: 
+振動：	Vibration: 
+対応スマホのみ	Supported phones only
+遊び方	How to Play
+記録の引き継ぎ	Transfer Data
+はじめからやり直す	Start Over
+ホーム画面に追加	Add to Home Screen
+アプリのように、電波がなくても遊べる	Play it like an app, even offline
+画面の形：	Layout: 
+縦長	Portrait
+横長	Landscape
+パソコンのみ	Computers only
+すべての記録を消して、最初から始めます。もとには戻せません。	This erases all of your data and starts from the beginning. It can't be undone.
+やめておく	Never Mind
+記録を消す	Erase Data
+いまの記録を文字のコードにして、別のスマホやブラウザへ移せます。記録が消えたときの控えにもなります。	Turn your data into a text code to move it to another phone or browser. It also works as a backup.
+引き継ぎ	Transfer
+コードを作る	Make a Code
+コードを読み込む	Load a Code
+コード	Code
+コピーする	Copy
+コピーした。メモなどに貼って保管しよう	Copied. Paste it somewhere safe
+コピーできなかった。長押しで全文を選んでほしい	Couldn't copy. Long-press and select all the text
+<textarea placeholder="ここにコードを貼り付け">	<textarea placeholder="Paste your code here">
+読み込み	Load
+読み込む	Load
+やめる	Cancel
+読めない…	Unreadable...
+コードが正しくないか、途中で切れています。全文をコピーして、もう一度ためしてください。	The code is wrong or cut off partway. Copy all of it and try again.
+<b>この記録に置きかえます</b><br>仲間 ⟦0⟧体・コイン ⟦1⟧枚・踏破 ⟦2⟧夜<br><br>いまの記録は消えます。	<b>Your data will be replaced with this</b><br>⟦0⟧ Nocts, ⟦1⟧ coins, ⟦2⟧ nights cleared<br><br>Your current data will be lost.
+置きかえる	Replace
+記録を引き継いだ	Data transferred
+<b>カード</b>：長押しすると、くわしい説明が見られる。	<b>Cards</b>: long-press for a full description.
+<b>盤</b>：サイコロか、カードの数字で進む。使ったカードは疲れて次の戦闘に出られない。サイコロの目が手札の数字と一致すると、そのカードが熱を帯び、次の戦闘の1ターン目に0コストで使える。	<b>Board</b>: move by rolling, or by a card's number. A card you use gets tired and can't join the next battle. If your roll matches a number in your hand, that card heats up and costs 0 on turn 1 of the next battle.
+<b>戦闘</b>：毎ターン出目が決まり、同じ数字のカードは<b>共鳴して0コスト</b>。サイコロを押せば、エナジー1で出目を+1できる（ひねる）。	<b>Battle</b>: each turn has a roll, and cards with that number <b>Resonate for 0 cost</b>. Tap the die to add 1 to the roll for 1 Energy (Twist).
+<b>階段</b>：前より大きい数字を続けて出すと、1段ごとに威力+20%。	<b>Stairs</b>: keep playing higher numbers than the last for +20% power per step.
+<b>弱点</b>：突くとダウン、エナジー+1・1枚ドロー。全員ダウンで総攻撃か勧誘。	<b>Weakness</b>: hit it for a Down, Energy +1 and 1 card. Down them all for an All-Out Attack or to recruit.
+<b>勧誘</b>：性格に合う返事でダイスの出目+3。目標以上で仲間に。	<b>Recruiting</b>: an answer that suits their personality gives +3 to the roll. Reach the target and they join you.
+<b>おまかせ</b>：最初の夜を踏破すると、主のいない戦闘で札を自動で出せる。勧誘や総攻撃を選ぶときは止まる。	<b>Auto</b>: once you clear the first night, cards can play themselves in battles without a Master. It pauses when you choose to recruit or attack.
+<b>外伝</b>：不夜の歓楽街を踏破し、出撃する三人を一度でも手に入れると開く。決まった三人を借りて挑む物語で、主を倒すと仲間になる。経験値は、いつもの編成と控えに入る。	<b>Side Stories</b>: open once you've cleared the Sleepless Strip and have owned all three Nocts who set out. You borrow a fixed trio, and defeating the Master makes it join you. XP goes to your usual party and bench.
+<b>育成</b>：Lv4・Lv8・Lv15で新カード。Lv8で覚醒。Lv6・12・20・28で「夜話」が一話ずつ開く。第一話で編成中に効く得意技が目覚め、第四話で共鳴が上がる。	<b>Growth</b>: new cards at Lv4, 8 and 15. Awakening at Lv8. “Night Tales” open at Lv6, 12, 20 and 28. The first awakens a Talent that works while in your party, and the fourth raises Resonance.
+<b>合体</b>：2体から上位の1体が生まれ、カードを1枚受け継ぐ。素材にした仲間は、また手に入れると、手放したときのLvで戻ってくる。	<b>Fusing</b>: two Nocts create one of a higher rank, which inherits one card. If you get a used Noct again, it returns at the Lv it had when you parted.
+弱点の輪</b>⟦0⟧	Weakness Wheel</b>⟦0⟧
+右の属性が、左の属性に強い	Each element on the right beats the one on its left
+わかった	Got It
+第一幕	Act 1
+童話の六夜	Six fairy-tale nights
+外伝	Side Stories
+三人の物語	Tales of three
+新	NEW
+「⟦0⟧」を踏破すると開く	Clear “⟦0⟧” to unlock
+<b>この三人を手に入れると開く（⟦0⟧/3）</b><br>押すと、会いかたがわかる	<b>Get these three to unlock (⟦0⟧/3)</b><br>Tap to see how to meet them
+<b>編成固定・Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧	<b>Fixed party, Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧
+ 踏破⟦0⟧回	 Cleared ×⟦0⟧
+新しい外伝	New Side Stories
+外伝では、決まった三人の力を借ります。自分の編成やLvは関係ありません。経験値とコインは、いつもの仲間が受け取ります。	In Side Stories you borrow the strength of a fixed trio. Your own party and Lv don't matter. XP and coins go to your usual companions.
+まだ開かない	Not Open Yet
+<b>⟦0⟧</b>へ向かう三人を、全員<b>一度でも手に入れる</b>と開きます。	This opens once you have <b>owned</b> all three who head for <b>⟦0⟧</b> at least once.
+入手ずみ	Owned
+まだ	Not yet
+主を倒すと⟦4⟧	Defeat the Master: ⟦4⟧
+<b>⟦0⟧</b>の共鳴が上がる。	<b>⟦0⟧</b> gains Resonance.
+、<b>★5の新しいノクト</b>が仲間になる。	<b>a new ★5 Noct</b> joins you.
+この三人で挑む	Go with These Three
+会話を読み返す	Replay the Scenes
+はじまり	Opening
+決戦	Showdown
+おわり	Ending
+途中の盤があります。外伝を始めると、その盤は消えます。	You have an unfinished board. Starting a Side Story will erase it.
+外伝を始める	Start Side Story
+どの夜へ？	Which Night?
+つづきから：⟦0⟧	Continue: ⟦0⟧
+夜明けまで ⟦1⟧ ターン	⟦1⟧ turns until dawn
+第一幕　止まった針	Act 1: The Stopped Hands
+幕間	Intermission
+前の夜を踏破すると開く	Clear the previous night to unlock
+<b>推奨Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧⟦3⟧	<b>Suggested Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧⟦3⟧
+ 深さ⟦0⟧踏破	 Depth ⟦0⟧ cleared
+ 踏破済み	 Cleared
+まだ仲間にいないノクト ⟦0⟧体	⟦0⟧ Nocts here not yet with you
+次の夜	Next
+第二幕　おしまいのない絵本	Act 2: The Picture Book Without an End
+「⟦0⟧」を踏破すると、最後のページのない絵本が開きます。	Clear “⟦0⟧” to open a picture book whose last pages are missing.
+<b>推奨Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧<br>	<b>Suggested Lv⟦0⟧</b>⟦1⟧<br>⟦2⟧<br>
+客演 ⟦3⟧	Guest: ⟦3⟧
+<b>六つの話が、ぜんぶ結ばれました。</b><br>どの夜も、「深さ1」でもう一度挑めます。第一幕の「終わらない夜」には、これまで倒した主たちの影が現れます。	<b>All six tales have found their endings.</b><br>You can take on any night again at Depth 1. In Act 1's Endless Night, the shadows of Masters you have defeated will appear.
+追ってくる狼	The Wolf Behind
+狼が、うしろから毎ターン3マスずつ追ってくる。追いつかれると強敵との戦い	A wolf chases you, 3 spaces every turn. If it catches you, you fight an Elite
+嘘の立て札	Signposts of Lies
+マスの表示のいくつかは嘘。よく見えるマスほど、あやしい。ハーレクが、毎ターンひとつずつ見やぶる	Some of the signs on the spaces are lies. The better it looks, the more suspicious it is. Harlek sees through one each turn
+潮の道	Tidal Paths
+分かれ道の片方が水に沈んで通れない。2ターンごとに入れかわり、沈む道に残っていると波をかぶる	One side of the fork sinks underwater and can't be used. They switch every 2 turns, and a wave hits you if you're left on the sinking path
+七のマス	Spaces of Seven
+7、14、21番目のマスにちょうど止まると、お宝がもらえる。カードの数字で、ねらって止まろう	Stop exactly on the 7th, 14th or 21st space for a Treasure. Use card numbers to land there
+かぼちゃの馬車	The Pumpkin Carriage
+はじめの4ターンは馬車に乗れて、2マス多く進む。そのあとは歩きになり、1マス少なくなる	You ride a carriage for the first 4 turns and move 2 extra spaces. After that you walk, and move 1 space less
+めくれる盤	The Turning Board
+3ターンごとに盤がめくれ、これまでの五夜の仕掛けが、ひとつずつ現れる	The board turns every 3 turns, bringing back the devices of the last five nights one by one
+⟦3⟧<b>⟦4⟧</b>客演 Lv⟦5⟧	⟦3⟧<b>⟦4⟧</b>Guest Lv⟦5⟧
+いつもの三人に加わり、札が2枚、山札に入ります。<br>⟦6⟧	Joins your usual three and adds 2 cards to your deck.<br>⟦6⟧
+<b>盤の仕掛け「⟦7⟧」</b><br>⟦8⟧⟦9⟧	<b>Board device: “⟦7⟧”</b><br>⟦8⟧⟦9⟧
+。花畑では、花をつむか、走りぬけるかを選べる	. On Flowers, you can pick the flowers or run on through
+この夜へ出る	Set Out into This Night
+推奨Lv⟦0⟧・いまの平均Lv⟦1⟧	Suggested Lv⟦0⟧, your average Lv⟦1⟧
+途中の盤があります。新しい夜を始めると、その盤は消えます。	You have an unfinished board. Starting a new night will erase it.
+新しく始める	Start a New One
+深く潜るほど敵は強く、踏破の報酬も大きい。	The deeper you go, the stronger the enemies and the bigger the reward.
+夜の深さ	Depth of the Night
+敵がLv+5・初踏破でコイン⟦0⟧枚	Enemies +5 Lv, first clear: ⟦0⟧ coins
+推奨Lv⟦0⟧	Suggested Lv⟦0⟧
+歩き慣れた夜には、掟をひとつ加えられる。	On a night you know well, you may add one Law.
+今夜の掟	Tonight's Law
+掟なしで進む	Go Without a Law
+ふつうの夜	Normal Night
+深さ1	Depth 1
+深さ2	Depth 2
+深さ3	Depth 3
+推奨Lv⟦0⟧⟦1⟧	Suggested Lv⟦0⟧⟦1⟧
+・初踏破でコイン⟦0⟧枚	, first clear: ⟦0⟧ coins
+……来たね。奥の部屋で待っているよ。急がなくていい。夜は、まだ長い。	...So you've come. I'm waiting in the room at the end. There's no need to hurry. The night is still long.
+第⟦0⟧夜	Night ⟦0⟧
+一二三四五六	123456
+ここが盤だ。ゴールの「主」を目指して進もう。	This is the board. Make your way to the Master at the goal.
+<b>「振る」</b>ならサイコロ任せ。左の<b>カード</b>を使えば、その数字ぶんきっちり進める。	<b>Roll</b> to leave it to the dice. Use a <b>card</b> on the left to move exactly that many spaces.
+ただし使ったカードは疲れて、次の戦闘のデッキから抜ける。狙いのマスがあるときに使うといい。	But a used card gets tired and leaves your deck for the next battle. Save it for when you have a space in mind.
+上の数字は夜明けまでのターン。ゼロを過ぎると毎ターン傷を負うぞ。	The number at the top is the turns left until dawn. Past zero, you'll be hurt every turn.
+ここは⟦0⟧。⟦1⟧	This is ⟦0⟧. ⟦1⟧
+果てのない夜だ。深く潜るほど敵は強くなる。	A night without end. The deeper you go, the stronger the enemies.
+主のもとへ急ごう。	Hurry to the Master.
+編成中	In party
+夜話	Tale
+Lv順	By Lv
+星順	By stars
+属性順	By element
+いまの編成がおすすめだ	Your party is already the best pick
+リンク「⟦0⟧」の編成にした	Party set to link “⟦0⟧”
+今夜の編成	Tonight's Party
+左端がリーダー。奥義を放つ。<br>リンク<b>「⟦4⟧」</b>：⟦5⟧<br>最大HP <b>⟦6⟧</b>・デッキ <b>⟦7⟧枚</b>	The leftmost is the leader, who uses the Ultimate.<br>Link <b>“⟦4⟧”</b>: ⟦5⟧<br>Max HP <b>⟦6⟧</b>, deck <b>⟦7⟧ cards</b>
+おすすめ編成	Best Party
+控え	Bench
+まだいません。盤で勧誘するか、召喚しよう。	No one yet. Recruit on the board, or Summon.
+弱点 ⟦8⟧ 性格 ⟦9⟧<br>共鳴 +⟦10⟧/5	Weak to ⟦8⟧ ⟦9⟧<br>Resonance +⟦10⟧/5
+特訓 Lv+1	Train Lv+1
+夜話 ⟦20⟧/4	Night Tales ⟦20⟧/4
+得意技「⟦22⟧」⟦23⟧	Talent “⟦22⟧”⟦23⟧
+カード	Cards
+最大	Max
+コイン	Coins 
+枚	
+リーダー	Leader
+リーダーにする	Make Leader
+編成に入れる	Add to Party
+奥義を使う役	Uses the Ultimate
+誰かと交代	Swap someone out
+・聞ける！	 · Listen!
+Lv⟦0⟧で開く	Opens at Lv⟦0⟧
+前の話のあとで	After the last one
+は、第一話を聞くと目覚める	 awakens when you hear Tale 1
+Lv⟦0⟧で<br>新カード	New card<br>at Lv⟦0⟧
+Lv⟦0⟧！ 新カード「⟦1⟧」	Lv⟦0⟧! New card “⟦1⟧”
+Lv⟦0⟧になった	Now Lv⟦0⟧
+誰と交代？	Swap with Whom?
+属性	 element
+素材	Material
+えらぶ	Choose
+相性不成立	No Match
+仲間が3体以上残る必要があります	You must have at least 3 Nocts left
+Lv⟦0⟧で誕生・素材の2体はいなくなる	Born at Lv⟦0⟧. The 2 materials will leave
+2体を選ぶと、より強い1体が生まれます。素材のカードを1枚受け継げます。素材にした仲間は、もう一度手に入れると、そのときのLvで戻ってきます。	Choose 2 Nocts to create a stronger one. It can inherit one of their cards. If you get a used Noct again, it returns at the Lv it had.
+いま作れる新しい仲間	New Nocts You Can Make
+受け継ぐ一枚	Inherit One Card
+合体！	Fused!
+⟦3⟧<br>⟦4⟧<br>「⟦5⟧」を受け継いだ。	⟦3⟧<br>⟦4⟧<br>Inherited “⟦5⟧”.
+よろしく！	Welcome!
+<b>運命の賽に、コインを捧げる。</b>⟦5⟧	<b>Offer coins to the dice of fate.</b>⟦5⟧
+持っているノクトが出ると共鳴が上がり、威力が増します。	Get a Noct you already own and its Resonance and power go up.
+1体よぶ	Summon 1
+コイン⟦8⟧枚	⟦8⟧ coins
+5体まとめてよぶ	Summon 5
+コイン⟦10⟧枚・★3以上が1体は出る	⟦10⟧ coins, at least one ★3 or higher
+<br>まだ見ぬノクトが<b>⟦0⟧体</b>、闇で待っている。	<br><b>⟦0⟧</b> Nocts you've yet to meet await in the dark.
+極上！	Superb!
+大物だ！	A Big One!
+召喚の結果	Summon Results
+Lv⟦0⟧で復帰	Back at Lv⟦0⟧
+新入り	New
+コイン100枚	100 coins
+共鳴+	Reson. +
+もう1体よぶ	Summon 1 More
+もう一度5体よぶ	Summon 5 More
+コイン⟦0⟧枚（所持⟦1⟧枚）	⟦0⟧ coins (you have ⟦1⟧)
+あと<b>⟦0⟧種</b>で「⟦1⟧」コイン⟦2⟧枚	<b>⟦0⟧ more</b> for “⟦1⟧”: ⟦2⟧ coins
+外伝「⟦0⟧」の主	Master of the Side Story “⟦0⟧”
+まだ開いていない外伝の主	Master of a Side Story not yet open
+第二幕「⟦0⟧」の主	Master of Act 2 “⟦0⟧”
+第二幕の、まだ見ぬ夜の主	Master of a night in Act 2 you've yet to see
+第二幕の、まだ見ぬ夜の道中にいる	Along the way in an Act 2 night you've yet to see
+第二幕「⟦0⟧」の道中（敵と「出会い」のマス）	Along the way in Act 2 “⟦0⟧” (enemies and Encounters)
+「⟦0⟧」の主	Master of “⟦0⟧”
+まだ見ぬ夜の主	Master of a night you've yet to see
+出る夜：	Found in: 
+まだ行けない夜にいる	In a night you can't reach yet
+深い夜の強敵にまれに混じる	Rarely among Elites on deep nights
+合体：<b>⟦0⟧＋⟦1⟧</b>で作れる	Fuse: <b>⟦0⟧ + ⟦1⟧</b>
+召喚：★⟦0⟧から出る	Summon: found in ★⟦0⟧
+全部	All
+実績	Achievements
+達成	Done
+⟦3⟧ 弱点⟦4⟧ 性格 ⟦5⟧	⟦3⟧ Weak to ⟦4⟧ ⟦5⟧
+得意技「⟦1⟧」：⟦2⟧	Talent “⟦1⟧”: ⟦2⟧
+夜話を聞くとわかる	Hear a Night Tale to find out
+まだ出会っていない。	You haven't met yet.
+最後の部屋で待っている	Waiting in the last room
+もう一度手に入れると、<b>Lv⟦0⟧</b>で戻ってくる	If you get it again, it returns at <b>Lv⟦0⟧</b>
+夜話を読み返す	Replay Night Tales
+⟦0⟧/4話	⟦0⟧/4 tales
+⟦0⟧の得意技<b>「⟦1⟧」</b>が目覚めた！<br>⟦2⟧<br>	⟦0⟧'s Talent <b>“⟦1⟧”</b> awakened!<br>⟦2⟧<br>
+編成に入れていると効果があります。コイン50枚も受け取った。	It works while in your party. You also received 50 coins.
+⟦0⟧のことを、またひとつ知った。<br>コイン<b>⟦1⟧枚</b>を受け取った。	You learned one more thing about ⟦0⟧.<br>You received <b>⟦1⟧ coins</b>.
+⟦0⟧と、最後まで語り明かした。<br>共鳴が<b>+⟦1⟧</b>になった！（威力アップ）	You and ⟦0⟧ talked until the very end.<br>Resonance is now <b>+⟦1⟧</b>! (Power up)
+⟦0⟧と、最後まで語り明かした。<br>共鳴は最大。かわりにコイン<b>200枚</b>を受け取った。	You and ⟦0⟧ talked until the very end.<br>Resonance is at max. You received <b>200 coins</b> instead.
+つぎの⟦0⟧は、Lv⟦1⟧で聞けます。	Next, ⟦0⟧ opens at Lv⟦1⟧.
+街から届いた頼みごと。片づけると報酬がもらえ、次の依頼が届きます。	Favors asked by the town. Complete one for a reward, and the next will arrive.
+こなした依頼 ⟦4⟧件	Requests completed: ⟦4⟧
+コイン⟦0⟧枚を受け取る	Collect ⟦0⟧ Coins
+ほかの依頼に替える	Swap for Another Request
+報酬 コイン⟦0⟧枚	Reward: ⟦0⟧ coins
+コイン⟦0⟧枚を受け取った	You received ⟦0⟧ coins
+/最大/	/at max/
+言語を切り替える	Switch language

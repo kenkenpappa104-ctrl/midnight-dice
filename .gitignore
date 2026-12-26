@@ -3,6 +3,8 @@ game/b0_img.js
 game/*.png
 game/*.txt
 game/tmpart/
+game/en/patch.json
+game/en/*.txt
 __pycache__/
 node_modules/
 # 切り抜き用モデル

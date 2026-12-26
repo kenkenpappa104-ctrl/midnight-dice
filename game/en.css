@@ -1,0 +1,14 @@
+/* 英語のときだけの見た目 */
+html[lang=en] .hand .gc.on::after{content:"Tap again"}
+html[lang=en] .rs{flex-wrap:wrap;gap:3px .3em}html[lang=en] .rs>span{display:inline-flex}
+.lng{position:absolute;z-index:4;right:calc(14px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));padding:9px 16px;background:#0d0b10cc;color:#f0d79a;border:1px solid #b08a45;font:400 15px/1.2 var(--disp)}
+html[lang=en] .el{display:inline-flex;align-items:center;width:auto;min-width:23px;justify-content:center;padding:0 7px;border-radius:12px}.el i{font-style:normal}
+html[lang=en] .nc .el,html[lang=en] .wkn .el{padding:0;min-width:0;width:23px;border-radius:50%}html[lang=en] .wkn .el{width:19px}html[lang=en] .nc .el i,html[lang=en] .wkn .el i{display:none}
+html[lang=en] .title .logo .rs{font-size:clamp(36px,12.4vw,60px);gap:2px}html[lang=en] .head .rs{font-size:31px;flex-wrap:nowrap}html[lang=en] .mt{font-size:27px}html[lang=en] .head .rs b,html[lang=en] .mt .rs b{padding:.1em .07em}
+html[lang=en] .nc .nm{white-space:normal;line-height:1.1}html[lang=en] .nc .nm>span{font-size:12px!important}
+html[lang=en] .gc .t{font-size:11.5px;line-height:1;white-space:nowrap}html[lang=en] .gc .t.w{white-space:normal}html[lang=en] .gc .t.w+.x{margin-top:9px;line-height:1.1}html[lang=en] .dock .gc .t{font-size:11px}html[lang=en] .dock .gc .t.w+.x{margin-top:10px}
+html[lang=en] .hb{display:inline-grid;place-items:center;font-size:12px;line-height:1.15;padding:0 4px}html[lang=en] .ult{font-size:11.5px}
+html[lang=en] .ens.n3 .en .nm,html[lang=en] .ens.n2 .en .nm{flex-wrap:wrap;justify-content:center;row-gap:0;max-width:100%;white-space:normal;text-align:center;line-height:1.15}
+html[lang=en] .stg h2{font-size:21px;line-height:1.15;max-width:74%}
+html[lang=en] .stt em{top:-7px;right:-2px;padding:2px 5px;font-size:11px}html[lang=en] .rel button{font-size:14px;letter-spacing:-.03em}
+html[lang=en] .mt .rs>span{flex-wrap:wrap}@media(max-width:340px){html[lang=en] .dock .gc .t{font-size:10px;letter-spacing:-.03em}html[lang=en] .nc .nm>span{font-size:10.5px!important;letter-spacing:-.02em}}html[lang=en] .g5c .nm{font-size:10.5px;letter-spacing:-.03em}

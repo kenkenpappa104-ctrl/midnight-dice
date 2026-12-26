@@ -4,6 +4,10 @@
 
 **▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約14MBを読み込みます）
 
+**▶ [Play in English](https://kenkenpappa104-ctrl.github.io/midnight-dice/?lang=en)** (free, no sign-up, about 14 MB)
+
+日本語と英語で遊べます。表紙の右上のボタンか、「設定」で切り替えます。記録はどちらの言語でも共通です。
+
 記録は、遊んだスマホのブラウザに保存されます。
 
 スマホを横に向けると、横向き用の画面に切り替わります。遊んでいる途中で回しても続けられます。
@@ -27,6 +31,8 @@
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
 | `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
+| `game/en/*.tsv`、`game/en.css` | 英語の対訳表（日本語、タブ、英語）と、英語のときの見た目 |
+| `game/tr.js`、`game/boot.js` | 対訳表から差し替え表を作る道具と、起動時に言語を決める部分 |
 | `game/icon.py`、`icons/` | アプリのアイコン |
 | `game/img/` | 元の絵（jpg）と、切り抜いた絵（webp） |
 | `game/cut.py`、`game/addfix.py` | 絵の切り抜きと手直し |
@@ -40,7 +46,10 @@ cd game
 sh build.sh
 ```
 
-Python 3 と Pillow が必要です。
+Python 3 と Pillow、Node.js と acorn（`npm i acorn`）が必要です。
+
+日本語の文を足したり直したりすると、作るときに「訳のない文」の数が出て、`game/en/miss.txt` に並びます。
+`game/en/` の対訳表に英語を足してください（`⟦0⟧` は数や名前が入る場所）。足すまでは、英語版でもその文だけ日本語で出ます。
 
 絵の切り抜き（`python3 cut.py n43` など）には、ほかに numpy、scipy、onnxruntime と、
 切り抜き用モデル `isnet-anime.onnx` が必要です。モデルは入れていないので、`/tmp/isnet-anime.onnx` に置いてください。
@@ -54,6 +63,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | 命令 | 内容 |
 |---|---|
 | `node land_t.js` | 横向きの画面（スマホ4つとパソコン2つの大きさ、途中で回す操作） |
+| `node en_t.js` | 英語版（日本語の残り、文字のはみ出し、主28体との戦い、切り替えと記録） |
 | `node t3.js` | スマホ3機種を想定した実際のタップ操作 |
 | `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |

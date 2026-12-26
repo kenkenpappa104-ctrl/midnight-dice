@@ -9,7 +9,7 @@ await g.goto(U);await g.waitForURL(/midnight-dice\.html/);await g.evaluate(()=>n
 const cdp=await c.newCDPSession(g),m=await cdp.send('Page.getAppManifest'),er=await cdp.send('Page.getInstallabilityErrors');
 ok('マニフェスト',!m.errors.length&&/manifest/.test(m.url),JSON.stringify(m.errors));ok('インストールできる条件',!er.installabilityErrors.filter(e=>e.errorId!=='in-incognito').length,JSON.stringify(er.installabilityErrors));
 await g.evaluate(()=>{S.intro=1;S.coin=4321;save();hub();ACT.opt()});await g.waitForTimeout(500);await g.screenshot({path:'pw1.png'});ok('設定に項目が出る',await g.evaluate(()=>/ホーム画面に追加/.test(modal.innerText)));
-await g.locator('#modal .wd').click();await g.waitForTimeout(400);ok('案内が出る',await g.evaluate(()=>/メニュー|Chrome/.test(modal.innerText)));await g.locator('#modal .btn').click();
+await g.locator('#modal .wd:has-text("ホーム画面")').click();await g.waitForTimeout(400);ok('案内が出る',await g.evaluate(()=>/メニュー|Chrome/.test(modal.innerText)));await g.locator('#modal .btn').click();
 await c.setOffline(true);srv.closeAllConnections();await g.goto(U+'midnight-dice.html');await g.waitForTimeout(700);ok('電波なしで開き、記録も残る',await g.evaluate(()=>!!$('.title')&&S.coin===4321));
 await g.goto(U);await g.waitForURL(/midnight-dice\.html/);ok('電波なしで入口からも開く',true);await c.setOffline(false);
 patch={'midnight-dice.html':s=>s.replace('<title>','<meta name="v2"><title>'),'sw.js':s=>s.replace(/mdice-[0-9a-f]{12}/,'mdice-aaaaaaaaaaaa')};

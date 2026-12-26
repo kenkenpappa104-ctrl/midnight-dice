@@ -1,0 +1,685 @@
+炎	Fire
+氷	Ice
+雷	Bolt
+風	Wind
+呪	Hex
+斬	Slash
+援	Aid
+火花	Spark
+火炎輪	Fire Ring
+紅蓮撃	Crimson Blow
+氷針	Ice Needle
+吹雪	Blizzard
+氷結槍	Ice Lance
+電撃	Shock
+放電	Discharge
+雷轟	Thunder
+疾風	Gust
+旋風	Whirlwind
+嵐刃	Storm Blade
+呪詛	Curse
+黒霧	Black Mist
+深淵	Abyss
+斬撃	Slash
+連撃	Flurry
+構え	Guard
+鉄壁	Iron Wall
+癒し	Heal
+大癒し	Great Heal
+鼓舞	Rally
+先読み	Foresight
+充電	Charge
+威嚇	Menace
+毒牙	Venom Fang
+吸命	Life Drain
+賭け札	Gamble
+振り直し	Reroll
+火走り	Fire Dash
+霜走り	Frost Dash
+稲走り	Bolt Dash
+風走り	Wind Dash
+影走り	Shadow Dash
+盾撃	Shield Bash
+万能札	Wild Card
+とどめ	Finisher
+仕込み賽	Loaded Die
+浄め火	Purging Fire
+前口上	Prologue
+極意・焔	Arcana: Flame
+極意・氷	Arcana: Ice
+極意・雷	Arcana: Bolt
+極意・嵐	Arcana: Storm
+極意・呪	Arcana: Hex
+千糸の舞	Thousand Threads
+花あかり	Flower Glow
+もう一回	One More Time
+フルコース	Full Course
+無敗の一閃	Unbeaten Flash
+白雷の判決	White Verdict
+最後の一音	The Last Note
+千通の返事	1000 Replies
+最後のページ	The Last Page
+月面着陸	Moon Landing
+百狐夜行	Fox Parade
+定刻発車	On Schedule
+夢のあぶく	Dream Bubbles
+余計なひと鐘	One Extra Bell
+岬の灯	Cape Light
+夜通しの宴	All-Night Feast
+狼の遠吠え	Wolf's Howl
+木づちの音	Mallet's Knock
+泡になる歌	Foam Song
+硝子の棺	Glass Coffin
+十二時の円舞	Midnight Waltz
+おしまいの続き	After The End
+道草の花	Idle Flower
+竜のひと睨み	Dragon's Glare
+借りものの牙	Borrowed Fangs
+種明かし	Trick Revealed
+道化の早業	Clown's Hands
+引き潮の扇	Ebb Tide Fan
+水底の抱擁	Deep Embrace
+七通の手紙	Seven Letters
+朝の羽音	Morning Wings
+零時の手招き	Midnight's Call
+三日月の一閃	Crescent Flash
+運命の頁めくり	Fate's Page
+いかさまなしの一投	An Honest Roll
+運命の一投	Roll of Fate
+竜の咆哮	Dragon's Roar
+大海嘯	Tidal Wave
+大当たり	Jackpot
+千羽鶴	Paper Cranes
+火種	Kindling
+氷鏡	Ice Mirror
+静電気	Static
+つむじ風	Dust Devil
+道連れ	Drag Down
+銀の大鋏	Silver Shears
+空への一発	Skyward Shot
+大くしゃみ	Big Sneeze
+ひと呑み	One Gulp
+声の小瓶	Bottled Voice
+三百年の風	300-Year Wind
+焼けた靴	Red-Hot Shoes
+大発破	Big Blast
+一夜の魔法	One-Night Magic
+六時の乾杯	Six O'Clock Toast
+おだまり！	Silence!
+焼きたて	Fresh-Baked
+九時間の殻	Nine-Hour Shell
+さびた短剣	Rusty Dagger
+七つみがき	Seven Polishes
+鈴の手綱	Belled Reins
+ペンキの雨	Paint Rain
+不死の舞	Deathless Dance
+絶対零度	Absolute Zero
+神渡し	Divine Gale
+終幕の鐘	Final Bell
+月蝕	Eclipse
+ヒダネコ	Embercat
+左右の瞳に、炎と月を宿す路地裏の猫。	An alley cat with fire in one eye and the moon in the other.
+チョウチン頭	Lanternhead
+宴の終わりが許せない赤提灯。	A red lantern who can't forgive a party for ending.
+ホムラダチ	Homuradachi
+負けた数だけ刀を研ぐ鎧武者。	An armored warrior who hones his blade after every defeat.
+クリムゾン	Crimson
+月を焦がした真紅の竜。	The scarlet dragon who scorched the moon.
+ユキミミ	Yukimimi
+凍った噂を聞き集める兎。	A rabbit who collects frozen rumors.
+ヒョウガメ	Frost Tortoise
+百年に一度だけ急ぐ氷の亀。	A tortoise of ice who hurries once a century.
+ツララクジラ	Icicle Whale
+空の底を泳ぐ、歌う氷山。	A singing iceberg that swims the bottom of the sky.
+ネレイド	Nereid
+沈んだ水族館のさみしい女王。	The lonely queen of a sunken aquarium.
+ビリガエル	Zapfrog
+鳴き声だけは大物の雷蛙。	A thunder frog. Its croak, at least, is a big shot.
+ライデン狐	Raiden Fox
+嘘をつくと尾が光る。	His tail glows when he lies.
+イカヅチ丸	Ikazuchimaru
+太鼓の代わりに空を叩く獣。	A beast who drums on the sky.
+ハーレク	Harlek
+勝敗より拍手がほしい道化師。	A clown who'd rather have applause than victory.
+ハネボウ	Hanebo
+夜更かしが得意すぎる梟。	An owl far too good at staying up late.
+カザグルマ	Pinwheel
+止まると泣いてしまう。	She cries if she stops.
+テングレイヴ	Tengrave
+高い鼻は折れたことがない。	His long nose has never once been broken.
+ソラ	Sora
+朝を運ぶと噂される大鶴。	A great crane said to carry the morning.
+クロテル	Kuroteru
+雨の日にだけ笑う布人形。	A cloth doll who only smiles on rainy days.
+ドクロ紳士	Sir Skull
+礼儀正しく命を奪う。	Takes lives with perfect manners.
+ヨルノガ	Nightmoth
+眠れない人の窓に降りる蛾。	She alights on the windows of those who can't sleep.
+エクリプス	Eclipse
+時計を止めた月蝕の王。	The eclipse king who stopped the clocks.
+ランプ魔人	Lamp Genie
+願いごとを三つ聞いて、全部忘れる。	Listens to three wishes, and forgets them all.
+ホオズキ姫	Lady Hozuki
+赤い実の中で百年眠っていた姫。	She slept for a century inside a red lantern fruit.
+ペンギン執事	Penguin Butler
+お茶会の時刻だけは、必ず守る。	Never once late for tea.
+グラシア	Glacia
+歌うたび、客席を凍らせる歌姫。	A songstress who freezes the audience with every song.
+ネオンラット	Neon Rat
+看板の裏で電気をかじる鼠。	A rat who gnaws on electricity behind the signs.
+デンパ博士	Dr. Denpa
+月と交信したと言い張る。	Insists that he's been in contact with the moon.
+オリガミ鴉	Origami Crow
+手紙から折られた。宛先はもうない。	Folded from a letter. The address is long gone.
+フウセン男爵	Baron Balloon
+風船ひとつで海を渡ったらしい。	Crossed the sea with a single balloon, or so he says.
+ツギハギ熊	Patchwork Bear
+持ち主をずっと待つ縫いぐるみ。	A stuffed toy, still waiting for its owner.
+カンオケ番	Coffin Keeper
+開けるなと言いながら、開ける。	Says "Don't open it," then opens it.
+ダイス卿	Lord Dice
+朝を恐れ、時計を止めた案内人。	The guide who feared the morning and stopped the clocks.
+マッチ小僧	Matchboy
+一本につき、夢をひとつ見せてくれる。	Shows you one dream per match.
+カマド婆	Granny Hearth
+食べ残しと嘘を、決して許さない。	She never forgives leftovers or lies.
+ヒクイドリ	Cinderbird
+火を食べ、火の卵を産む大鳥。	A great bird who eats fire and lays eggs of flame.
+フェニカ	Phenica
+燃え尽きるたび、前より美しくなる踊り子。	A dancer more beautiful each time she burns to ash.
+ユキダル	Yukidaru
+春が来る話だけは、聞こえないふりをする。	Pretends not to hear any talk of spring.
+シロクマ門番	Polar Gatekeeper
+大きな体で、いちばんの怖がり。	The biggest body, and the biggest scaredy-cat.
+シグレ	Shigure
+触れたものを、思い出ごと凍らせる雪女。	A snow woman who freezes what she touches, memories and all.
+フェンリス	Fenris
+月を追いかけ続ける、氷の大狼。	A great wolf of ice, forever chasing the moon.
+マメデンキ	Little Bulb
+切れかけの電球に宿る、心配性の灯り。	An anxious little light in a bulb about to go out.
+カミナリ屋	Thunder Peddler
+夕立を量り売りする、あやしい商人。	A shady merchant who sells evening showers by the measure.
+ゼンマイ姫	Clockwork Princess
+三千年巻かれ続けた、機械仕掛けの姫。	A mechanical princess, wound for three thousand years.
+コノハ	Konoha
+葉に化けたまま、戻り方を忘れた子狸。	A tanuki cub who became a leaf and forgot how to turn back.
+カマイタチ	Kamaitachi
+三兄弟のはずが、いつも一人で来る。	One of three brothers, but he always comes alone.
+ハーピア	Harpia
+風に歌詞をつけて歩く、翼の吟遊詩人。	A winged minstrel who puts lyrics to the wind.
+シルフィ	Sylphie
+風の止む場所をただひとり知る、精霊の女王。	The spirit queen. Only she knows where the wind stops.
+イトマキ	Itomaki
+切れた縁を、こっそり結び直す小さな蜘蛛。	A little spider who secretly reties broken bonds.
+ヒトツメ和尚	Cyclops Monk
+三つ目の質問にだけ、本当のことを答える。	Only answers the third question truthfully.
+ウツロ鎧	Hollow Armor
+着る者のいない、魂だけの鎧。	A suit of armor with a soul but no one inside.
+ネクロア	Necroa
+死者の舞踏会を開く、夜の指揮者。	The conductor of the night, who holds a ball for the dead.
+マリエッタ	Marietta
+だれも帰さない、糸仕掛けの館の女主人。	The mistress of a house of threads who lets no one leave.
+プリムラ	Primula
+春をまるごと、温室にしまいこんだ花の姫。	A flower maiden who shut all of spring in a greenhouse.
+カルーセラ	Carousella
+「もう一回」の約束を守って、回り続ける木馬の騎士。	A carousel knight still turning to keep a promise: "One more time!"
+アペリーナ	Aperina
+「ごちそうさま」が言えないまま、食べ続ける女伯爵。	A countess who keeps eating, unable to say "Thank you for the meal."
+ライゴウ	Raigo
+負けを知らず、次の約束も知らない老剣豪。	An old swordsman who knows neither defeat nor "next time."
+ユスティス	Justis
+嘘を裁く白獅子。自分の嘘だけは、見えていない。	A white lion who judges lies, blind only to his own.
+シランス	Silance
+最後の一音を守るため、街の音を消した調律師。	A tuner who silenced the town to protect one last note.
+ポスティーノ	Postino
+待つ人をなくすため、街の手紙を止めた郵便受け。	A mailbox who stopped the mail so that no one would have to wait.
+カンデラ	Candela
+悲しいページだけを燃やす司書。なぜ始めたのかは、もう燃えた。	A librarian who burns only sad pages. The reason has already burned.
+ルナリア	Lunaria
+退屈しのぎに、空から降りてきた月の娘。	The moon's daughter, who came down out of boredom.
+オモカゲ	Omokage
+「もういいかい」の返事を、百年待っている狐のお面。	A fox mask who has waited a century for someone to answer "Ready!"
+テルミナス	Terminus
+最後の一人が来るまで、汽車を出さないと決めた車掌。	A conductor who won't depart until the last passenger comes.
+ユメハミ	Yumehami
+悪い夢を食べる獏。自分だけは、眠ったことがない。	A dream-eater who swallows bad dreams, and has never slept.
+セコンダ	Seconda
+「行かないで」と引き止められた、最後の一秒。	The last second, told "Do not go."
+ファロス	Pharos
+嵐の夜に一度だけ消えて、それきり光るのをやめた灯台。	A lighthouse that went out one stormy night and gave up shining.
+トモリビ	Tomoribi
+「ここだよ」と手を振るうちに、森を燃やしてしまった、たき火。	A campfire who waved "Over here!" until the forest burned.
+ルージュ	Rouge
+悪い狼は自分だと言いはる、狼の毛皮をかぶった少女。	A girl in a wolf's fur who insists that she's the bad wolf.
+ノッキオ	Nocchio
+「もうすぐ帰るよ」と嘘をつくたび、鼻が枝になった人形。	Each time he says "He'll be home soon," his nose grows into a branch.
+メロウ	Merrow
+言えなかった言葉が多すぎて、泡になれなかった人魚。	A mermaid with too many unsaid words to turn to foam.
+シュネー	Schnee
+七つの椅子が空になった朝から、もう一度眠った姫。	The princess who went back to sleep the morning seven chairs were empty.
+サンドリヨン	Cendrillon
+十二時を過ぎた自分を見せたくなくて、靴を砕いた灰の踊り子。	A dancer of ash who smashed her slipper so none would see her past midnight.
+アリス	Alice
+「おしまい」がこわくて、最後のページを盗ませた、夢見る少女。	A dreaming girl so afraid of "The End" that she had the last pages stolen.
+不夜の歓楽街	The Sleepless Strip
+ネオンが眠りを奪う街。主は道化師ハーレク。	A town robbed of sleep by neon. Its Master is the clown Harlek.
+沈黙の水族館	The Silent Aquarium
+水槽の中で時が止まっている。女王ネレイドが待つ。	Time has stopped in the tanks. Queen Nereid awaits.
+零時の時計塔	The Midnight Clock Tower
+針を止めた王エクリプス。夜を終わらせに行こう。	Eclipse, the king who stopped the hands. Go and end the night.
+灼熱の大劇場	The Blazing Theater
+幕の下りない舞台。竜クリムゾンが喝采を待つ。	A stage whose curtain never falls. The dragon Crimson awaits applause.
+雲上の遊園地	The Skyward Fairground
+観覧車は止まらない。大鶴ソラが空を閉ざす。	The Ferris wheel never stops. The great crane Sora bars the sky.
+賽の目の間	The Chamber of Dice
+最後の部屋。待っているのは、よく知る声。	The last room. The voice awaiting you is one you know well.
+終わらない夜	The Endless Night
+踏破するほど深くなる無限の盤。	A board without end that deepens each time you clear it.
+花畑	Flowers
+花をつむか、走りぬけるか	Pick the flowers, or run on through
+賭場	Gambling Den
+大小を当てて倍々に増やす	Guess high or low to double your bet
+抜け道	Shortcut
+ターンを使わず、出目のぶん進む	Roll and move without using a turn
+古時計	Old Clock
+時間を賭けて賽を振る	Roll the dice to gamble with time
+舞台	Stage
+お題つきの戦闘。こなせばお宝	A battle with a challenge. Meet it for a Treasure
+敵	Enemy
+カゲに支配されたノクトとの戦闘	Battle Nocts ruled by the Shadow
+強敵	Elite
+手強いが、必ずお宝を落とす	Tough, but always drops a Treasure
+宝箱	Chest
+コインや道具が手に入る	Holds coins or items
+修練	Training
+サイコロの出目で仲間が成長	Roll the dice to raise an ally
+闇市	Night Market
+道具とお宝が買える	Buy items and Treasures
+隠れ家	Hideout
+HP回復＋疲れたカードが復活	Restore HP and revive tired cards
+何が起こるかはダイス次第	What happens is up to the dice
+罠	Trap
+賽で跳び越えるか、カードで防ぐ	Leap over it with dice, or block with a card
+出会い	Encounter
+戦わずにノクトを勧誘できる	Recruit a Noct without a fight
+出発	Start
+ここから始まる	It all begins here
+主	Master
+この夜の主。必ず止まる	The Master of this night. You always stop here
+偶	Ev
+偶数のカフス	Even Cufflinks
+戦闘で偶数が出たターン、エナジー+1	Energy +1 on battle turns with an even roll
+血	Bl
+血染めのコイン	Bloodstained Coin
+敵を倒すたびHPを5回復	Restore 5 HP for each enemy defeated
+羽	Fe
+黒い羽根	Black Feather
+毎ターン、引くカード+1	Draw 1 extra card each turn
+鉄	Ir
+鉄のトランプ	Iron Playing Card
+ターン開始時に防御5	Block 5 at the start of each turn
+欺	Ld
+イカサマ賽	Loaded Dice
+戦闘の出目「1」が「6」になる	In battle, a roll of 1 becomes 6
+糸	Th
+赤い糸	Red Thread
+弱点へのダメージがさらに+25%	Weakness damage +25%
+砂	Hg
+逆さ砂時計	Upturned Hourglass
+夜明けまでのターン+4	+4 turns until dawn
+招	In
+銀の招待状	Silver Invitation
+勧誘ダイスの出目+1	Recruit roll +1
+靴	Sh
+真夜中の靴	Midnight Shoes
+盤でサイコロを振るたびHPを4回復	Restore 4 HP each time you roll on the board
+響	Re
+共鳴石	Resonance Stone
+共鳴カードの威力+50%	Power of Resonant cards +50%
+捻	Tw
+ゆるんだ賽	Loose Dice
+「ひねる」がエナジー0で使える	Twist costs 0 Energy
+段	St
+螺旋階段	Spiral Staircase
+「階段」のボーナスが2倍	Doubles the Stairs bonus
+盾	Kn
+騎士の駒	Knight Piece
+各ターン最初の攻撃カードで防御4	Block 4 with your first attack card each turn
+影	Sd
+影ぼうし	Paper Shadow
+疲れたカードが戦闘に出られる	Tired cards can still join battles
+月	Mo
+三日月の耳飾り	Crescent Earring
+総攻撃の威力+50%	All-Out Attack power +50%
+薬	Hb
+薬草の小袋	Herb Pouch
+戦闘に勝つたびHPを6回復	Restore 6 HP after each battle won
+鏡	Mi
+割れた手鏡	Cracked Hand Mirror
+鎖	Ch
+封じの鎖	Binding Chain
+強敵と主の攻撃力-12%	Attack of Elites and Masters -12%
+眼	Ey
+千里眼の目薬	Clairvoyant Eyedrops
+毒	Po
+紫の小瓶	Purple Vial
+「斬」のカードに毒2がつく	Slash cards also inflict Poison 2
+王	Ki
+王様の切り札	King's Trump
+出目が6のターン、威力+30%	Power +30% on turns with a roll of 6
+盗	Gl
+盗賊の手袋	Thief's Gloves
+戦闘のコイン+50%	Battle coins +50%
+心	He
+燃える心臓	Burning Heart
+HPが半分以下のとき、威力+25%	Power +25% while HP is at half or less
+奥	Ul
+奥義の巻物	Scroll of Secrets
+奥義ゲージが1.5倍たまる	Ultimate gauge fills 1.5x faster
+套	Ck
+氷よけの外套	Frostproof Cloak
+凍結・突風・攻撃低下を受けない	Immune to Freeze, Gust and Attack Down
+蝋	Ca
+消えない蝋燭	Undying Candle
+朝日のダメージを受けない	Take no damage from sunlight
+回復薬	Potion
+HPを40%回復	Restore 40% HP
+双子ダイス	Twin Dice
+次はサイコロを2個振る	Roll 2 dice next time
+煙幕	Smoke Bomb
+次に止まる敵マスを素通り	Pass by the next enemy space you land on
+夜更かし珈琲	Night-Owl Coffee
+夜明けまでのターン+2	+2 turns until dawn
+魔法の絵筆	Magic Paintbrush
+カード1枚の数字を今夜だけ変える	Change one card's number for tonight
+打ち上げ花火	Skyrocket
+次の戦闘開始時、敵全体のHPを2割削る	At the next battle's start, cut all enemies' HP by 20%
+はじめての一勝	First Win
+戦闘に1回勝つ	Win 1 battle
+常勝の怪盗	The Unbeatable Thief
+戦闘に30回勝つ	Win 30 battles
+喝采	Standing Ovation
+総攻撃を10回決める	Land 10 All-Out Attacks
+口説き上手	Smooth Talker
+勧誘に5回成功	Recruit 5 Nocts
+禁断の実験	Forbidden Experiment
+はじめて合体する	Fuse for the first time
+一歩ずつ確実に	One Sure Step
+移動カードを10回使う	Use 10 cards to move
+運命の共鳴	Resonance of Fate
+共鳴カードを25回使う	Play 25 Resonant cards
+仲間は十人力	The More the Merrier
+ノクトを10種見つける	Discover 10 kinds of Noct
+夜の集会	Gathering of the Night
+ノクトを20種集める	Collect 20 kinds of Noct
+朝を取り戻せ	Take Back the Morning
+時計塔を踏破する	Clear the Midnight Clock Tower
+まだ眠らない	Not Sleepy Yet
+終わらない夜を5回踏破	Clear the Endless Night 5 times
+夜の住人、勢ぞろい	Residents of the Night
+ノクトを31種集める	Collect 31 kinds of Noct
+真夜中の大舞踏会	The Grand Midnight Ball
+ノクトを50種集める	Collect 50 kinds of Noct
+絵本の住人たち	Out of a Picture Book
+第二幕の道中のノクトを36種集める	Collect the 36 Nocts found along Act 2
+百八つの夜	One Hundred and Eight Nights
+ノクトを108種集める	Collect 108 kinds of Noct
+幕引き	Curtain Call
+大劇場を踏破する	Clear the Blazing Theater
+最後の一投	The Last Roll
+ダイス卿に勝つ	Defeat Lord Dice
+夜の伝説	Legend of the Night
+戦闘に100回勝つ	Win 100 battles
+階段の達人	Stair Master
+階段を2段以上つなげる（30回）	Chain 2 or more Stairs (30 times)
+聞き上手	Good Listener
+夜話を5話聞く	Hear 5 Night Tales
+千夜一夜	A Thousand and One Nights
+夜話を31話聞く	Hear 31 Night Tales
+五十夜物語	Fifty Nights of Tales
+50体から夜話を聞く	Hear Night Tales from 50 Nocts
+夜明けの語り部	Storyteller of the Dawn
+夜話を200話聞く	Hear 200 Night Tales
+ちょうちょ結び	Tied in a Bow
+外伝「ほどけない人形館」を踏破する	Clear the Side Story “The House of Bound Threads”
+雪どけの約束	A Promise for the Thaw
+外伝「来ない春の温室」を踏破する	Clear the Side Story “The Greenhouse Without Spring”
+おしまいの鐘	The Closing Bell
+外伝「屋上の回転木馬」を踏破する	Clear the Side Story “The Rooftop Carousel”
+ごちそうさま	Thank You for the Meal
+外伝「終わらない晩餐」を踏破する	Clear the Side Story “The Endless Supper”
+次の約束	The Next Match
+外伝「無敗の道場」を踏破する	Clear the Side Story “The Undefeated Dojo”
+やり直しの判決	Sentenced to Try Again
+外伝「嘘つきの法廷」を踏破する	Clear the Side Story “The Court of Liars”
+返ってきた一音	The Answering Note
+外伝「音のない音楽堂」を踏破する	Clear the Side Story “The Soundless Music Hall”
+何百年ぶりの返事	A Reply Centuries Late
+外伝「宛先のない郵便局」を踏破する	Clear the Side Story “The Dead Letter Office”
+しおりをはさんだ夜	A Bookmark in the Night
+外伝「忘却の図書館」を踏破する	Clear the Side Story “The Library of Oblivion”
+もしもし、月ですか	Hello, Is This the Moon?
+外伝「月が落ちた天文台」を踏破する	Clear the Side Story “The Observatory Where the Moon Fell”
+みいつけた	Found You
+外伝「終わらない縁日」を踏破する	Clear the Side Story “The Festival That Never Ends”
+途中下車	Getting Off Here
+外伝「発車しない終着駅」を踏破する	Clear the Side Story “The Terminus That Never Departs”
+はじめてのおやすみ	The First Good Night
+外伝「夢のない寝室」を踏破する	Clear the Side Story “The Dreamless Bedroom”
+一秒の会釈	One Second's Curtsy
+外伝「零時一秒前の塔」を踏破する	Clear the Side Story “The Tower at One Second to Midnight”
+ただいまの灯	A Light to Come Home To
+外伝「光らない灯台」を踏破する	Clear the Side Story “The Lighthouse That Won't Shine”
+小さなたき火	A Small Campfire
+外伝「消し忘れた火の森」を踏破する	Clear the Side Story “The Forest of Unquenched Fire”
+花をつんだ帰り道	Flowers on the Way Home
+第二幕「狼のいない森」を踏破する	Clear Act 2 “The Forest With No Wolf”
+本物の子ども	A Real Child
+第二幕「嘘の咲く工房」を踏破する	Clear Act 2 “The Workshop Where Lies Bloom”
+歌になった泡	Foam into Song
+第二幕「泡の降る入り江」を踏破する	Clear Act 2 “The Cove of Falling Bubbles”
+七回のおはよう	Seven Good Mornings
+第二幕「七つの空き椅子」を踏破する	Clear Act 2 “The Seven Empty Chairs”
+十二時を過ぎて	Past Midnight
+第二幕「灰の舞踏会」を踏破する	Clear Act 2 “The Ball of Ashes”
+おしまいと、またあした	The End and See You Tomorrow
+第二幕「目ざめない茶会」を踏破する	Clear Act 2 “The Tea Party That Won't Wake”
+ゴーストバスター	Ghost Buster
+強敵を15体倒す	Defeat 15 Elites
+賭場荒らし	Breaking the Bank
+賭場で4連勝する	Win 4 in a row at the Gambling Den
+頼れる怪盗	A Dependable Thief
+依頼を10件こなす	Complete 10 Requests
+真夜中の頂	Peak of Midnight
+ノクトをLv30にする	Raise a Noct to Lv30
+もっと深くへ	Deeper Still
+深さ1の夜を踏破する	Clear a night at Depth 1
+夜の底	Bottom of the Night
+6つの夜を深さ3で踏破する	Clear 6 nights at Depth 3
+ねえねえ、キミ何しに来たの？ 遊び？	Hey, hey, what'd you come here for? To play?
+あ、あの…どうして、わたしを倒すの…？	U-um... why do you have to beat me...?
+ほう。この我に膝をつかせるとは、何者だ？	Well. Who are you, to bring me to my knees?
+一緒に大騒ぎしに来た！	I came to party with you!
+怖がらせてごめんね	Sorry I scared you
+あなたに見合う者だ	Someone worthy of you
+ついてったら、何かいいことある？	If I go with you, do I get something good?
+つ、ついて行っても…いじめない…？	If I go with you... you won't be mean to me...?
+我を従えたいなら、相応の理由を示せ。	If you would have me follow you, give me a fitting reason.
+毎晩がパーティーだよ	Every night's a party
+ずっと隣で守るよ	I'll always protect you
+あなたの力が必要だ	I need your strength
+ボクの特技、当ててみて！	Guess what I'm best at!
+わたしなんて…何の役にも立たないよ…	I'm... no use to anyone...
+我が力、いかほどと見る？	How do you judge my power?
+腹踊りでしょ！	Belly dancing!
+いてくれるだけでいい	Just being here is enough
+この夜で一番だ	The best of this night
+陽気	Cheerful
+臆病	Timid
+尊大	Proud
+やったね！ もう一戦いく？	We did it! Wanna go again?
+ほら、笑ったほうが勝つんだって！	See? They say whoever laughs wins!
+いまの見た？ 見てたよね？	Did you see that? You saw that, right?
+か、勝てた…。よかった…	W-we won... Thank goodness...
+足、まだ震えてます…	My legs are still shaking...
+みんなが無事なら、それで…	As long as everyone's safe...
+当然の結果だ。	As it should be.
+我が前に立つには、百年早い。	You are a century too early to face me.
+拍手はまだか？	Where is my applause?
+ひまー！ 夜はまだ長いよ、出かけよう！	I'm bored! The night's still young, let's go out!
+キミの賽の音、けっこう好きなんだ。	I kinda like the sound of your dice.
+つっつくなら、おやつも持ってきて！	If you're gonna poke me, bring snacks!
+わっ…！ び、びっくりした…	Eek...! Y-you startled me...
+ここは静かで、落ち着きます…	It's quiet here. It calms me down...
+つぎの夜も、いっしょに行っていいですか…？	May I come along next night, too...?
+気安く触れるでない。……まあ、よい。	Do not touch me so freely. ...Well, I shall allow it.
+次の獲物は決めたのか？	Have you chosen our next prey?
+退屈だ。賽を振れ。	I am bored. Roll the dice.
+一色染め	Monochrome
+全ダメージ+30%	All damage +30%
+双刃	Twin Blades
+全ダメージ+12%	All damage +12%
+三色の夜	Tricolor Night
+最大HP+15・勧誘+1	Max HP +15, recruit rolls +1
+十二の鐘	The Twelve Bells
+札を1枚使うたびに、鐘がひとつ鳴る（ターンをまたいで続く）。12枚目の札は、効き目が3倍になる。そのかわり魔法がとけ、次のターンの手札は灰をかぶって、効き目が半分になる。そのターンに弱点を突くか奥義を使っていれば、灰はかぶらない	Each card you play rings a bell (the count carries over between turns). The 12th card has triple effect. But then the magic breaks, and your next hand is covered in ash with its effects halved. Hit a weakness or use an Ultimate on that turn, and there will be no ash
+鐘が2つずつ鳴る	Bells ring two at a time
+つぎはぎのお話	The Patchwork Tale
+2ターンごとにページがめくれ、これまでの五夜の主の癖が、ひとつずつ現れる。属性と弱点も、そのお話の主のものになる。弱点を突くか奥義を使うと、そのターンのあいだページが破れ、癖が消える。倒しても、一度だけHP3割で立ち上がる。かわりに、こちらも一度だけ、倒れてもその場で立ち上がれる	Every 2 turns a page turns, and the quirk of one of the last five Masters appears. The element and weakness become that Master's, too. Hit a weakness or use an Ultimate, and the page tears for that turn, erasing the quirk. When defeated, it rises once with 30% HP. In exchange, you too can rise once on the spot if you fall
+二つのお話がまざる	Two tales are mixed together
+寄り道の花	Wayside Flowers
+毎ターン、手札に「道草の花」がまざる。0コストでHPを回復できるが、使うたびに狼の足音が近づき、3つたまると次のターンに狼の一撃（攻撃の2.6倍）が来る。弱点を突くか奥義を使うと、足音がひとつ遠ざかる（1ターンに1回）	Every turn, an “Idle Flower” joins your hand. It restores HP for 0 cost, but each use brings the wolf's footsteps closer, and at 3 the wolf strikes on the next turn (2.6x attack). Hit a weakness or use an Ultimate to drive the steps back by one (once per turn)
+花が2枚になる	Two flowers appear
+のびる鼻	The Growing Nose
+次の行動の予告が、ときどき嘘になる。攻撃と言って守ったり、守ると言って攻撃したりする。嘘をつくたびに鼻がのび、受けるダメージが15%ずつ増える（4段まで）。弱点を突くか奥義を使うと、そのターンの本当の行動がわかる	The Master's announced move is sometimes a lie. It says attack and guards, or says guard and attacks. With each lie its nose grows and it takes 15% more damage (up to 4 times). Hit a weakness or use an Ultimate to learn the real move for that turn
+予告はいつも嘘になる。裏を読めば、必ず当たる	The announcement is always a lie. Read the opposite and you can't go wrong
+満ち潮	High Tide
+毎ターン、水かさが1ずつ上がる。水かさ以下の数字の札は水に沈み、効き目が半分になる。6になったターンの終わりに大波（攻撃の2.4倍）が来て、また1に戻る。弱点を突くか奥義を使うと、水かさが2下がる（1ターンに1回）	The water rises by 1 each turn. Cards with numbers at or below the water level sink, and their effects are halved. At the end of a turn at level 6 comes a great wave (2.4x attack), and it returns to 1. Hit a weakness or use an Ultimate to lower it by 2 (once per turn)
+2ずつ上がる	It rises by 2 at a time
+七つの椅子	The Seven Chairs
+硝子の棺に守られ、受けるダメージが半分になる。そのターンに使った札の数字の合計が、7か14か21ちょうどになると棺が開き、ターンの終わりまで1.5倍通る。弱点を突くか奥義を使うと、棺にひびが入り、そのターンは半減しない	Guarded by a glass coffin, it takes half damage. When the numbers of the cards played this turn add up to exactly 7, 14 or 21, the coffin opens and it takes 1.5x damage until the turn ends. Hit a weakness or use an Ultimate to crack the coffin, and damage isn't halved for that turn
+棺が閉じているあいだ、受けるダメージが3分の1になる	While the coffin is shut, it takes a third of the damage
+飛び火	Flying Sparks
+毎ターン、手札の1枚に火がつく。火のついた札は効き目が1.5倍になるが、使わずにターンを終えると、やけどのダメージを受ける。弱点を突くか奥義を使うと、火は消える	Every turn, one card in your hand catches fire. A burning card has 1.5x effect, but burns you if you end the turn without using it. Hit a weakness or use an Ultimate to put it out
+2枚に火がつく	Two cards catch fire
+闇夜	Dark Night
+主が次に何をするかが見えない。攻撃の大きさも、溜めもわからない。弱点を突くか奥義を使うと光がさし、次のターンの終わりまで見えるようになる	You can't see what the Master will do next. Neither the size of its attacks nor whether it is charging. Hit a weakness or use an Ultimate to shed light, and you'll see until the end of the next turn
+手札の数字も見えなくなる	The numbers in your hand are hidden, too
+止まった針	The Stopped Hands
+ターンを終えても、出目は変わらず、使わなかった手札も残る（引けるのは5枚まで）。弱点を突くか奥義を使ったターンのあとだけ、時が動いて引き直せる	When a turn ends, the roll stays the same and unused cards stay in your hand (up to 5 cards). Time moves, and you can redraw, only after a turn in which you hit a weakness or use an Ultimate
+時を止めたまま終えるたびに、主の攻撃が8%上がる	Each turn that ends with time stopped raises the Master's attack by 8%
+子守うた	Lullaby
+毎ターン、仲間が一人眠り、その仲間の札の効き目が半分になる。同じ仲間は続けて眠らない。弱点を突くか奥義を使うと、全員が目をさます	Every turn one ally falls asleep, and that ally's cards have half effect. The same ally won't sleep twice in a row. Hit a weakness or use an Ultimate to wake everyone
+二人が眠る	Two fall asleep
+発車時刻	Departure Time
+ターンのはじめに、発車までの数字が3、2、1と減り、0になったターンの終わりに汽車が突っこむ（攻撃の2.6倍）。弱点の札を2枚使ったターンは、数字が進まない。発車のターンでも、ダウンさせれば止められる	At the start of each turn the countdown falls 3, 2, 1, and at the end of the turn it reaches 0 the train charges (2.6x attack). It doesn't fall on a turn you play 2 weakness cards. Even on the turn it departs, a Down will stop it
+数字が2から始まる	The countdown starts from 2
+かくれんぼ	Hide-and-Seek
+毎ターン、1〜6のどれかの数字に隠れる。見つけるまで、受けるダメージは半分。ちがう数字の札を使うと、上か下かを教えてくれる。同じ数字の札なら見つかり、そのターンはダメージが1.3倍通る。弱点を突くと、隠れた数字がわかる。奥義は必ず見つける	Every turn it hides in a number from 1 to 6. Until found, it takes half damage. Playing another number tells you higher or lower. Playing the same number finds it, and it takes 1.3x damage that turn. Hitting a weakness reveals the number. An Ultimate always finds it
+見つけるまで、受けるダメージが3分の1になる	Until found, it takes a third of the damage
+満ち欠け	Wax and Wane
+新月→半月→満月とめぐる。新月は受けるダメージが半分。満月は攻撃が1.4倍になるが、受けるダメージも1.5倍になる	The moon goes from new to half to full. At new moon it takes half damage. At full moon its attack is 1.4x, but it takes 1.5x damage
+満月が2ターン続く	The full moon lasts 2 turns
+焚書	Book Burning
+ターンのはじめに、山札が1枚燃えて、この戦闘では使えなくなる。1枚燃えるごとに、主の攻撃が上がる。弱点を突いたターンのあとは燃えない	At the start of each turn, one card in your deck burns and can't be used in this battle. The Master's attack rises with every card burned. Nothing burns after a turn in which you hit a weakness
+2枚ずつ燃える	Burns two at a time
+封かん	Sealed Letters
+毎ターン、手札の2枚が封筒に入り、何の札かわからなくなる（使うことはできる）。弱点を突くと、封が開く	Every turn, 2 cards in your hand go into envelopes, and you can't tell what they are (you can still play them). Hit a weakness to break the seals
+4枚が封筒に入る	4 cards go into envelopes
+消音	Mute
+1ターンに使える札は4枚まで。弱点を突くと音が戻り、そのターンは何枚でも使える	You can only play 4 cards per turn. Hit a weakness and sound returns, letting you play as many as you like that turn
+使える札が3枚までに減る	Reduced to 3 cards per turn
+判決	Verdict
+毎ターン、数字が1つ言い渡される。その数字の札を使うと、最大HPの6%のダメージを受ける（倒れはしない）	Every turn, one number is condemned. Playing a card with that number costs you 6% of your max HP (it can't defeat you)
+言い渡される数字が2つに増える	Two numbers are condemned
+見切り	Seen Through
+同じ属性の札を続けて使うと、2枚目からダメージが半分になる。ほかの属性か、援の札をはさめば戻る	Playing cards of the same element in a row halves damage from the second on. Play another element or an Aid card in between to reset it
+そのターンに一度使った属性は、すべて見切られる	Any element already used that turn is seen through
+おかわり	Second Helpings
+ターンの終わりに、使わなかった手札を1枚食べて、HPを回復する。使い切れば、回復しない	At the end of each turn, it eats 1 unused card from your hand and restores HP. Use up your hand and it can't
+食べる手札が2枚に増える	It eats 2 cards
+めぐる木馬	The Turning Carousel
+札を使うたび、残りの手札の数字が1つ進む（6の次は1）	Each card you play moves the numbers of your remaining cards up by 1 (6 becomes 1)
+数字が2つずつ進む	Numbers move up by 2
+花ざかり	Full Bloom
+毎ターン、HPが少し回復する。弱点か奥義を当てたターンは、回復しない	It restores some HP every turn. It doesn't on turns you hit a weakness or land an Ultimate
+回復する量が増える	It restores more
+操り糸	Puppet Strings
+毎ターン、手札1枚が糸で縛られて使えない。弱点を突くか奥義を使うと、糸はすべて切れる	Every turn, 1 card in your hand is bound by thread and can't be used. Hit a weakness or use an Ultimate to cut all the threads
+毎ターン、手札2枚が縛られる	2 cards are bound every turn
+いかさま	Sleight of Hand
+毎ターン、手札1枚の数字がすり替わる（1つ増える）。弱点を突くか奥義を使うと種が割れ、次のターンはすり替わらない	Every turn, 1 card's number is swapped (it goes up by 1). Hit a weakness or use an Ultimate to expose the trick, and nothing is swapped next turn
+2枚ずつすり替わる	2 cards are swapped at a time
+凍る指先	Freezing Fingertips
+毎ターン、手札1枚が凍る（コスト+1・共鳴しない）。弱点を突くか奥義を使うと、氷はすべて割れる	Every turn, 1 card in your hand freezes (cost +1, no Resonance). Hit a weakness or use an Ultimate to shatter all the ice
+毎ターン、手札2枚が凍る	2 cards freeze every turn
+3ターンごとに出目が隠れ、共鳴できない。弱点を突くか奥義を使うと、その場で月が戻る	Every 3 turns the roll is hidden and you can't Resonate. Hit a weakness or use an Ultimate and the moon returns at once
+2ターンごとに出目が隠れる	The roll is hidden every 2 turns
+逆鱗	Dragon's Wrath
+毎ターン、攻撃力が6%上がる。弱点を突くか奥義を使ったターンのあとは、上がらない	Its attack rises by 6% every turn. It doesn't rise after a turn in which you hit a weakness or use an Ultimate
+攻撃力の上がり方が12%になる	Its attack rises by 12% instead
+賽は投げられた	The Die Is Cast
+毎ターン、出目に応じて弱点が変わる。賽を「ひねる」と、弱点も変わる	Its weakness changes with the roll every turn. Twist the dice, and the weakness changes too
+さらに手札1枚が凍り、3ターンごとに出目が隠れる。弱点を突くか奥義を使うと、どちらも消える	In addition, 1 card freezes, and every 3 turns the roll is hidden. Hit a weakness or use an Ultimate to clear both
+羽の衣	Robe of Feathers
+毎ターン、最初に受けるダメージが半分になる。弱点の札なら、羽を貫いてそのまま通る	Every turn, the first damage it takes is halved. Weakness cards pierce the feathers for full damage
+さらに引くカードが1枚減る。弱点を突くか奥義を使ったターンのあとは減らない	You also draw 1 card fewer. Not after a turn in which you hit a weakness or use an Ultimate
+共鳴の夜	Night of Resonance
+共鳴カードの威力+50%。それ以外は-15%	Resonant cards: power +50%. All others: -15%
+黄金の夜	Night of Gold
+盤と戦闘のコイン2倍。敵のHP+15%	2x coins from the board and battles. Enemy HP +15%
+短い夜	Short Night
+戦闘の経験値+50%。夜明けまでのターン-2	Battle XP +50%. 2 fewer turns until dawn
+強者の夜	Night of the Strong
+敵の一部が強敵に。そのぶんお宝が増える	Some enemies become Elites. More Treasures, too
+真・	✦
+⟦0⟧⟦1⟧⟦2⟧ダメージ	⟦0⟧⟦1⟧⟦2⟧ damage
+全体に	All: 
+ランダムに	Random: 
+⟦0⟧出目×⟦1⟧ダメージ	⟦0⟧Roll ×⟦1⟧ damage
+防御⟦0⟧	Block ⟦0⟧
+HP⟦0⟧回復	Heal ⟦0⟧
+3ターン攻撃+40%	Attack +40%, 3 turns
+⟦0⟧枚引く	Draw ⟦0⟧
+エナジー+1	Energy +1
+敵全体の攻撃低下	Weaken all
+毒⟦0⟧	Poison ⟦0⟧
+半分を吸収	Drain half
+出目を振り直す	Reroll the dice
++防御の値	+ Block value
+必ず階段	Always Stairs
+ダウンに2倍	2x vs. Down
+出目→この数字	Sets the roll to this
+凍結と呪い解除	Clears Freeze & Curse
+奥義+⟦0⟧%	Ultimate +⟦0⟧%
+足音が近づく	Wolf nears
+足音を遠ざける	Wolf backs off
+嘘を見やぶる	See through lies
+潮を引かせる	Lower the tide
+棺を開く	Open the coffin
+鐘を⟦0⟧つ進める	Bells +⟦0⟧
+ページをめくる	Turn the page
+とばす	Skip
+語り	Narration
+次へ	Next
+実績「⟦0⟧」 +⟦1⟧枚	Achievement “⟦0⟧” +⟦1⟧ coins
+⟦0⟧との共鳴が+⟦1⟧になった！（威力アップ）	Resonance with ⟦0⟧ is now +⟦1⟧! (Power up)
+共鳴は最大。かわりにコイン100枚を得た	Resonance is at max. You received 100 coins instead
+⟦0⟧が、⟦1⟧帰ってきた！（Lv⟦2⟧）	⟦0⟧ has come back ⟦1⟧! (Lv⟦2⟧)
+さらに強くなって	even stronger
+別れたときの強さのまま	as strong as when you parted
+⟦0⟧（Lv⟦1⟧）が仲間になった！	⟦0⟧ (Lv⟦1⟧) joined you!
+夜話・⟦0⟧が聞けるようになった	Night Tale: ⟦0⟧ is ready
+新カード「⟦0⟧」⟦1⟧	New card “⟦0⟧”⟦1⟧
+・覚醒！	 · Awakened!
+<b>⟦0⟧属性</b>：⟦1⟧の敵の弱点を突ける。⟦2⟧の敵には半減	<b>⟦0⟧ element</b>: hits the weakness of ⟦1⟧ enemies. Halved against ⟦2⟧ enemies
+<b>防御</b>：次の自分のターンまで、受けるダメージを肩代わりする	<b>Block</b>: absorbs damage until your next turn
+<b>毒</b>：敵の行動前に、その数字ぶんのダメージ。毎ターン2ずつ減る	<b>Poison</b>: deals that much damage before the enemy acts. Drops by 2 each turn
+<b>攻撃UP</b>：3ターンのあいだ威力+40%	<b>Attack Up</b>: power +40% for 3 turns
+<b>弱体</b>：2ターンのあいだ、敵の攻撃力-30%	<b>Weaken</b>: enemy attack -30% for 2 turns
+<b>吸収</b>：与えたダメージの半分だけ回復	<b>Drain</b>: restore half of the damage dealt
+<b>出目×</b>：いまのサイコロの目が大きいほど強い	<b>Roll ×</b>: the higher the current roll, the stronger
+<b>必ず階段</b>：どの数字のあとでも階段がつながる	<b>Always Stairs</b>: continues the Stairs after any number
+コスト ⟦3⟧　数字 ⟦4⟧<br>持ち主 ⟦5⟧	Cost ⟦3⟧, Number ⟦4⟧<br>Owner: ⟦5⟧
+怪盗	Phantom Thief
+とじる	Close

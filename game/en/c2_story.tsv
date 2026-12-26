@@ -1,0 +1,822 @@
+早業	Quick Hands
+戦闘ごとに最初の「ひねる」がエナジー0	First Twist of each battle costs 0 Energy
+宴の教え	Lessons of the Feast
+戦闘の経験値+15%	Battle XP +15%
+奇の構え	Odd Stance
+出目が奇数のターン、威力+15%	Power +15% on turns with an odd roll
+偶の構え	Even Stance
+出目が偶数のターン、威力+15%	Power +15% on turns with an even roll
+主の威光	Sovereign Air
+自分と同じ属性のカードの威力+20%	Cards of its own element: power +20%
+夜の手当て	Night Nursing
+戦闘に勝つとHPを7%回復	Restore 7% HP after winning a battle
+厚い守り	Thick Guard
+受けるダメージ-10%	Damage taken -10%
+先構え	First Guard
+ターン開始時に防御4	Block 4 at the start of each turn
+助走	Running Start
+戦闘の1ターン目、エナジー+1	Energy +1 on turn 1 of battle
+目利き	Keen Eye
+戦闘のコイン+30%	Battle coins +30%
+駆け上がり	Upward Dash
+「階段」1段のボーナスがさらに+10%	Each Stair step gives an extra +10%
+地獄耳	Sharp Ears
+戦闘の1ターン目、引くカード+2	Draw +2 on turn 1 of battle
+風よけ	Windbreak
+罠と朝日のダメージ半減	Halves damage from traps and sunlight
+急所読み	Vital Reading
+弱点へのダメージ+15%	Weakness damage +15%
+人たらし	Charmer
+勧誘の出目+1	Recruit roll +1
+前奏	Prelude
+奥義ゲージが20たまった状態で戦闘開始	Start battles with the Ultimate gauge at 20
+大きな器	Deep Vessel
+最大HP+12	Max HP +12
+賽の支配者	Master of Dice
+「ひねる」が1ターンに2回できる	You can Twist twice per turn
+「ボクの右目は炎。左目は月。両方つぶると、なんにも見えないの」	My right eye is fire. My left eye is the moon. Close them both and I can't see a thing.
+「でもね、キミが歩く音はわかるよ。だから先回りできるんだ」	But I always know the sound of your steps. That's how I get there first.
+「祭りが終わると、みんな『また来年』って言うだろう」	When a festival ends, everyone says "See you next year," don't they?
+「その来年が来ない夜を、おれは何百回も照らしてきた。……今夜は、いい夜だ」	I've lit hundreds of nights where next year never came. ...Tonight's a good one, though.
+「三度挑み、三度敗れた。五度目に相手は笑い、七度目に名を覚えた」	Three times I challenged, three times I lost. The fifth time, my foe laughed. The seventh, he learned my name.
+「割り切れぬ数こそ、拙者の歩みよ」	The numbers that will not divide evenly: that is the road I walk.
+「月を焦がしたのは事故だ。くしゃみをしただけだ」	Scorching the moon was an accident. I merely sneezed.
+「……信じていない顔だな。よい。特別に、火の吐き方を教えてやろう」	...You do not believe me. Very well. As a special favor, I shall teach you how to breathe fire.
+「こわい噂も、凍らせちゃえば、こわくないの」	Even scary rumors aren't scary, once you freeze them.
+「あなたのケガの噂も、わたしが凍らせておくね」	I'll freeze the rumor about you getting hurt, too.
+「急いだのは、百年前。友が川に落ちた日じゃ」	I hurried once, a hundred years ago. The day a friend fell in the river.
+「間に合ったよ。だから次の百年も、ゆっくり歩けるのさ」	I made it in time. That's why I can walk slowly for the next hundred years.
+「空の底には、だれも聞いていない歌がたまっている」	At the bottom of the sky, songs that no one hears pile up.
+「わたしはそれを背中に積んで泳ぐ。重いけれど、盾にはなる」	I carry them on my back as I swim. They're heavy, but they make a good shield.
+「水槽のガラスを割ったのは、わたくし。外に出たかったのではなくて」	I was the one who cracked the tank. Not because I wanted to get out.
+「外から、だれかに入ってきてほしかったのよ」	I wanted someone to come in.
+「ゲコッ！ オイラの声、隣町まで届くんだぜ」	Ribbit! My voice carries all the way to the next town!
+「本当は、返事がほしいだけなんだけどな。……お、今、返事した？」	Truth is, I just want somebody to answer. ...Oh! Did you just answer?
+「嘘をつくと尾が光る。だから正直に言おう。財布を拾った」	My tail glows when I lie. So I'll be honest: I found a wallet.
+「……光ってないだろう？ 中身は、これから数えるところさ」	...See? Not glowing. I was just about to count what's inside.
+「空を叩くと、雷が鳴る。二度叩くと、だれかが笑う」	Strike the sky once, and thunder rolls. Strike it twice, and someone laughs.
+「太鼓はそのために二つある。片方だけでは、祭りにならぬ」	That is why there are two drums. One alone does not make a festival.
+「一段目で転ぶ。二段目で笑う。三段目で、みんなが息をのむ」	On the first step, you trip. On the second, you laugh. On the third, everyone holds their breath.
+「道化の階段は、落ちるためにあるんだよ。さあ、一緒にのぼろう！」	A clown's staircase is made for falling down. Come on, let's climb it together!
+「眠れないんじゃない。夜がおもしろすぎるのさ」	It's not that I can't sleep. The night's just too interesting.
+「屋根の上で聞いた話、ぜんぶ教えてあげる。まずはパン屋の恋の話から」	I'll tell you everything I've heard up on the rooftops. Let's start with the baker's love story.
+「とまると、泣いちゃう。だって、とまると、風の音がきこえなくなるから」	If I stop, I cry. Because if I stop, I can't hear the wind.
+「あなたが走ると、わたし、まわれるの。だから、ずっと走ってて」	When you run, I can spin. So please, keep on running.
+「この鼻は、相手の弱みを嗅ぎ当てる。便利だが、嫌われる」	This nose sniffs out weak points. Useful, but it does not make one popular.
+「お主の弱みか？ ……人を見捨てられぬところだな。直さずともよい」	Yours? ...You cannot abandon people. There is no need to fix it.
+「朝を運ぶ鳥と呼ばれたが、わたしが運んだのは、手紙一枚だけ」	They call me the bird that carries the morning. But all I ever carried was a single letter.
+「『おはよう』と書いてあった。宛先は、この街ぜんぶ」	It said "Good morning." It was addressed to this whole town.
+「はれるとね、みんな、わたしのこと、わすれちゃうの」	When it's sunny, everybody forgets about me.
+「でも、あなたは、はれのひも、かさをもってきてくれた。えへへ」	But you brought me an umbrella, even on a sunny day. Hee hee.
+「失礼。命をいただく前に、お名前をうかがっても？」	Pardon me. Before I take your life, might I ask your name?
+「すてきなお名前だ。では、いただくのはやめておきましょう。一曲、いかがです」	What a lovely name. Then I shan't take it after all. Care for a dance?
+「眠れない人の窓には、灯りがついている。わたしはそれが好き」	People who can't sleep leave a light in the window. I like that.
+「灯りの下の人は、いつも胸の同じところを押さえている。そこが、弱いところ」	The people beneath those lights always hold the same spot on their chest. That's where they're weak.
+「時計を止めたのは、別れの時刻が来るのを見たくなかったからだ」	I stopped the clock because I did not wish to see the hour of parting come.
+「だが止まった針の下では、だれも笑わなかった。……進めよ、賽の子」	Yet beneath the stopped hands, no one smiled. ...Go forward, child of the dice.
+「願いごとは三つまで。一つ目はなんじゃったかの？」	Three wishes, no more. Now, what was the first one again?
+「忘れた。まあよい、おまけで器を大きくしてやろう」	I forgot. Ah well, I'll throw in a bigger vessel for free.
+「赤い実の中は、あたたかくて、せまくて、静かでした」	Inside the red lantern fruit, it was warm, and small, and quiet.
+「出てきてみたら、世界はうるさくて。……ふふ、こちらのほうが好きです」	When I came out, the world was so noisy. ...Hee hee. I like it better here.
+「お茶の時間は零時ちょうど。一秒でも遅れたことはございません」	Tea is served at midnight precisely. I have never once been a second late.
+「時計が止まっていた間も、です。心の中で、数えておりましたので」	Not even while the clocks were stopped. I was counting in my heart, you see.
+「わたしが歌うと、客席は凍る。拍手も、涙も、ぜんぶ」	When I sing, the audience freezes. The applause, the tears, all of it.
+「あなたの拍手だけ、あたたかかった。だから今夜は、あなたのために歌うわ」	Only your applause was warm. So tonight, I'll sing for you.
+「チュー！ 看板の裏にはな、落とし物がいっぱいあるんだ」	Squeak! There's loads of lost stuff behind the signs, y'know.
+「コインに指輪にラブレター。コインだけ山分けな。手紙は、返してくる」	Coins, rings, love letters. We split the coins. The letters, I take back.
+「二進法で月に話しかけた。返事は『0』だった」	I spoke to the moon in binary. Its reply was "0".
+「つまり、無ではない。返事があったのだ！ きみ、これは歴史的な『0』だよ」	In other words, not nothing. There was a reply! My friend, this is a historic "0"!
+「わたしは手紙だった。折り目をほどけば、まだ読めるはずだ」	I was a letter once. Unfold me, and you could surely still read it.
+「だが読まないでくれ。飛べなくなる。……折り目の数だけ、高く飛べるのだから」	But please don't. I'd never fly again. ...Every fold lets me fly that much higher.
+「風船ひとつで海を渡った。本当だとも。ふたつ目は途中で割れたがね」	I crossed the sea with a single balloon. It's true! The second one popped halfway.
+「紳士はふくらむことを恐れない。きみも、胸を張りたまえ」	A gentleman never fears being puffed up. Come, chest out!
+「つぎはぎは、いたくないよ。なおしてもらった、しるしだから」	Patches don't hurt. They show that someone mended you.
+「こんどは、ぼくがまもる。ぬいめのかずだけ、つよいんだ」	This time, I'll do the protecting. I'm as strong as my stitches, and I've got lots.
+「開けるな。絶対に開けるなよ。……開けないのか？」	Don't open it. Whatever you do, don't open it. ...You're not going to open it?
+「実は中身は楽器だ。葬式より、演奏会のほうが客が笑うのでな」	It's musical instruments, actually. Concerts get more smiles than funerals do.
+「一人で振る賽は、何が出ても、同じ音がするのだよ」	When you roll dice alone, they make the same sound, whatever comes up.
+「キミが来てから、出目に一喜一憂できる。……それだけのことが、うれしくてね」	Since you came, I can cheer and groan at the roll. ...Just that. It makes me so very happy.
+「一本いかが？ 一本で一つ、夢が見られるよ」	Care for a match? Each one shows you a dream.
+「ボクの夢？ ……ボクが見た夢はね、だれかが『寒かったね』って言ってくれるやつ。いま、見てる」	My dream? ...In my dream, somebody says "You must've been cold." I'm seeing it right now.
+「残さず食べたかい。よし。では次は、今日ついた嘘を出しな」	Cleaned your plate? Good. Now, hand over the lies you told today.
+「嘘はかまどで燃やすと、よく火がつくんだ。あんたの嘘は小さいね。湯がぬるいよ」	Lies make fine kindling. Yours are small ones. The water's only lukewarm.
+「アタシは火しか食べないの。グルメでしょ」	I only eat fire. I'm a gourmet, you see.
+「でも卵だけは、火じゃなくて、だれかの手であたためてほしいのよね。……ちょっと、手、貸して」	But I do want my egg warmed by someone's hands, not by flames. ...Hey, lend me yours.
+「燃え尽きるのは終わりではない。衣装替えだ」	Burning out is not the end. It is a costume change.
+「千と一回目の私を見た客は、おまえが初めてだ。目をそらすなよ」	You are the first audience to see my thousand-and-first self. Do not look away.
+「春？ なにそれ、おいしいの？ オレ、聞こえなーい」	Spring? What's that, is it tasty? La la la, can't hear you!
+「……もし春が来たらさ、このマフラー、もらってくれよ。それまでは、オレが盾になるから」	...If spring ever does come, take this scarf, okay? Until then, I'll be your shield.
+「こ、ここから先は通しません…。通りたければ、その、あの、どうぞ…」	Y-you can't go past here... Unless you want to, um, well, please go ahead...
+「ぼく、門番なのに一度も止められたことがなくて。でも、あなたのことは、帰るまで待ってます」	I'm a gatekeeper, but I've never once stopped anybody. I'll wait here until you come back, though.
+「さわらないで。凍るのは指ではなくて、思い出のほうだから」	Don't touch me. It isn't your fingers that will freeze. It's your memories.
+「でも、忘れたいことがあるなら、一つだけ、預かれます。……なにも？ そう。よかった」	But if there's something you want to forget, I can hold on to just one. ...Nothing? I see. I'm glad.
+「月を追って、どれほど走ったか。追いつけば呑むつもりだった」	How far have I run, chasing the moon? I meant to swallow it when I caught it.
+「近ごろは、追いつかぬほうがよいとも思う。走る理由が、なくなるのでな」	Lately I think it better not to catch it. I would lose my reason to run.
+「チカッ…。あの、わたし、切れそうですか？ まだ平気ですか？」	Flicker... Um, do I look like I'm about to go out? Am I still okay?
+「みんなが暗いって言う前に光るのが、仕事なので。……あなたの足元、照らしておきますね」	It's my job to light up before anyone says it's dark. ...I'll light the way at your feet.
+「へい、夕立一杯！ 雷つきならコイン一枚まけとくよ」	Step right up, one evening shower! Take the thunder too and I'll knock a coin off!
+「本当はね、降ったあとの匂いがいちばん売れるんだ。あれは、タダで持っていきな」	Truth is, the smell after the rain sells best. That one, you can take for free.
+「三千年、巻かれ続けた。止まったことは一度もない」	For three thousand years I have been wound. Not once have I stopped.
+「だが背のねじは、己では巻けぬ。……そこの者。近う寄れ。三度、回すことを許す」	Yet one cannot wind the key in one's own back. ...You there. Come closer. You may turn it three times.
+「葉っぱに化けたら、もどれなくなっちゃった…」	I turned into a leaf, and now I can't turn back...
+「でも、葉っぱのままだと、風がどこへ行くか、いちばんにわかるんです。こっち、安全です」	But when you're a leaf, you're the first to know where the wind is going. This way's safe.
+「転ばせる兄、斬る兄、薬を塗る弟。それがオレたち三兄弟さ！」	One brother trips 'em, one brother cuts 'em, one brother heals 'em. We're the three weasel brothers!
+「……二人とも、先に朝へ行っちまった。だから今は、三役ぜんぶオレ。忙しいんだぜ」	...The other two went on ahead, into the morning. So now I do all three jobs. Keeps me busy!
+「この街の風には、まだ歌詞がない。嘆かわしいことだ」	The wind of this town has no lyrics yet. How deplorable.
+「お前の旅を歌にしてやろう。題は『振り直す者』。……もっと転べ。歌が短い」	I shall make a song of your journey. The title: "The One Who Rolls Again." ...Stumble more. The song is too short.
+「あのね、風が止まる場所って、本当にあるんだよ。知りたい？」	You know, there really is a place where the wind stops. Want to hear about it?
+「だれかが、だれかを待ってる場所。風もね、じゃまをしないように、そっと止まるの」	It's where somebody is waiting for somebody. The wind stops there, very softly, so it won't be in the way.
+「切れたご縁を、夜のうちに、こっそり結んでいます…」	At night, in secret, I tie broken bonds back together...
+「あなたの糸は、ずいぶん遠くまでのびてますね。ひっぱると、だれかが笑いました」	Your thread goes on for such a long way. When I tugged it, someone laughed.
+「なんでも三つ聞きな！ 一つ目は嘘、二つ目も嘘、三つ目だけ本当だ」	Ask me any three things! The first answer's a lie, the second's a lie, only the third is true.
+「三つ目かい？ ……おう。お前さんと会えて、うれしいよ。以上、本日の営業終了！」	The third? ...Aye. I'm glad I met you. That's it, we're closed for today!
+「中身はとうに失せた。鎧だけが、命令を覚えている」	What was inside is long gone. Only the armor remembers the order.
+「命令は『守れ』だった。だれを、とは聞かなかった。……ならば、今はお前でよい」	The order was "Protect." I never asked whom. ...Then, for now, let it be you.
+「諸君、起立。今宵の一曲目は『別れ』、二曲目は『再会』」	All rise, ladies and gentlemen. Tonight's first piece is "Farewell." The second is "Reunion."
+「曲順を逆にはできぬのかと、よく聞かれる。できぬよ。だから、二曲目まで席を立つな」	People often ask me to reverse the order. I cannot. So do not leave your seats before the second piece.
+「糸なしで歩くの、まだへたなの。見て、三歩！ ……あ、ころんだ」	I'm still bad at walking without strings. Look, three steps! ...Oh, I fell.
+「でもね、だれも引っぱり上げてくれないのって、ちょっとすてき。じぶんで立てるんだもの」	But it's sort of lovely that nobody pulls me back up. It means I can stand by myself.
+「花はね、咲くより、散るほうが、ずっと勇気がいるんです」	You know, for a flower, falling takes much more courage than blooming.
+「わたし、まだ、へたで。……でも、けがの手当てなら、できます。薬草も、春のものですから」	I'm still not good at it. ...But I can tend to your wounds. Healing herbs belong to spring, too.
+「乗って乗って！ 一周目は景色、二周目は風、三周目は……なんだっけ？ とにかく、もう一周！」	Hop on, hop on! First lap's for the view, second lap's for the breeze, third lap's for... what was it? Anyway, one more lap!
+「止まれるようになったら、走りだすのが、前より楽しいんだ。ヒヒン！ ……いまの、笑うところだよ？」	Now that I can stop, starting is more fun than it ever was. Neigh! ...That was the part where you laugh, okay?
+「ひと皿、いかが？ わたくしの食卓に、空のお皿はありませんの。……空のおなかなら、ございますけれど」	A plate for you? There are no empty dishes at my table. ...Empty stomachs, perhaps.
+「食卓を囲むお作法を、教えてさしあげますわ。ひとつめ。だれかと、いっしょに食べること」	Let me teach you table manners. The first rule: eat together with someone.
+「構えろ。……はは、そう固くなるな。茶のさそいだ。おれの構えろは、昔から、どうも誤解される」	En garde. ...Haha, don't stiffen up. I'm inviting you to tea. My "en garde" has always been misunderstood.
+「いいか、先に構えておけば、たいていのことは防げる。防げなかったら？ ……笑え。おれは、そっちを最近おぼえた」	Listen: raise your guard first and you can stop most things. And if you can't? ...Laugh. I only learned that part lately.
+「開廷する。……いや、すまない。くせだ。茶を飲もう、と言うつもりだった」	Court is now in session. ...No, forgive me. Force of habit. I meant to say, let us have tea.
+「私は、言葉の重さを量ってきた。だが、近ごろは、軽い言葉も好きだ。『おはよう』などは、羽のように軽くて、よい」	I have weighed the heaviness of words. But lately I like light ones, too. "Good morning" is as light as a feather. It is good.
+「耳当ては、音を防ぐためなんだ。ぼくの耳は、聞こえすぎる。となりの家の、砂時計の音まで」	The earmuffs are to keep sound out. My ears hear too much. Even the hourglass in the house next door.
+「でも、きみの足音は、平気だ。……少し、右足が重いね。今日は、つかれてる？」	But your footsteps don't bother me. ...Your right foot's a little heavy. Are you tired today?
+「は、配達に行ってきました。一通です。三軒となりまで。……往復で、半日かかりました」	I-I made a delivery. One letter. Three doors down. ...It took me half a day, there and back.
+「道に迷ったんじゃ、ないんです。渡したら、お茶を出してくれて。……郵便受けに、お茶を、ですよ」	I wasn't lost. When I handed it over, they made me tea. ...Tea! For a mailbox!
+「静かに。閲覧中だ。……読んでいるのは、おまえの手相だがな。ふむ、悪くない筋書きだ」	Silence. I am reading. ...Your palm, that is. Hm. Not a bad plot.
+「頭の火で読書をするな、だと？ 便利なのだぞ。眉が焦げるのは、読みすぎた夜だけだ」	"Don't read by the light of your own head"? It is very handy. I only singe my eyebrows on nights I read too much.
+「ひまー！ ねえ、なんかしよ！ 空にいたころは、だれも遊んでくれなかったんだもん」	I'm booored! Hey, let's do something! Nobody ever played with me up in the sky.
+「あたしの裏側、見たい？ ふふ、だーめ。まだ、だれにも見せたことないんだから」	Wanna see my far side? Hee hee, nope. I've never shown it to anybody.
+「もういいかーい。……あ、ちがった。今日は、ぼくが数えなくていい日だ」	Ready or not... Oh, wait. Today I don't have to be the one who counts.
+「お面の下？ 見ても、いいよ。でもね、いまのキミと、おんなじ顔をしてるかもよ」	Under the mask? You can look. But it might have the same face you're making right now.
+「乗車券を拝見。……なに、散歩の途中か。よろしい。本官も、少し歩くとしよう」	Tickets, please. ...What, merely out for a stroll? Very well. This officer shall walk a little, too.
+「時刻表には、余白がある。何のためか、知っているか。……だれかを、待つためだ」	There are blank spaces in a timetable. Do you know what for? ...For waiting for someone.
+「あ、あの。昨日のこわい夢、食べておきました。にがかったです。……でも、ちゃんと飲みこみました」	Um, I ate yesterday's scary dream for you. It was bitter. ...But I swallowed it all.
+「ぼくが起きてますから、寝てください。え、ぼくも？ ……じゃあ、五分だけ。五分だけですよ」	I'll stay awake, so please sleep. Huh, me too? ...Then, just five minutes. Only five.
+「ごきげんよう。いま、一秒すぎましたわ。……ほら、また一秒。どれも、わたくしの妹ですの」	Good evening. One second has just passed. ...There, another. They are all my little sisters.
+「急がなくてよろしくてよ。一秒は、だれにとっても、同じ長さ。……あなたといると、少し短いですけれど」	No need to hurry. A second is the same length for everyone. ...Though with you, they do run a little short.
+「あの、足もと、暗くないですか。ちょっとだけ、照らします。……ちょっとだけ、ですから」	Um, isn't it dark by your feet? I'll light it up, just a little. ...Just a little, okay?
+「ぼくの光、まぶしかったら言ってください。消します。……え、消さなくて、いいんですか」	If I'm too bright, tell me. I'll turn it off. ...Huh? I don't have to?
+「よっ、おかえり！ ここだよ、ここ！ ……へへ、近くても手を振っちまうんだ。くせでさ」	Hey, welcome back! Over here, over here! ...Heh, I wave even when you're close. Old habit.
+「手、かざしてみなよ。……な、ちょうどいいだろ。オレ、この大きさ、気に入ってるんだ」	Go on, hold out your hands. ...See? Just right. I like being this size.
+「……なに。毛皮？ これは、あずかってるだけ。冬がきたら、寒いでしょう。……あの子の、お墓が」	...What. The fur? I'm only looking after it. When winter comes it'll be cold. ...That one's grave.
+「ひとりで森へ行くなら、呼びなさい。斧くらい、持ってあげるから」	If you're going into the woods alone, call me. I can at least carry an axe for you.
+「やあ！ 今日の鼻は、ちょうどいい長さなんだ。嘘を、ひとつもついてないからね。……いまのは、ほんとう！」	Hi there! My nose is just the right length today. I haven't told a single lie. ...And that's the truth!
+「見て、花が咲いたんだ。じいさんにも……うん。見せたかったな」	Look, a flower bloomed. I'd have liked to show the old man... yeah. I really would've.
+「（ぱちん）……あの。声、出るように、なったんです。でも、まだ、長いお話は、泡のほうが……」	(Pop) ...Um. I can use my voice now. But for long stories, bubbles are still...
+「（ぱちん）……『いってきます』って、言ってくれて、うれしかった。わたし、『いってらっしゃい』って、言えるようになりたい」	(Pop) ...I was happy when you told me "I'm off." I want to be able to say "Take care" back.
+「……起きているわ。目を閉じているだけ。朝の挨拶なら、もう済ませました。七回」	...I'm awake. I just have my eyes closed. I've already said my good mornings. Seven of them.
+「あなたの足音、覚えたわ。だから、眠っていても、わかるの。……おかえりなさい、と、言っておくわ」	I've learned the sound of your steps. So I know them even in my sleep. ...Welcome home. I'll say it now.
+「あ……。ごめんなさい、床、灰だらけで。いま、掃くから。……え、踊ろう、って。ここで？」	Oh... I'm sorry, the floor's covered in ash. I'll sweep it right... What? Dance? Here?
+「十二時？ もう、とっくに過ぎたわ。……ふふ。過ぎても、まだ、いてくれるのね」	Twelve o'clock? That was ages ago. ...Hee hee. It's past midnight, and you're still here.
+「すう……。おはよう。……まだ夢のなか？ ふふ、じゃあ、もうすこしだけ、いっしょにいられるね」	Zzz... Good morning. ...Still dreaming? Hee hee, then we can stay together a little longer.
+「あのね、起きてるあいだ、ずっと練習してるの。きみたちの話を、だれかに話す練習」	You know, while I'm awake, I practice the whole time. How to tell someone your stories.
+「レディース・アンド・ジェントルメン！ 今宵の主役の、お出ましだ！」	Ladies and gentlemen! The star of tonight's show has arrived!
+客席から、どっと笑い声。……さっきと同じところで、同じ長さの笑い声だった。	The seats roar with laughter. ...At the same spot as before, for exactly as long as before.
+「ねえ、あのお客さんたち、ずっと同じ顔で笑ってるよ！」	Hey, the audience keeps laughing with the exact same faces!
+「あ、あの…。お客さん、だれも、まばたきしてません…」	U-um... None of them are blinking...
+「つまらん客席だ。だれも、舞台を見ておらぬではないか」	What a dull house. Not one of them is watching the stage.
+「しーっ。百回やれば、百回ウケる。こんなに幸せな舞台が、ほかにあるかい？」	Shh. Do it a hundred times, get a hundred laughs. Is there any happier stage?
+「さあ、つぎはキミたちの出番だ。<b>笑わせてくれるんだろうね？</b>」	Now then, it's your turn. <b>You ARE going to make me laugh, aren't you?</b>
+「静かに…。ここでは、誰も朝を待っていないの」	Hush... No one here is waiting for the morning.
+魚たちは、泳ぐ姿のまま止まっている。水の底の女王だけが、ゆっくりと振り向いた。	The fish hang still, frozen mid-swim. Only the queen at the bottom of the water slowly turns around.
+「こんばんは！ みんなを、起こしに来たよ！」	Good evening! We've come to wake everybody up!
+「お、おじゃまします…。あの、街の時間を、返してほしくて…」	E-excuse us... Um, we'd like you to give the town its time back...
+「閉館の時刻だ、女王。街の時間を返してもらおう」	It is closing time, Queen. Return the hours you took from the town.
+「ここは、閉館しない水族館。だれも帰らないし、さよならも、言わなくていいのよ」	This aquarium never closes. No one goes home, and no one has to say goodbye.
+「せっかく来てくれたのだもの。<b>あなたたちも、ここにいて</b>」	You came all this way, after all. <b>You should stay here, too.</b>
+「足音か。……この塔で、余のほかに音を立てる者がいようとは」	Footsteps? ...So there is another in this tower who dares make a sound.
+「時計、止まってるよ！ 直してあげようか？」	Your clock's stopped! Want us to fix it?
+「あ、あの…。針が、零時の手前で、止まったままです…」	U-um... The hands are stuck, just before midnight...
+「その針を放せ。夜は、もう十分に長い」	Let go of those hands. The night is long enough already.
+「ならぬ。あと、ひと目盛りなのだ。……<b>あとひと目盛りで、零時が来てしまう</b>」	No. There is but one notch left. ...<b>One more notch, and midnight will come.</b>
+王の手は、止まった針をつかんだまま、かすかに震えていた。	The king's hand, still gripping the stopped clock hand, was trembling faintly.
+「時は止めた。それでも進むというのか、賽の子よ」	I have stopped time. And still you would go on, child of the dice?
+焼けこげた舞台のまん中で、竜が翼をひろげる。天井まで、火の粉が舞いあがった。	At the center of a charred stage, a dragon spreads its wings. Sparks whirl up to the rafters.
+「来たか、客よ。席につけ。我が炎を、とくと見よ！」	So you have come, my audience. Be seated. Behold my flame!
+「すごい火！ ……でも、幕はいつ下りるの？」	What a fire! ...But when does the curtain come down?
+「あ、熱い…。あの、そろそろ、幕を下ろしませんか…？」	I-it's hot... Um, isn't it about time to lower the curtain...?
+「見事な火だ。だが、長すぎる芝居は、客が眠るぞ」	A splendid fire. But a play that runs too long puts its audience to sleep.
+「幕は下りぬ。下ろしてなるものか。……下りれば、また、だれもいなくなる」	The curtain does not fall. I will not let it. ...If it falls, there will be no one, all over again.
+「我が炎の前で、なお駒を進めるか。<b>ならば、舞台に上がれ！</b>」	You would still advance, in the face of my flame? <b>Then take the stage!</b>
+「帰れ。この空は、もう開かぬ」	Go home. This sky will not open again.
+「えー、朝が見たいのに！ みんな、待ってるよ？」	Aww, but I want to see the morning! Everybody's waiting!
+「で、でも…。朝が来ないと、みんな、困ってしまいます…」	B-but... if the morning doesn't come, everyone will be in trouble...
+「朝を運ぶ鳥が、朝をふさぐのか。妙な話だ」	The bird that brings the morning now bars its way? How curious.
+「『おはよう』を言う相手が、もういない者もいる。その者に、朝を見せろと言うのか」	There are those with no one left to say "Good morning" to. Would you have me show them the dawn?
+羽のあいだに、古い手紙がはさまっている。紙の端は、濡れて丸まっていた。	An old letter is tucked between the feathers. The edge of the paper is damp and curled.
+「それでも朝が恋しいなら、<b>この羽を奪ってごらん</b>」	If you still long for the morning, <b>come and take these feathers from me.</b>
+「やあ、怪盗クン。思ったより早かったね。……いや、待ちくたびれた、と言うべきか」	Ah, my phantom thief. Sooner than I expected. ...No. I should say I'm tired of waiting.
+「あれ、案内の人？ どうして、ここにいるの？」	Huh, it's our guide! What are you doing here?
+「ど、どうして…。ずっと、案内してくれてたのに…」	W-why...? You were guiding us the whole time...
+「案内役が、最後の扉の番か。笑えぬ冗談だ」	So our guide guards the last door. A poor joke.
+「気づいていただろう？ 最初に時計を止めたのは……<b>吾輩だ</b>」	You had noticed, hadn't you? The one who first stopped the clocks... <b>was me.</b>
+卓の上に、賽がひとつ。向かいの椅子には、長いあいだ、だれも座っていないようだった。	A single die lies on the table. It seemed no one had sat in the chair across from it for a very long time.
+「朝が来れば、キミも席を立つ。……だから、さあ。最後の賽を振ろう」	When morning comes, you too will leave your seat. ...So come. Let us roll the last dice.
+「さあさあさあ、今宵の主役の、主役の、主役の……。あれ。<b>客席が、ない</b>」	Come, come, come one, tonight's star, tonight's star, tonight's... Huh. <b>There are no seats.</b>
+「またのお越しを。またのお越しを。……<b>どうして、だれも来ないの</b>」	Please visit us again. Please visit us again. ...<b>Why does no one come?</b>
+「鐘が、鳴りやまぬ。鳴りやまぬ。……<b>いまは、何時だ</b>」	The bell will not stop. It will not stop. ...<b>What hour is it now?</b>
+「見よ、見よ、見よ！ 我が火を見よ！ ……<b>なぜ、だれもおらぬ</b>」	Behold, behold, behold! Behold my fire! ...<b>Why is no one here?</b>
+「おはよう。おはよう。おはよう。……<b>返事が、ない</b>」	Good morning. Good morning. Good morning. ...<b>No answer.</b>
+「うごいて。うごいて。うごいて。……<b>糸が、もう、つながっていない</b>」	Move. Move. Move. ...<b>The strings aren't tied to anything now.</b>
+「まだ、寒いわ。まだ、寒いわ。……<b>春は、わたしが来させないの</b>」	It's still cold. It's still cold. ...<b>I'm the one who won't let spring come.</b>
+「もう一周。もう一周。もう一周。……<b>だれも、乗っていないのに</b>」	One more lap. One more lap. One more lap. ...<b>But there's nobody riding.</b>
+「おかわりを。おかわりを。……<b>なにを食べても、味がしないの</b>」	Another helping. Another helping. ...<b>Whatever I eat, it has no taste.</b>
+「もう一本。もう一本。……<b>構えよ。だれでもいい、構えよ</b>」	One more bout. One more bout. ...<b>En garde. Anyone at all. En garde.</b>
+「判決。判決。判決。……<b>裁かれているのは、だれだ</b>」	Judgment. Judgment. Judgment. ...<b>Who is it that stands accused?</b>
+「しずかに。しずかに。……<b>しずかすぎて、耳が、痛い</b>」	Quiet. Quiet. ...<b>It's so quiet, my ears hurt.</b>
+「お届けものです。お届けものです。……<b>宛名が、読めません</b>」	Special delivery. Special delivery. ...<b>I can't read the name.</b>
+「この頁も、悲しい。この頁も。……<b>もう、白い頁しか、残っていない</b>」	This page, too, is sad. This page, too. ...<b>Only blank pages are left.</b>
+「たいくつ。たいくつ。……<b>あしたは、丸い月に、なれるかしら</b>」	Bored. Bored. ...<b>Will I be a full moon tomorrow?</b>
+「もういいかい。もういいかい。……<b>もういいよ、は、まだかい</b>」	Ready or not? Ready or not? ...<b>Isn't anyone ready yet?</b>
+「まもなく発車します。まもなく。……<b>お客様が、おひとり、足りません</b>」	Departing shortly. Shortly. ...<b>We are one passenger short.</b>
+「おやすみ。おやすみ。……<b>わたしの夢は、だれが食べてくれるの</b>」	Good night. Good night. ...<b>Who will eat my dreams?</b>
+「五十九。五十九。五十九。……<b>つぎの数を、言わせて</b>」	Fifty-nine. Fifty-nine. Fifty-nine. ...<b>Let me say the next number.</b>
+「見えますか。見えますか。……<b>船が、一隻も、帰ってこない</b>」	Can you see me? Can you see me? ...<b>Not one ship has come home.</b>
+「ここだよ。ここだよ。ここだよ。……<b>あついのは、きみ？ それとも、ぼく？</b>」	Over here. Over here. Over here. ...<b>Who's the hot one? You? Or me?</b>
+「わるい狼は、わたし。わるい狼は、わたし。……<b>あの子は、わるくない</b>」	The bad wolf is me. The bad wolf is me. ...<b>That child did nothing wrong.</b>
+「もうすぐ帰るよ。もうすぐ帰るよ。……<b>鼻が、痛いなあ</b>」	I'll be home soon. I'll be home soon. ...<b>My nose hurts.</b>
+「（ぱちん）……ご、め、ん、な、さ。……<b>（ぱちん）</b>」	(Pop) ...I'm, s, o, r, ... <b>(Pop)</b>
+「おはよう。いち。おはよう。に。……<b>数えると、いつも、足りないの</b>」	Good morning. One. Good morning. Two. ...<b>When I count, there's always one missing.</b>
+「見ないで。見ないで。……<b>もう、十二時を、過ぎたの</b>」	Don't look. Don't look. ...<b>It's already past midnight.</b>
+「もう一杯だけ。もう一杯だけ。……<b>おしまいって、だれが言ったの</b>」	Just one more cup. Just one more cup. ...<b>Who said "The End"?</b>
+ネオンが、まばたきもせずに光っている。看板も、客引きの声も、昼をわすれた街。	The neon glows without a flicker. The signs, the barkers' cries: a town that has forgotten daytime.
+「わあ、にぎやか！ ……あれ。みんな、おなじ歩きかたをしてるよ？」	Wow, it's so lively! ...Huh. Everybody's walking the same way?
+「ひ、人がいっぱい…。でも、だれの足音も、聞こえません…」	S-so many people... But I can't hear anyone's footsteps...
+「騒がしい街だ。だが、だれひとり、楽しんではおらぬ」	A noisy town. Yet not one of them is enjoying it.
+角をまがる人も、笑う人も、しばらくすると元の場所へもどって、また同じように笑う。	Those turning the corner and those laughing go back, after a while, to where they were, and laugh the same laugh again.
+「おんなじ夜を、ぐるぐるしてるんだ！」	They're going round and round in the same night!
+「昨日と今日が、つながっちゃってるみたい…」	It's like yesterday and today got stuck together...
+「朝が来ぬから、今日が終わらぬのだ」	Morning does not come, so today does not end.
+大通りのつきあたりに、大きなテント。太鼓の音と、道化の笑い声がする。	At the end of the main street stands a great tent. From it come drums, and a clown's laughter.
+「よーし、いちばん前の席、もらいに行こう！」	All right, let's grab front-row seats!
+「あ、あの、いちばん後ろの席で、見ませんか…？」	U-um, couldn't we watch from the very back...?
+「招かれてはおらぬが、客になってやろう」	We were not invited, but we shall be his audience.
+階段を下りるほど、音が消えていく。青い光の中に、泳ぐ形のまま止まった魚たち。	With each step down, sound fades. In the blue light, fish hang still in the shape of swimming.
+「おーい！ ……返事しないね。ガラス、つめたい」	Heeey! ...No answer. The glass is cold.
+「みんな、目はあいてるのに…。こっちを、見てないです…」	Their eyes are all open... But they aren't looking at us...
+「水も波も、止めてしまったか。行儀のよすぎる水槽だ」	The water, the waves, all stopped. This tank is far too well-behaved.
+入口の札には『本日は閉館しません』。その下に、小さな字で『明日も、あさっても』。	The sign at the door reads "We will not be closing today." Below, in small letters: "Nor tomorrow, nor the day after."
+「帰りたくない日のやつだ。ちょっと、わかるなあ」	One of those days you don't want to go home. I sort of get it.
+「さよならが、きらいな人なのかな…」	Maybe it's someone who hates goodbyes...
+「客を帰さぬ館など、ただの檻だ」	A house that will not let its guests leave is merely a cage.
+いちばん奥に、大きな水槽。ガラスには、内側から入ったひびが一本。	At the very back, an enormous tank. In its glass runs a single crack, made from the inside.
+「行こう。起こしてあげなくちゃ」	Let's go. We've got to wake her up.
+「そ、そっと行きましょう。びっくり、させないように…」	L-let's go quietly. So we don't startle her...
+「起こすぞ。寝すぎた者には、朝がいちばんの薬だ」	We wake her. For one who has overslept, morning is the best medicine.
+街のどこからでも見える塔。長い針は、零時のひと目盛り手前で止まっている。	The tower can be seen from anywhere in town. Its long hand has stopped one notch before midnight.
+「近くで見ると、でっかいねえ！ のぼりがいがあるよ！」	It's huge up close! This'll be a climb worth making!
+「た、高いです…。下、見ないようにします…」	I-it's so high... I won't look down...
+「あの針ひとつに、街じゅうが待たされているのか」	The whole town is kept waiting by that one hand?
+段を上がるたび、手すりに刻まれた傷がふえていく。だれかが、数をかぞえていたらしい。	With every flight, there are more marks carved in the railing. It seems someone was keeping count.
+「百、二百……。とちゅうで、あきちゃったのかな？」	A hundred, two hundred... Did they get bored halfway?
+「途中で、数えるのを、やめてます…。ここで、なにかあったのかな」	They stopped counting partway up... I wonder if something happened here.
+「数えるのをやめた所から、傷が深い。迷うておったな」	Where the counting stops, the cuts run deeper. Someone lost their way.
+てっぺんの部屋から、低い声がする。だれかの名を、呼んでいるようだった。	A low voice drifts from the topmost room. It seemed to be calling someone's name.
+「さみしそうな声だね。急ごう！」	That voice sounds lonely. Let's hurry!
+「…行きます。こわいけど、あの声、ほうっておけないです」	...I'll go. I'm scared, but I can't leave that voice alone.
+「王にも、話し相手は要るらしい。行くぞ」	Even a king needs someone to talk to. Onward.
+看板の字が焼けこげている。『本日、千秋楽』。その上に、何度も書きなおした跡がある。	The letters on the marquee are scorched. "Final Performance Today." It has been written over again and again.
+「ずっと最終日なんだ！ おトクだね？」	It's been closing night forever! What a bargain, huh?
+「最終日が、終わらないんですね…。役者さん、つかれないかな」	So closing night never ends... The actors must be tired.
+「終わらぬ千秋楽か。名残おしいにも、ほどがある」	A final show without a finale. There are limits to sentiment.
+客席は、ひとつ残らず空いている。それでも舞台の上では、火が、幕の形にゆれている。	Every single seat is empty. Yet on the stage, fire sways in the shape of a curtain.
+「あれ、幕が燃えてるの？ それとも、火が幕なの？」	Is the curtain on fire? Or is the fire the curtain?
+「あつい…。でも、客席のほうは、すごく、さむいです…」	It's hot... But over by the seats, it's so cold...
+「見る者もおらぬのに、よく燃える。……いや。おらぬから、か」	No one is watching, and yet how it burns. ...No. Because no one is.
+舞台の袖に、色あせた花束がひとつ。カードの字は、熱で読めなくなっている。	In the wings lies one faded bouquet. The heat has made the card unreadable.
+「ねえ、さいごまで見て、拍手してあげようよ」	Hey, let's watch to the very end, and give them a hand.
+「さ、さいごまで、見ましょう。とちゅうで帰ったら、かわいそうです」	L-let's stay to the end. It'd be sad if we left halfway.
+「よかろう。幕が下りるまで、席は立たぬ」	Very well. We do not leave our seats until the curtain falls.
+雲の上で、観覧車がまわっている。だれも乗っていないゴンドラが、空をひとまわりして帰ってくる。	Above the clouds, a Ferris wheel turns. Empty gondolas circle the sky and come home again.
+「乗りたい！ ……え、あとで？ ぜったいだよ！」	I wanna ride! ...Huh, later? You promised!
+「た、たかい…。でも、ちょっとだけ、のぞいてもいいですか」	I-it's high... But could I peek, just a little?
+「空の上に遊び場とは。よほど、地上がきらいと見える」	A playground above the sky. Someone must truly dislike the ground.
+座席には、手紙がひとつずつ。どれも封を切っていない。宛名は、みんな同じ字だった。	On each seat lies a letter. None have been opened. Every address is in the same hand.
+「封筒のうらに『おはよう』って書いてある！」	It says "Good morning" on the back of the envelope!
+「出せなかった、お手紙…でしょうか」	Letters they couldn't send... I think.
+「渡せぬ手紙を、まわし続けているのか。律儀なことだ」	Letters that cannot be delivered, carried round and round. How dutiful.
+空が暗い。雲ではなかった。大きな羽が、朝のぶんの空を、まるごとおおっている。	The sky is dark. It isn't clouds. A pair of great wings covers the whole of the morning's share of sky.
+「よし、どいてもらおう！ お手紙も、とどけちゃおう！」	Okay, let's ask them to move! And deliver these letters, too!
+「こ、こわいけど…。手紙は、とどけたいです」	I-I'm scared... But I want to deliver the letters.
+「どかすぞ。朝は、あれひとりのものではない」	We move them. The morning does not belong to that one alone.
+最後の扉に、鍵はかかっていなかった。長い廊下。足音が、賽の転がる音に似ている。	The last door was not locked. A long hallway. Our footsteps sound like rolling dice.
+「ねえ、案内の人、さっきから、しゃべらないね」	Hey, our guide's been awfully quiet.
+「あの…。ダイス卿の声が、しません…」	Um... I can't hear Lord Dice's voice...
+「案内役が黙ったな。……さては、そういうことか」	Our guide has fallen silent. ...I see. So that is how it is.
+壁に、小さな絵がならんでいる。道化と、女王と、王と、竜と、鶴。みんなで卓を囲んで、笑っている。	Small paintings line the wall. The clown, the queen, the king, the dragon, the crane. All around one table, laughing.
+「みんな、ここで遊んでたんだ。……ともだち、だったんだね」	They all used to play here. ...They were friends.
+「ひとつだけ、空いた席があります…。だれが、立っちゃったのかな」	There's one empty seat... I wonder who left.
+「笑う者ばかりの絵だ。描いた者は、どんな顔をしていたのやら」	A picture of nothing but smiles. I wonder what face the painter wore.
+奥の部屋から、灯りがもれている。卓がひとつ。椅子が、ふたつ。	Light spills from the room at the end. One table. Two chairs.
+「勝って、それから、いっしょに帰ろう！」	Let's win, and then all go home together!
+「む、むかえに、行きましょう。ひとりは、いやですから…」	L-let's go get him. Nobody likes being alone...
+「席は空いている。座りに行くぞ」	There is a seat open. Let us go and take it.
+「……あれ？ いま、だれか、ちがうところで笑った？」	...Huh? Did someone just laugh at a different spot?
+客席の子どもが、ひとり、首をかしげている。それから、となりの人が、つられて笑った。はじめて聞く笑い声だった。	One child in the audience tilts their head. Then the person beside them catches it and laughs. It was a laugh no one had heard before.
+「はは……。ウケなかったらって思うと、こわくてさ。ウケた夜を、ずっと、くり返してたんだ」	Haha... I was scared the jokes wouldn't land. So I kept repeating the night they did.
+「スベったって、いっしょに笑うよ！」	Even if you bomb, we'll laugh with you!
+「す、すべっても、だいじょうぶです。…拍手、しますから」	E-even if you flop, it's okay. ...I'll clap for you.
+「新しい芸を見せよ。笑うかどうかは、それから決める」	Show us a new trick. We shall decide afterward whether to laugh.
+「いいねえ、それ！ ……そうだ。時計が止まった夜さ、空っぽの客席で、<b>賽の転がる音</b>がしたんだ。あれ、だれだったんだろ」	I like it! ...Oh, right. The night the clocks stopped, I heard <b>dice rolling</b> in the empty seats. I wonder who that was.
+ぴしり、と音がして、止まっていた泡がひとつ、のぼりはじめた。	With a sharp crack, a single frozen bubble begins to rise.
+「水が、動いている……。ああ、みんな、行ってしまうのね」	The water is moving... Ah. They'll all be going now.
+「また来るよ！ 閉まってたら、開くまで待つし！」	We'll come again! And if you're closed, we'll wait until you open!
+「ま、また来ます。ちゃんと、開いてる時間に…」	W-we'll come again. When you're properly open...
+「閉館するから、また開くのだ。次は、客として来てやろう」	A place must close in order to open. Next time, we shall come as guests.
+「『また』……。ふふ。それは、止まった水の中では、聞けない言葉だったわ」	"Again"... Hee hee. That's a word you can't hear in still water.
+「ひとつ、覚えているの。水が止まる前、水面に<b>小さな四角い影</b>が落ちた。……賽の形を、していたわ」	There is one thing I remember. Before the water stopped, <b>a small square shadow</b> fell on the surface. ...It was shaped like a die.
+王の手が、針をはなした。長い針が、ひとつ進む。……零時の鐘は、思ったより、やさしい音がした。	The king's hand let go. The long hand moved one notch. ...The midnight bell was gentler than expected.
+「来てしまったか。別れの時刻が。……余は、見送る前に、時を止めてしまったのだ」	So it has come. The hour of parting. ...I stopped time before I could see them off.
+「じゃあ今、手を振ろうよ！ まだ間に合うって！」	Then wave now! There's still time!
+「い、いまからでも…。手、振ってみませんか…？」	E-even now... Won't you try waving...?
+「今からでも見送れ。王ならば、最後までな」	See them off now. If you are a king, see it through.
+王は窓をあけ、だれもいない夜の道へ、長いあいだ手を振っていた。	The king opened the window and waved for a long while at the empty road below.
+「礼を言う。……だが、賽の子よ。針の止め方を、余に教えた者がいる。<b>卓と椅子だけの部屋に住む者</b>だ」	You have my thanks. ...But hear me, child of the dice. Someone taught me how to stop the hands. <b>One who lives in a room with only a table and chairs.</b>
+火が消えて、はじめて、幕が下りた。しんとした劇場に、ぱち、ぱち、と、小さな拍手がひびく。	The fire went out, and for the first time, the curtain fell. In the hushed theater, a small clap, clap, rang out.
+「……まだ、いたのか。とうに、帰ったものとばかり」	...You are still here? I was certain you had long since gone.
+「さいごまで見たよ！ すっごくよかった！」	We watched to the very end! It was amazing!
+「ちゃ、ちゃんと、見てました。…すてきでした」	W-we watched it all. ...It was beautiful.
+「見届けた。よい幕切れだったぞ」	We have seen it through. A fine ending.
+「そうか。……そうか。幕とは、下りてから、鳴るものがあるのだな」	I see. ...I see. So there are sounds that come only after the curtain falls.
+「千秋楽の夜、いちばん後ろの席に、客がひとりいた。<b>賽を手の中で転がして</b>、幕が下りる前に、席を立った。……見送るのが、つらいのだと言ってな」	On closing night, one guest sat in the very last row. <b>Rolling dice in his palm</b>, he left before the curtain fell. ...Seeing people off was too painful, he said.
+羽がひらく。すきまから、細い光が、雲の上をすべっていった。	The wings open. Through the gap, a thin light slid across the clouds.
+「……まぶしいな。朝とは、こんなに、まぶしいものだったか」	...How bright. Was the morning always this bright?
+「おはよう！ ほら、返事、返事！」	Good morning! Come on, say it back, say it back!
+「お、おはよう、ございます…」	G-good morning...
+「『おはよう』。こういうときは、そう言うのだろう」	"Good morning." That is what one says at a time like this, is it not?
+「ああ……。『おはよう』。この言葉を、だれかに返したのは、何年ぶりだろう」	Ah... "Good morning." How many years since I last said those words back to someone?
+「わたしに『もう運ばなくてよい』と言った者がいる。やさしい声だった。<b>おまえたちを、ここまで案内した声</b>に、よく似ていたよ」	There was one who told me, "You need not carry it anymore." A kind voice. <b>Very like the voice that guided you here.</b>
+「……賽の目は、一。ふふ。ここで一とは。最後まで、しまらないね」	...It's a one. Heh. A one, now of all times. I never could finish with style.
+「じゃあ、もう一回！ 朝になっても、もう一回！」	Then roll again! Even when it's morning, one more time!
+「あ、朝が来ても…遊びに、来ます。ほんとうに」	E-even after morning comes... we'll come and play. Really.
+「勝ち逃げはせぬ。明日も、相手をしてやろう」	No quitting while we are ahead. Tomorrow, too, we shall give you a game.
+「明日、か。……吾輩はね、明日がこわかったのだよ。みんなが席を立って、戻らない明日が」	Tomorrow, hm? ...You see, I was afraid of tomorrow. A tomorrow where everyone leaves the table and never returns.
+窓の外で、長い針が、最後のひと目盛りを進んだ。鐘が鳴る。廊下のむこうから、道化の笑い声と、いくつもの足音が、近づいてくる。	Outside the window, the long hand crossed its last notch. The bell rings. From down the hall come a clown's laughter and many footsteps, drawing near.
+「おや。……<b>椅子が、足りないな</b>」	Oh my. ...<b>We don't have enough chairs.</b>
+闇の底で、見おぼえのある影が立ちあがる。こちらの声は、届いていないようだ。	At the bottom of the dark, a familiar shadow rises. Our voices don't seem to reach it.
+見事だ、怪盗クン！ 時計の針がひとつ進んだ。次は<b>沈黙の水族館</b>。女王は氷使い、雷がよく効くぞ。	Splendid, my phantom thief! The clock has moved one notch. Next is the <b>Silent Aquarium</b>. The queen wields ice, so Bolt will serve you well.
+凍った時間がほどけていく…。残るは<b>零時の時計塔</b>。エクリプスには炎を持っていくといい。	The frozen hours are melting... What remains is the <b>Midnight Clock Tower</b>. Bring Fire against Eclipse.
+…朝だ。何百年ぶりだろう。ありがとう、怪盗クン。	...It's morning. How many centuries has it been? Thank you, my phantom thief.
+……いや、待ちたまえ。朝日が、街の半分までしか届いていない。	...No, wait. The sunlight reaches only half the town.
+まだ夜にしがみつく者がいるらしい。<b>灼熱の大劇場</b>の竜だ。氷の札を集めておくといい。	It seems someone still clings to the night. The dragon of the <b>Blazing Theater</b>. Gather some Ice cards.
+盤の底に眠る<b>終わらない夜</b>への道も開いた。腕を磨くなら、そちらもどうぞ。	The road to the <b>Endless Night</b>, asleep beneath the board, is open too. Do visit, if you wish to hone your skills.
+竜が、舞台を降りたか。……あの劇場には、よく通ったものだよ。	So the dragon has left the stage. ...I used to go to that theater often, you know.
+次は<b>雲上の遊園地</b>。大鶴ソラには呪いが効く。……怪盗クン、キミは朝が来たら、どうするつもりかね？	Next is the <b>Skyward Fairground</b>. Hex works well on the great crane Sora. ...My phantom thief, what will you do when morning comes?
+これで夜の主はすべて倒れた。……そう、思うかね？	With this, every Master of the night has fallen. ...Or so you think?
+時計の針は、あとひと目盛り残っている。最後の部屋の鍵は、もうキミの手の中だ。	The clock has one last notch to go. The key to the final room is already in your hand.
+<b>賽の目の間</b>で待っているよ。……ああ、案内役は、もう必要ないだろう。	I shall be waiting in the <b>Chamber of Dice</b>. ...Ah, I don't suppose you need a guide anymore.
+……負けたよ。朝が来れば、もう誰も賽を振りに来なくなる。それが、怖かったのだ。	...I lost. When morning comes, no one will come to roll dice anymore. That was what frightened me.
+だがキミは、何度負けても振り直した。なら吾輩も、振り直すとしよう。今度は、<b>仲間として</b>。	But however often you lost, you rolled again. Then I shall roll again, too. This time, <b>as your companion</b>.
+さて、朝の街を歩いてみるかね？ ……ふむ、キミはまだ振り足りない顔だな。よろしい。	Well then, shall we take a walk through the morning town? ...Hm, you look like you haven't rolled enough. Very well.
+踏破した夜には、さらに深い<b>「深さ」</b>がある。いちばん底まで、付き合おうじゃないか。	The nights you have cleared hold even deeper <b>Depths</b>. I'll keep you company all the way to the bottom.
+戦闘に勝つ	Win battles
+総攻撃を決める	Land All-Out Attacks
+勧誘に成功する	Recruit Nocts
+合体する	Fuse Nocts
+カードで移動する	Move with cards
+共鳴カードを使う	Play Resonant cards
+階段を2段つなげる	Chain 2 Stairs
+強敵を倒す	Defeat Elites
+主を倒す	Defeat Masters
+出目をひねる	Twist the roll
+奥義を放つ	Use Ultimates
+お宝を手に入れる	Get Treasures
+舞台のお題をこなす	Complete Stage challenges
+ほどけない人形館	The House of Bound Threads
+入った者が、だれも帰ってこない館。窓という窓から、細い糸がのびている。	A mansion no one has ever returned from. Thin threads trail from every window.
+霧の奥に、地図にない館が建っている。窓という窓から、細い糸がのびていた。	Deep in the fog stands a mansion that is on no map. Thin threads trailed from each and every window.
+「あ、あの…。この糸、ぜんぶ、街のひとの指につながってます。三日前から、だれも帰ってこなくて…」	U-um... These threads are all tied to the fingers of people in town. Nobody's come back for three days...
+「耳をすませてみよ。中で、ねじの音がする。……巻く者のおらぬ、空回りの音じゃ」	Prick up thine ears. Within, a spring is turning. ...The sound of one spinning idly, with none to wind it.
+「門に札がある。『ようこそ。おかえりは、できません』。……正直な館だ」	There is a sign on the gate. "Welcome. You may not leave." ...An honest house.
+「これ、結んであるんじゃ、ないです。しばってるんです。……ほどかなきゃ」	This isn't tying. It's binding. ...I have to undo it.
+「足が八本とも震えておるぞ。こわいなら、外で待っておれ」	All eight of thy legs are shaking. If thou art afraid, wait outside.
+「こ、こわいです。でも、ほどくのは、わたしがいちばん、じょうずなので…！」	I-I am afraid. But nobody's better than me at undoing knots, so...!
+「ならば、我が前を行く。鎧に糸は効かぬ。……中身が、ないのでな」	Then I shall go in front. Threads do nothing to armor. ...There is nothing inside.
+「それは、笑うところか？ ……よい、参るぞ。そなた、妾のねじを三度じゃ」	Was that a jest? ...Very well, we go. Thou there: my key, three turns.
+「いらっしゃい、新しいお客さま！ お茶にする？ それとも、かくれんぼ？」	Welcome, my new guests! Shall we have tea? Or play hide-and-seek?
+「あ、あの…！ みなさんを、かえしてあげて、ください…！」	U-um...! Please, let everyone go home...!
+「どうして？ みんな、ここにいたいって。ほら、うなずいてるでしょう？」	Why? They all say they want to stay. See, they're nodding, aren't they?
+「うなずかせておるのは、そなたの指じゃ。糸が、引かれておる」	It is thy fingers that make them nod. The threads are being pulled.
+「だいじょうぶ、いたくないわ。<b>ずうっと</b>、ここにいるだけよ」	Don't worry, it doesn't hurt. You'll just be here <b>forever and ever</b>.
+「いや、切らないで！ 糸がなくなったら、みんな、帰っちゃう！」	No, don't cut them! Without the threads, everyone will go home!
+「……待っている者が、いるのだな」	...There is someone you are waiting for.
+「あの子、『また明日ね』って言ったの。だから、ずっと待ってるの。つぎに来たひとは、もう、帰さないって決めたの」	That child said "See you tomorrow." So I've been waiting and waiting. And I decided the next person who came, I'd never let go.
+「人の手は、残らぬ。妾は四百と十二人、見送った。じゃが、巻かれた覚えは、みな、ここに残っておる」	Human hands do not last. I have seen off four hundred and twelve. Yet the memory of being wound is all still here, within me.
+「我も待った。丘が、街になるまで。……待った時間は、嘘にはならぬ」	I, too, waited. Until the hill became a town. ...The time you spent waiting does not become a lie.
+「……じゃあ、どうすればいいの。ほどいたら、わたし、ひとりよ」	...Then what should I do? If I untie them, I'll be alone.
+「あの…ちょうちょ結びに、しませんか。ひっぱれば、いつでも、ほどけます。でも、ほどかないでいることも、できるんです」	Um... couldn't you tie them in a bow? One tug, and it comes undone any time. But you can also choose to leave it tied.
+「……ほんとだ。しばってないのに、つながってる」	...Oh, you're right. It isn't binding, but we're still connected.
+館じゅうの糸が、音もなくほどけた。眠っていた人々が、ひとり、またひとりと、帰っていく。	All through the mansion, the threads came undone without a sound. One by one, the sleepers went home.
+「ねえ。わたしも、外に出ていい？ 『また明日』って、こんどは、わたしが言いにいくの」	Hey. May I go outside, too? This time, I want to be the one who goes and says "See you tomorrow."
+来ない春の温室	The Greenhouse Without Spring
+雪の丘に、ひとつだけ花の咲く温室がある。戸は、内側から閉ざされている。	On a snowy hill, one greenhouse is in bloom. The door is shut from the inside.
+街はずれの丘に、ガラスの温室がある。雪の中で、そこにだけ、花が咲いていた。	On a hill at the edge of town stands a glass greenhouse. In all that snow, only there were flowers blooming.
+「ほう、あたたかい風じゃ。百年待っても来なんだ春が、こんなところで足止めを食うておる」	Oho, a warm breeze. The spring I've waited a hundred years for has been held up in a place like this.
+「あの…ガラスの内がわに、だれか、います。ずっと、こっちを見て……あ、かくれちゃいました」	Um... somebody's behind the glass. They've been looking at us the whole... Oh, they hid.
+「オ、オレは外で待ってるよ。ほら、とけちゃうし。……春とか、べつに、興味ないし」	I-I'll wait out here. I'd melt, y'know. ...Not like I care about spring or anything.
+「ほっほ。足は、もう戸のほうを向いておるぞ」	Ho ho. Your feet are already pointing at the door.
+「戸に、はり紙が…。『わたしが出ると、だれかが泣きます。だから、出ません』」	There's a note on the door... "If I go out, somebody will cry. So I won't come out."
+「……なんだよ、それ。泣くって、だれがだよ」	...What's that supposed to mean? Who's gonna cry?
+「聞いてみるのが、いちばん早い。……わしが『早い』と言うのも、なんじゃがの」	The quickest way is to ask her. ...Though it's odd to hear "quick" from me.
+「わかったよ、行くよ！ コノハ、火の粉に気をつけろ。おまえ、葉っぱなんだからな」	Fine, I'll go! Konoha, watch out for sparks. You're a leaf, remember.
+花のしげみの奥で、だれかが背中を向けている。	Deep in the blossoms, someone has their back to us.
+「来ないで…！ 戸を閉めて。風が、出ていってしまう」	Stay away...! Close the door. The breeze will get out.
+「あ、あの…。ぼくたち、こわいこと、しません。お話を、しに…」	U-um... We won't do anything scary. We just came to talk...
+「ここから春が出たら、また、だれかが泣いてしまう。<b>お願い</b>、帰って」	If spring leaves here, somebody will cry again. <b>Please</b>, go home.
+「ほっほ。花が、いっせいに棘を出しおった。やさしい子ほど、かたくなじゃの」	Ho ho. The flowers all put out their thorns at once. The kinder the child, the more stubborn.
+「とけるまで待ってられるか。行くぞ！」	Like I'm gonna wait till I melt. Let's go!
+「お願い、戸を開けないで。春が出たら……また、だれかが、とけてしまう」	Please don't open the door. If spring gets out... someone will melt again.
+「また、って…。まえにも、あったんですか」	Again...? You mean, it happened before?
+「街に着いた朝、とけた雪だるまの前で、女の子が泣いていました。マフラーと、まがった鼻だけ、残っていて」	The morning I came to town, a little girl was crying in front of a melted snowman. Only his scarf and his crooked nose were left.
+「……あー。それ、オレだ」	...Uh. That was me.
+「え……？」	What...?
+「とけたよ。でもさ、次の冬に、また作ってもらった。おんなじマフラー、おんなじ鼻で。だから、また会えたんだ」	I melted, yeah. But the next winter, she built me again. Same scarf, same nose. So we got to meet again.
+「春が来ねば、次の冬も来ぬ。わしらは、おぬしを、ずっと待っておったのじゃよ」	If spring does not come, neither does the next winter. We have been waiting for you all this while.
+「ぼくも、かれたら、また芽がでます。……たぶん。たぬきなので、わかんないですけど」	If I wither, I'll sprout again, too. ...Probably. I'm a tanuki, so I don't really know.
+ガラスの戸が、きい、と鳴って開いた。丘をくだる風に、花の匂いがまじる。	The glass door creaked open. The wind down the hill carried the scent of flowers.
+「……行ってきます。雪だるまさん、次の冬に、また。鼻は、ななめ、でしたよね」	...I'm off, then. Mr. Snowman, see you next winter. Your nose goes on crooked, right?
+屋上の回転木馬	The Rooftop Carousel
+閉店した百貨店の屋上で、回転木馬だけが、夜どおし回っている。	On the roof of a closed department store, only the carousel keeps turning, all night long.
+古い百貨店の屋上。だれもいない夜空の下で、回転木馬だけが、明るく回りつづけている。	The roof of an old department store. Under the empty night sky, only the carousel turns, on and on, all lit up.
+「わあ、まわってる…！ わたしと、おんなじ。ずっと、ずうっと、まわってるの」	Wow, it's spinning...! Just like me. Round and round, forever and ever.
+「でも、のってるひと、みんな、ねむそうだよ。……おりられないのかな」	But the people riding it all look sleepy. ...Maybe they can't get off.
+「かんばんが、あるの。『もう一回！ のかたは、そのままどうぞ』って」	There's a sign. It says "One more time? Just stay on!"
+「『おしまい』のかんばんは？」	Is there a sign that says "The End"?
+「……ないの。どこにも、ないの」	...No. There isn't one anywhere.
+「ぼく、しってる。おしまいがないと、おむかえも、こないんだよ」	I know about that. If there's no "The End," nobody comes to pick you up.
+「わたしたち、みんな、おいていかれたこ、だもんね。……わかっちゃうね」	We all got left behind, didn't we? ...So we understand.
+「いこう。とまるの、こわくないよって、おしえてあげるの」	Let's go. Let's tell her that stopping isn't scary.
+音楽が、速くなる。明かりの渦の中から、木馬の少女が、笑いながら駆けてくる。	The music speeds up. Out of the whirl of lights gallops a girl on a wooden horse, laughing.
+「ご乗車、ありがとう！ しっかりつかまって！ もう一回！ もう一回！」	Thanks for riding! Hold on tight! One more time! One more time!
+「あ、あの、とまって…。おはなし、したいの」	U-um, please stop... We want to talk.
+「はい、もう一回！ たのしいね！ もう一回！ もう一回！」	Okay, one more time! Isn't this fun? One more time! One more time!
+「……ぼくたちのこえ、きこえてないみたい」	...I don't think she can hear us.
+「この木馬、<b>降り口はないの</b>。さあ、もう一回！」	This ride has <b>no way off</b>. So come on, one more time!
+「まだまだ！ もう一回、もう一回！ ……あれ。おかしいな、足が、もつれちゃった」	Not yet! One more time, one more time! ...Huh. That's weird, my legs got tangled.
+「ねえ。だれを、まってるの？」	Hey. Who are you waiting for?
+「最後のお客さん！ 『もう一回！』って言ったのに、閉店の鐘が鳴っちゃって。だから、いつ戻ってきてもいいように、回ってるの」	The last customer! She said "One more time!" but then the closing bell rang. So I keep turning, so she can come back whenever she wants.
+「でも…まわってたら、そのこ、のれないよ」	But... if you're turning, she can't get on.
+「……え？」	...Huh?
+「とまらないと、つぎのひとは、のれないの。わたしも、とまるの、こわかった。でもね、とまっても、へいきだったよ」	If you don't stop, the next person can't get on. I was scared of stopping, too. But you know, I stopped, and I was fine.
+「まつのと、とまれないのは、ちがうんだよ。ぼく、まつの、じょうずだから、わかるの」	Waiting and not being able to stop are different. I'm really good at waiting, so I know.
+「……そっか。あたし、こわかったんだ。止まったら、もう、だれも来ない気がして」	...Oh. I was scared. I felt like if I stopped, nobody would ever come again.
+音楽が、ゆっくりになる。木馬が、止まった。眠っていた人たちが、伸びをして、ひとりずつ降りていく。	The music slows. The carousel stopped. The sleepers stretch, and step down one by one.
+「はい、とうちゃーく！ ……ねえ、そこの三人。乗ってく？ つぎの一回は、ちゃんと、おしまいまであるよ」	And heeere we are! ...Hey, you three. Want a ride? This next one goes all the way to The End.
+終わらない晩餐	The Endless Supper
+霧の奥の屋敷で、何百年も同じ晩餐が続いている。席を立てた客は、いない。	In a manor deep in the fog, one supper has gone on for centuries. No guest has ever left the table.
+霧の奥に、明かりのついた屋敷がある。長い食卓に、皿がどこまでも並んでいる。	Deep in the fog stands a manor with its lights on. Down the long table, plates stretch on without end.
+「招待状には『晩餐会』と。ですが、終わりの時刻が、どこにも書かれておりません」	The invitation reads "Supper." Yet nowhere does it give an hour for it to end.
+「いいにおい……しないね。こんなにお皿があるのに、なんのにおいも、しないよ」	It smells so g... no, it doesn't. There's all this food, and it doesn't smell of anything.
+「湯気が立ってないからさ。見てごらん。どの皿も、ひと口だけかじって、残してある」	That's because there's no steam. Look there. Every plate's had one bite taken, and the rest left.
+「お客さまがたも、眠ったまま、匙を動かしておいでです。……これは、給仕の名折れでございます」	The guests are moving their spoons in their sleep. ...This is a disgrace to the profession.
+「いちばん奥の席に、女の人がいるよ。ずっと、食べてる。でも、おなかがすいてる顔だ」	There's a lady at the far end. She keeps on eating. But that's a hungry face.
+「ああ、わかるよ。ありゃ、食べたいものが、食卓にのってない顔だ」	Aye, I know it. That's the face of someone whose favorite dish isn't on the table.
+「では、ご注文を伺いにまいりましょう。零時までには、片づけたく存じます」	Then let us go and take her order. I should like to have this cleared by midnight.
+「腕が鳴るね。坊や、火をたのむよ。湯気の立つやつを、こしらえようじゃないか」	My arms are itching. Boy, you handle the fire. We're going to cook something that steams.
+「あら、お客さま。ちょうどよかった。いま、前菜をお出しするところですの」	Oh, guests. Perfect timing. I was just about to serve the appetizers.
+「奥様。前菜は、もう百皿ほど並んでおります」	Madam. Some hundred plates of appetizers are already on the table.
+「……だめだ。同じところを、ぐるぐる回ってる」	...It's no good. She's going round and round in the same spot.
+「なら、こっちの皿で目をさまさせるまでさ。腹に、力を入れな」	Then our dish will just have to wake her up. Brace your belly.
+「お席はございますわ。けれど、<b>お帰りの扉はございませんの</b>」	We do have seats for you. But I'm afraid <b>we have no door for leaving</b>.
+「お下げしないで。まだ、終わっておりませんの。終わったら……みんな、席を立ってしまう」	Don't clear the plates. It isn't over yet. When it's over... everyone will leave the table.
+「奥様。どなたか、お待ちの方がいらっしゃるのですか」	Madam. Is there someone you are waiting for?
+「……料理番ですわ。小さいころ、あの人のスープが、いっとう好きでした。なのにわたくし、『ごちそうさま』を、言いそびれて」	...The cook. When I was small, I loved his soup best of all. And yet I missed my chance to say "Thank you for the meal."
+「次の朝、台所は空でした。だから、言わないのです。言わなければ、あの晩餐は、まだ終わっていませんもの」	The next morning, the kitchen was empty. So I don't say it. As long as I don't, that supper isn't over.
+「一本、するね。……ほら、見えるよ。だれかが、お鍋をまぜてる。『あの子、きょうも、ぜんぶ食べてくれた』って、笑ってる」	I'll light one. ...Look, you can see. Someone's stirring a pot. He's laughing. "That child ate it all up again today."
+「空の皿を見りゃ、作った者にはわかるのさ。……さあ、できたよ。火の中に見えたのと、同じスープだ」	The cook can tell from the empty plate. ...There, it's done. The same soup you saw in the flame.
+「……熱い。……味が、しますわ。何百年ぶりかしら。すこし、しょっぱい」	...It's hot. ...I can taste it. After how many hundred years? It's a little salty.
+「『ごちそうさま』はね、おしまいの言葉じゃない。作った者への、返事だよ」	"Thank you for the meal" isn't an ending, you know. It's an answer, to the one who cooked it.
+女伯爵は、匙を置いた。両手をあわせると、眠っていた客たちが、ひとりずつ目をさました。	The countess set down her spoon. As she put her hands together, the sleeping guests awoke, one by one.
+「……ごちそうさまでした。とても、おいしかった。……あの、おかわりは、あした、いただいても？」	...Thank you for the meal. It was delicious. ...Um, might I have seconds tomorrow?
+無敗の道場	The Undefeated Dojo
+雷の鳴る丘に、だれも勝てない剣豪の道場がある。敗れた者は、帰してもらえない。	On a hill of thunder stands the dojo of a swordsman no one can beat. Those who lose are not allowed to leave.
+雷の鳴る丘の上に、古い道場がある。壁には、持ち主のいない刀が、ずらりと掛けられていた。	Atop a hill of rolling thunder stands an old dojo. Its walls were lined with swords that had no owners.
+「立派な刀ばかりよ。だが、どれも研がれておらぬ。負けたまま、置いていかれた刀だ」	Fine blades, every one. Yet none have been sharpened. They were lost in defeat and left behind.
+「うへえ、眠ったまま素振りしてるやつがいるぜ。何日やってんだ、あれ」	Yikes, there's a guy doing practice swings in his sleep. How many days has he been at it?
+「ふむ。この道場の主、匂うぞ。強い。恐ろしく強い。……そして、ひどく退屈しておる」	Hm. I smell the master of this dojo. Strong. Terribly strong. ...And dreadfully bored.
+「一度も負けたことがないんだってさ。かっこいいよな！」	They say he's never lost, not even once. How cool is that?
+「一度も、か。……それは、さぞ寂しかろう」	Not even once. ...He must be very lonely.
+「え、なんでだよ。勝つほうがいいに決まってんだろ」	Huh? Why? Winning's gotta be better!
+「小僧、負けた者は『次こそ』と言って帰る。勝ってばかりの者には、だれが『次』をくれるのだ」	Boy, the loser goes home saying "Next time." But who gives a "next" to one who only wins?
+「では、参ろう。負けの数なら、拙者に並ぶ者はおらぬ。ひとつ、分けてやらねばな」	Then let us go. When it comes to defeats, no one is my equal. I must share one with him.
+「また来たか。何人目だ……いや、数えるのは、やめたのだった」	Another one? What number is this... No. I gave up counting.
+「一手、お手合わせ願いたい。拙者の名は」	I request a bout. My name is...
+「名は要らん。覚えても、二度とは来ない。みな、そうだった」	I need no name. I'd learn it, and you'd never return. They were all like that.
+「なんだよ、感じ悪いな！ 負けてから、泣くなよ！」	What's your problem, pal? Don't come crying when you lose!
+「負ける？ おれが？ ……それは、いい。<b>おれに勝つまで、帰さん</b>。さあ、抜け！」	Lose? Me? ...I like that. <b>No one leaves until they beat me.</b> Now, draw!
+老剣豪の膝が、床についた。刀が手を離れ、からん、と鳴る。長い、長い静けさ。	The old swordsman's knee touched the floor. The sword left his hand and clattered. A long, long silence.
+「……膝が、つめたい。なんだ、これは。床とは、こんなにつめたいものだったのか」	...My knee is cold. What is this? Was the floor always this cold?
+「はは。ははは！ 負けた！ おれが、負けたぞ！ おい、だれか見ていたか！」	Ha. Hahaha! I lost! I actually lost! Hey, did anyone see that?
+「動くなって。ほら、腕、出せよ。……すげえ、古い傷がひとつもねえ。これが、はじめての傷か」	Hold still. C'mon, gimme your arm. ...Whoa, you don't have a single old scar. This is your first one?
+「しみるな。……最後に来た男は、礼をして帰っていった。『また来ます』とは、言わなかった。おれは、ずっとそれを待っていたのだ」	It stings. ...The last man who came bowed and went home. He never said "I'll come again." I've been waiting for it ever since.
+「弱みは、直さずともよい。だが、口に出さねば、だれの鼻にも届かぬぞ」	There is no need to fix a weak point. But if you never voice it, no nose will ever find it.
+「では、次は、いつにする」	So, when shall the next one be?
+「……次？」	...Next?
+「拙者は百度近く負けて、ようやく一度勝った男よ。お主も、一度で済むと思うな。来月の、満月の晩でどうだ」	I lost nearly a hundred times before I finally won once. Do not think you are done after one. Next month, on the night of the full moon?
+「次、か。……いい言葉だな。よし、壁の刀も、みな返そう。持ち主に、こう伝えてくれ。『また来い』と」	"Next," huh. ...It's a good word. All right, I'll give back the swords on the wall, too. Tell their owners this: "Come again."
+嘘つきの法廷	The Court of Liars
+嘘をついた者が、夜ごと連れていかれる法廷。無罪になった者は、いない。	A court where liars are taken, night after night. No one has ever been found innocent.
+石の階段の上に、大きな法廷がある。扉には『嘘をつく者は、入るべし』と刻まれていた。	At the top of a stone staircase stands a great court. On its door was carved: "Let those who lie enter."
+「ご指名だね。ほら、三人とも、足が勝手に動くだろう？」	That means us. See, all three of us, our feet are moving by themselves.
+「私は嘘などつかんよ。この法廷も、昔、私が風船で建てたのだ」	I never tell lies. Why, I built this very court myself, long ago, out of balloons.
+「男爵。いまので、判決が三年のびたよ」	Baron. That one just added three years to the sentence.
+「がはは！ 見ろ、傍聴席の連中。眠ったまま、口を押さえておる。もう何も言うまい、とな」	Gahaha! Look at that lot in the gallery. Sound asleep, with their hands over their mouths. So they'll never say another word.
+「ひとことも、かね。……『おはよう』も、『元気だよ』も？」	Not a single word? ...Not "Good morning"? Not "I'm fine"?
+「『元気だよ』がいちばん多い嘘だからなあ。わしも、毎朝ついておる」	"I'm fine" is the most common lie there is. I tell it every morning, myself.
+「嘘のない街か。静かで、清潔で、……だれも、だれかをかばえない街だね」	A town without lies. Quiet, and clean, and... a town where no one can cover for anyone.
+「では諸君、胸を張りたまえ。嘘つきが、ほんとうのことを言いに行くのだ」	Then chests out, gentlemen. The liars are going in to tell the truth.
+「静粛に。これより、開廷する」	Order. This court is now in session.
+「裁判長、まずは弁明を聞いてくれたまえ。私は、生まれてこのかた」	Your Honor, pray hear my defense. Never in my life have I...
+「嘘だ」	A lie.
+「……まだ、何も言っておらんのだが」	...But I haven't said anything yet.
+「ふふ。でも、言うつもりだったろう？」	Heh heh. You were about to, though.
+「嘘つきが三人とは、都合がよい。<b>判決は、もう決まっている</b>」	Three liars at once. How convenient. <b>The verdict is already decided.</b>
+「なぜ、倒れぬ。嘘は、罪だ。罪でなければ、ならぬのだ」	Why do you not fall? Lying is a crime. It must be a crime.
+「裁判長、三つ聞くぞ。わしの流儀でな。一つ目。お前さん、嘘をついたことは？」	Your Honor, I'll ask you three things. That's how I do it. One: have you ever told a lie?
+「ない」	No.
+「二つ目。人を裁くのは、好きか？」	Two: do you like judging people?
+「……昔、病の床の子に『治る』と言った医者を裁いた。嘘だったからだ。子は、その晩から、窓の外を見なくなった」	...Long ago, I judged a doctor who told a sick child, "You'll get better." Because it was a lie. From that night on, the child stopped looking out the window.
+「三つ目だ。……悔いているか？」	And three. ...Do you regret it?
+「悔いてなど、いない」	I regret nothing.
+目隠しの革ひもが、ひとりでにほどけた。あらわれた両の目が、こうこうと光っている。	The leather blindfold came undone by itself. Beneath it, both eyes were shining brilliantly.
+「おや。光ってるよ、裁判長。……だいじょうぶ。わたしのも、よく光るんだ。大事なことを言うときほどね」	Oh. You're glowing, Your Honor. ...It's all right. Mine glows a lot, too. Mostly when I'm saying something that matters.
+「あの医者は、ふくらませたのだよ。空気でも、人は少しのあいだ、飛べるのだ」	That doctor was filling a balloon, you see. Even on hot air, people can fly for a little while.
+「……判決を、言い渡す。被告は、私。無罪ではない。有罪でもない。……『やり直し』を、命ずる」	...I hereby pronounce judgment. The accused is myself. Not innocent. Nor guilty. ...The sentence is "Try again."
+音のない音楽堂	The Soundless Music Hall
+街の音が、夜ごと消えていく。凍った舞台で、だれかが耳をすませている。	Night by night, the town's sounds disappear. On a frozen stage, someone is listening closely.
+風が吹いても、音がしない。静まりかえった通りの奥に、凍りついた音楽堂があった。	The wind blows, but makes no sound. At the end of a silent street stood a music hall, frozen solid.
+「ゲコッ！ ……あれ。オイラの声、いつもの半分も出てないぞ？」	Ribbit! ...Huh? My voice isn't coming out even half as loud as usual!
+「吸われているのだよ。見なさい。音が、氷の粒になって、落ちてくる」	It is being drawn away. Look. Sounds turn to grains of ice and fall.
+「わたしの歌も、舌の先で凍ってしまうわ。……凍らされるのは、はじめてね」	My songs freeze on the tip of my tongue, too. ...It's my first time being the one frozen.
+「だれだよ、こんなことすんの！ 声がないと、返事もできないだろ！」	Who'd do something like this? With no voice, you can't even answer anybody!
+「粒は、どれも割れていない。ひとつずつ、そっと並べてある。……乱暴者のしわざでは、ないね」	None of the grains are cracked. They've been set out gently, one at a time. ...This is no ruffian's work.
+「そうね。まるで、小さな音をひとつ、聞きのがすまいとしているみたい」	Yes. As if someone were trying not to miss one tiny sound.
+「じゃあ、オイラの出番だな！ 小さい声なら、毎晩、練習してんだ」	Then this is my big moment! I practice quiet voices every night.
+「行きましょう。歌えない舞台ほど、さみしいものはないもの」	Let's go. There's nothing lonelier than a stage where you can't sing.
+「しっ。……足音を、消して」	Shh. ...Quiet your steps.
+青年は、凍った音叉に、じっと耳をあてている。	A young man holds his ear, motionless, against a frozen tuning fork.
+「あ、あのさ！ 街の声、返してくれよ！」	H-hey! Give the town its voice back!
+「声を落として。お願いだ。……いま、とても小さな音が、鳴っているんだ」	Lower your voice. Please. ...Right now, a very small sound is ringing.
+「……聞こえないわ。なにも」	...I can't hear it. Nothing at all.
+「きみたちが、鳴っているからだ。……ごめん。<b>きみたちの音も、もらうよ</b>」	That's because you are ringing. ...I'm sorry. <b>I'll be taking your sounds, too.</b>
+音叉が、かすかに震えている。その音が、だんだん、細くなっていく。	The tuning fork trembles faintly. Its sound grows thinner and thinner.
+「だめだ、消えないで…！ これは、あいつが最後に弾いた音なんだ。もう、これしか、残っていないのに」	No, don't fade...! This is the last note he ever played. It's all I have left.
+「……相棒が、いたのだね」	...You had a partner.
+「ぼくが調律して、あいつが弾く。ずっと、そうだった。最後の夜、一音だけ弾いて、笑って……それきりだ」	I tuned, and he played. It was always that way. On the last night he played one note, and smiled... and that was all.
+音が、消えかける。そのとき、舞台のすみで、とても小さな声がした。	The sound begins to vanish. Just then, from the edge of the stage, came a very small voice.
+「……けろ」	...ribbit.
+「……同じ、高さだ」	...It's the same pitch.
+「わたしの歌も、その高さから始まるのだよ。……さあ、歌姫。続きをたのむ」	My song begins at that same pitch, too. ...Now, songstress. The rest is yours.
+「音はね、しまっておくと消えるの。返すと、続くのよ」	You see, a sound disappears if you put it away. If you answer it, it goes on.
+「……ああ、続いていく。ぼくは、終わりの音だと思っていた。あいつは、ここから、始めるつもりだったんだ」	...Ah, it goes on. I thought it was the last note. He meant to start from here.
+宛先のない郵便局	The Dead Letter Office
+街に、手紙が届かなくなった。古い郵便局の棚で、手紙はみな凍っている。	Letters no longer reach the town. On the shelves of the old post office, they all lie frozen.
+街のはずれに、古い郵便局がある。棚という棚に、凍った手紙が眠っていた。	At the edge of town is an old post office. Shelf upon shelf, frozen letters lay sleeping.
+「チュー！ 見ろよ、手紙の山だ。ラブレターも、請求書も、ぜんぶカチコチだぜ」	Squeak! Look at this, a mountain of mail! Love letters, bills, all frozen stiff!
+「どれも、宛先が削られている。……届けるつもりが、ないのだな」	The addresses have been scraped off every one. ...No one means to deliver them.
+「街に手紙が来なくなって、もうどれほどになる。だれも、待つことをやめてしまった」	How long has it been since the town had any letters? Everyone has given up waiting.
+「待たなくていいなら、楽じゃねえの？ オレっちなんか、返事を書くだけで何年もかかったぜ」	Isn't it easier if you don't have to wait? It took me years just to write one reply!
+「だが、書いたのだろう。何年かかっても」	But you did write it. However many years it took.
+「……まあな。字は、ひでえもんだけどよ」	...I guess. My handwriting's awful, though.
+「わたしは昔、一通の手紙を運んだ。『おはよう』とだけ、書かれていた。……ここは、あの紙と同じ匂いがする」	Long ago I carried a letter. It said only "Good morning." ...This place smells the same as that paper.
+「では、探そう。手紙から折られた身だ。紙の声なら、すこしは聞こえる」	Then let us search. I was folded from a letter. I can hear paper's voice, a little.
+「ほ、本日の受付は、終了しました。明日の受付も、終了しました」	W-we are closed for today. We are also closed for tomorrow.
+「おいおい、じゃあ、いつなら開いてんだよ」	Hey, hey, so when ARE you open?
+「ずっと、終了しました。手紙は、もう届きません。だから、もう、待たなくていいんです」	We are closed for good. No more letters will come. So nobody has to wait anymore.
+「それでも、待っている人がいたら、どうする」	And if someone is waiting all the same?
+「待つから、つらいんです。毎朝、ふたを開けて、からっぽで。……あんな朝は、もう、いりません」	It hurts because you wait. Every morning you open the lid, and it's empty. ...We don't need any more mornings like that.
+「あなたがたにも、封をします。だいじょうぶ。<b>開けなければ、がっかりもしません</b>」	I'll seal you up, too. It's all right. <b>If you're never opened, you're never disappointed.</b>
+「どうして、開けるんですか。からっぽだったら、どうするんです」	Why do you open them? What will you do if they're empty?
+「おまえは、郵便受けなのだな。あの手紙を書いた子の、家の」	You are a mailbox, aren't you? From the house of the child who wrote that letter.
+「……あの子は、街じゅうに『おはよう』と書きました。それから毎朝、わたしのふたを開けて。毎朝、からっぽで」	...That child wrote "Good morning" to the whole town. And opened my lid every morning. And every morning, it was empty.
+「最後の朝、あの子は笑って言いました。『きょうも、まだみたい』。……わたしは、なにも、渡してやれなかった」	On the last morning, the child smiled and said, "Not today either, I guess." ...I had nothing at all to give.
+「おい、いちばん古い棚に、凍ってねえのが一通あるぞ。風で飛んできたみてえだ。宛名は……『おはようの人へ』」	Hey, there's one on the oldest shelf that isn't frozen! Looks like it blew in on the wind. It's addressed to... "The Good Morning Person."
+「それは、わたしの字だ。返事を書いて、風に流した。……何百年も、遅れてな」	That is my handwriting. I wrote a reply and gave it to the wind. ...Hundreds of years late.
+「読もう。『おはよう。あなたの手紙は、街じゅうの人が受け取った。相手なら、ここに大勢いる』」	Let us read it. "Good morning. Your letter reached everyone in town. If you need someone to say it to, there are a great many here."
+「……届いて、いたんですか。あの子の、『おはよう』は」	...It got there? That child's "Good morning"?
+さびついた郵便受けの口が、きい、と開いた。凍った手紙がいっせいにとけて、街の空へ飛んでいく。	With a creak, the rusted slot of the mailbox opened. All at once the frozen letters thawed, and flew off into the sky over town.
+「……集配に、行ってきます。この返事を、最初に。丘の上の、あの子のところまで」	...I'm off on my rounds. This reply goes first. To that child, at the top of the hill.
+忘却の図書館	The Library of Oblivion
+人の一生が、本になって並ぶ図書館。悲しいページだけが、燃えている。	A library where people's lives stand as books. Only the sad pages are burning.
+街の地下に、人の一生が本になって並ぶ図書館がある。今夜は、紙の焦げる匂いがした。	Beneath the town is a library where people's lives are kept as books. Tonight, it smelled of scorched paper.
+「……ここの本、ところどころ、ページがありません。きれいに、焼けています」	...The books here are missing pages, here and there. They've been burned away so cleanly.
+「ほう、わしの本もあるぞ。どれどれ……なんじゃ、忘れたことが、全部書いてあるわい。閉じておこう」	Oho, there's one of mine! Let's see... Why, it has everything I've forgotten. Best close that.
+「灰の匂いだ。嗅ぎなれている。……これは、だれかが、わざと燃やした灰だな」	The smell of ash. I know it well. ...This ash was made on purpose.
+「焼けているのは、泣いているページばかりです。別れた日。言えなかった日」	It's only the pages where people are crying. The days they parted. The days they couldn't say it.
+「忘れれば、楽になるからのう。わしも、よくやる手じゃ」	It's easier once you forget. I do it all the time.
+「楽にはなる。だが、燃えたあとの身は、軽すぎて寒い。千と二回、燃えた私が言うのだ」	Easier, yes. But once burned, you are too light, and cold. So says one who has burned a thousand and two times.
+「わたしは、思い出を預かります。でも、返せるようにしています。……燃やしたら、返せません」	I keep people's memories. But I make sure I can give them back. ...If you burn them, you can't.
+「では、火の始末と行くかの。はて、何をしに来たんじゃったか。……冗談じゃよ」	Then let's go see to that fire. Now, what did we come here for? ...I'm joking.
+「閲覧時間は終わった。……ほう。三人とも、ずいぶん重い本だな」	Reading hours are over. ...Well. All three of you are rather heavy books.
+「ページを、燃やしているのは、あなたですか」	Are you the one who's burning the pages?
+「悲しいページだけだ。燃やせば、人は泣きやむ。私は、それを見た。……どこで見たかは、もう燃えた」	Only the sad ones. Burn them, and people stop crying. I saw it happen. ...Where I saw it has already burned.
+「理由も忘れて、火だけを守っているのか。愚かだな。昔の私に、よく似ている」	You have forgotten the reason, and guard only the fire. Foolish. You are very like who I once was.
+「わしにも似とるぞ。なつかしいのう、いや、忘れたがの」	Like me, too. Brings back memories. Well, no, I've forgotten them.
+「よかろう。おまえたちの涙も、灰にしてやる。<b>一枚ずつ、静かに、忘れてゆけ</b>」	Very well. Your tears, too, shall be ash. <b>Forget. Page by page, quietly.</b>
+「なぜだ。なぜ、そんなに重い本を、抱えたまま立っていられる」	Why? How can you stand there, holding books so heavy?
+「……思い出しました。わたしの棚に、あなたの氷があります。ずっと昔、司書さんが、預けていった思い出」	...I remember now. There's ice of yours on my shelf. A memory a librarian left with me, long ago.
+「私が？ ……覚えがない」	I did? ...I have no such memory.
+シグレが氷を手のひらにのせる。とけたしずくから、だれかの子守歌が、小さく流れだした。	Shigure sets the ice on her palm. From the melting drops, someone's lullaby began, softly, to play.
+「この歌は……。泣いていた、あの子の。母親と別れたページを、私が燃やした。あの子は泣きやんで……この歌も、忘れてしまった」	This song... It belonged to that crying child. I burned the page where the child lost their mother. The child stopped crying... and forgot this song as well.
+「私は、とりかえしのつかないことをした。だから、その日の記録も、燃やしたのだ。……逃げたのだな、私は」	I did something that cannot be undone. So I burned the record of that day, too. ...I ran away, didn't I?
+「燃やさずに、しおりをはさめばよい。読めるときに、また開け。閉じておくのと、失くすのは、ちがう」	Do not burn it. Put in a bookmark. Open it again when you are able. Closing a book is not the same as losing it.
+「わしもな、忘れたふりをしとるだけで、ほんとは全部覚えとる。……今のは、忘れてくれい」	You know, I only pretend to forget. I actually remember everything. ...Now forget I said that.
+「この歌は、お返しします。もう、預からなくても、だいじょうぶそうですから」	I'll give this song back to you. I think it will be all right without me now.
+「……ああ。返却を、たしかに受けつけた。あの子の本の、焼けたページに、書き写すとしよう。歌なら、まだ、間にあう」	...Yes. Your return has been duly accepted. I will copy it onto the burned page of that child's book. For a song, there is still time.
+月が落ちた天文台	The Observatory Where the Moon Fell
+夜空から、月が消えた。丘の上の天文台に、落ちてきたらしい。	The moon has vanished from the night sky. It seems to have fallen on the hilltop observatory.
+ある夜、空から月が消えた。丘の上の天文台の屋根に、大きな穴があいている。	One night, the moon vanished from the sky. There is an enormous hole in the roof of the observatory on the hill.
+「きみたち、見たまえ！ 私の天文台に、月が落ちた！ 屋根の修理代は、学会に請求しよう」	Look, my friends! The moon has fallen on my observatory! I shall bill the Academy for the roof!
+「月が、空にない。……俺は、何を追って走ればよいのだ」	The moon is not in the sky. ...What am I to run after now?
+「我ではないぞ。今度は、くしゃみもしておらぬ」	It was not me. I did not so much as sneeze this time.
+「まだだれも疑っておらんよ。しかしだ、われわれ三人には、共通点がある」	No one's accusing you yet. However! We three do have something in common.
+「私は毎晩、月に電話をした。きみは追いかけた。そしてきみは、焦がした」	I telephoned the moon every night. You chased it. And you scorched it.
+「……つまり、三人そろって、月に迷惑をかけた者ということか」	...In short, all three of us have been a nuisance to the moon.
+「怒って、降りてきたのかもしれぬな」	Perhaps she was angry, and came down.
+「では、あやまりに行こう。電話ではなく、歩いてだ。これは歴史的な『直接訪問』だよ」	Then let us go and apologize. Not by telephone. On foot. This will be a historic in-person visit!
+「あーーっ！ 来た！ やっと来た！ 電話の人と、犬と、くしゃみの人！」	Aaah! You came! You finally came! The phone guy, the dog, and the sneezy one!
+「……犬ではない。狼だ」	...I am not a dog. I am a wolf.
+「き、きみが、月かね？ もしもし、こちらは……」	A-are you the moon? Hello, hello, this is...
+「もしもしじゃない！ ずーっと、なーんにも来なかったんだからね！ あたし、毎晩、待ってたのに！」	Don't you "hello" me! Nobody came for aaages! I was waiting every single night!
+「待て。それは、時計が止まって……」	Wait. That was because the clocks had stopped...
+「言いわけは、あと！ ひまでひまで、落ちてきちゃったんだから。<b>何百年ぶん、まとめて遊んでもらうよ！</b>」	Save the excuses! I got so bored that I fell down here. <b>You owe me hundreds of years of playtime, all at once!</b>
+「はー、楽しかった！ ……じゃなくて、おそい！ 何百年待ったと思ってるの！」	Haa, that was fun! ...I mean, you're LATE! Do you know how many centuries I waited?
+「すまなかった。まさか、月のほうも、待っていてくれたとは」	I am sorry. I never dreamed that the moon was waiting, too.
+「追われるのは、いやではなかったのか」	You did not mind being chased?
+「いやだったら、とっくに雲に隠れてるよ。犬さんが走ると、足音が、空まで聞こえるの。にぎやかで、好き」	If I did, I'd have hidden behind a cloud ages ago. When Mr. Dog runs, I can hear his feet all the way up in the sky. It's lively. I like it.
+「我は、おまえを焦がしたのだぞ。その、肩のところだ」	I am the one who scorched you. There, on your shoulder.
+「これ？ 気に入ってるの。空でこんな模様がついてるの、あたしだけだもん。……ちょっと、熱かったけど」	This? I love it. I'm the only one in the sky with a mark like this. ...It was a bit hot, though.
+「では、あの返事の『0』は、いったい、どういう意味だったのかね」	Then your reply, the "0". What on earth did it mean?
+「あれ？ 『もしもし』の返し方が、わかんなくて。とりあえず、押したの。……切られたく、なかったから」	That? I didn't know how you're supposed to answer "hello." So I just pressed something. ...I didn't want you to hang up.
+三人は並んで頭を下げ、毎晩かならず会いに行くと約束した。月は、ふわりと空へ戻っていく。	The three bowed side by side, and promised to come see her every night without fail. The moon floated softly back up into the sky.
+「おや、受信機が鳴っている。……『1』だ。きみたち、今度こそ、本物の『1』だよ！」	Oh, the receiver is ringing. ...It's a "1"! My friends, this time it's a real "1"!
+終わらない縁日	The Festival That Never Ends
+山の神社に、だれもいない縁日が続いている。どこかで、鈴の音がする。	At a mountain shrine, a festival goes on with nobody there. Somewhere, a small bell rings.
+山の神社の参道に、提灯がともっている。屋台も、飾りもあるのに、客だけがいない。	Lanterns glow along the path to a mountain shrine. There are stalls, and there are decorations. Only the guests are missing.
+「へえ、まだやってる縁日があるとはな。……だが、妙だ。呼びこみの声が、ひとつもしねえ」	Well, a festival that's still open. ...But it's odd. Not a single stall's calling for customers.
+「ここ……知っています。わたしが、赤い実の中で眠っていた、あの縁日です」	This place... I know it. It's the festival where I slept inside the red fruit.
+「太鼓も、置いたままよ。皮が張っておる。だれかが、いつでも鳴らせるようにしてあるわい」	The drum has been left out. Its skin is tight. Someone has kept it ready to be struck at any time.
+「聞こえましたか？ いま、鈴の音と……『もういいかい』って」	Did you hear that? A little bell, and... "Ready or not?"
+「かくれんぼか。百年も続けるにゃ、ちと長い遊びだな」	Hide-and-seek, huh? A hundred years is a bit long for one round.
+「鬼さんは、おとなになって、札を残して帰ったはずなんです。それなのに、だれが、数えているんでしょう」	The seeker should have grown up, left a note, and gone home. So who can be counting?
+「行けばわかる。遊び相手がおるなら、祭りは終わらぬ。終わらせ方も、また、祭りのうちよ」	We shall know when we get there. While there is someone to play with, a festival does not end. And ending it well is part of the festival, too.
+「はい。……わたし、今度は、すぐにお返事をします」	Yes. ...This time, I'll answer right away.
+「もういいかい」	Ready or not?
+「……もう、いいですよ」	...I'm ready.
+「あれ？ お返事が、かえってきた。いつもは、かえってこないのに」	Huh? Somebody answered. Nobody ever answers.
+「おい坊主、そろそろ店じまいの時間だぜ。帰らねえのか」	Hey, kid, it's about closing time. Aren't you going home?
+「帰れないよ。まだ、見つけてないもん。……それにね、もう、ずっと前から、ぼくのほうが隠れてるんだ」	I can't. I haven't found her yet. ...And you know, for a long time now, I've been the one hiding.
+「だれも、探しに来てくれないからさ。ねえ、<b>今度は、ぼくを見つけて！</b>」	Because nobody comes to look for me. Hey, <b>this time, come and find me!</b>
+「あーあ、負けちゃった。……もう、おしまい？ みんな、帰っちゃう？」	Aww, I lost. ...Is it over now? Is everybody going home?
+「そのお面。鬼さんが、いつもかぶっていたものですね。角のところが、ちょっと欠けていて」	That mask. It's the one the seeker always wore. There's a little chip by the ear.
+「うん。あの子、おとなになる日に、ぼくを柱にかけたんだ。『かわりに、見つけてあげて』って」	Yeah. The day he grew up, he hung me on a post. "Find her for me," he said.
+「だから探したよ。毎晩、毎晩。でも、いなかった。ぼく、お面だから、探すの、へたなんだ」	So I looked. Every night, every night. But she wasn't there. I'm a mask, so I'm not good at seeking.
+「いいえ。じょうずでしたよ。だって、わたしは、ここにいます」	No. You were very good at it. Because here I am.
+ホオズキ姫は、そっと手をのばして、お面のほっぺたに触れた。「みいつけた」。鈴が、ちりん、と鳴った。	Lady Hozuki gently reached out and touched the mask's cheek. "Found you." The little bell went ting.
+「……えへへ。見つかっちゃった。見つかるのって、こんなに、うれしいんだ」	...Heehee. You found me. I didn't know being found felt this nice.
+「では、締めの太鼓といこう。いち、に、さん。あの子にも、聞こえるようにな」	Then let us have the closing drum. One, two, three. Loud enough for that child to hear.
+「本日の縁日は、これにて閉店しました。……灯を落とすぜ。足もと、気をつけて帰んな」	That's it for tonight's festival, folks. ...I'm putting out the lights. Watch your step going home.
+「うん！ ばいばい。……ちがった。<b>また明日！</b>」	Yeah! Bye-bye. ...No, that's wrong. <b>See you tomorrow!</b>
+発車しない終着駅	The Terminus That Never Departs
+霧の奥の終着駅。遠い国へ向かう汽車が、何百年も、発車の時刻を待っている。	A terminus deep in the fog. A train bound for a far country has waited centuries for its departure time.
+霧の奥に、古い終着駅がある。灯りのついた客車に、乗客たちが、じっと座っている。	Deep in the fog is an old terminus. In the lamplit carriages, the passengers sit perfectly still.
+「おや。皆さま、旅立ちのお客さまでございますね。ですが、帳簿の日付が……ずいぶんと、古い」	Oh. These must be travelers setting out on their journey. But the date in the ledger is... rather old.
+「葬列を見送って、その先がここか。棺桶の身で、客車を拝むとはな」	We saw off the funeral processions, and this is where they went? Never thought a coffin like me would get to see the train.
+「聞こえるかね。四両目だ。だれかが、調子はずれのラッパを吹いている」	Do you hear it? The fourth carriage. Someone is playing a trumpet, dreadfully out of tune.
+「……待て。あのへたくそな音は、知っている。あいつだ。楽譜を、おれに預けていった男だ」	...Hold on. I know that awful sound. It's him. The man who left his sheet music with me.
+「まだ、発っておられなかったのですね。どなたも、おひとりも」	So you have not left yet. None of you. Not one.
+「一曲目が終わらねば、二曲目は始まらぬ。この汽車は、『別れ』の最後の一音で、止まっているのだ」	Until the first piece ends, the second cannot begin. This train has stopped on the last note of "Farewell."
+「止めたやつが、いるってことだな」	Which means somebody stopped it.
+「ええ。では、ごあいさつに参りましょう。まずは、お名前をうかがわねば」	Indeed. Let us go and pay our respects. First, of course, we must ask for a name.
+「乗車券を拝見。……三名とも、本日の名簿にはない。お引き取り願おう」	Tickets, please. ...None of you three is on today's list. Kindly leave.
+「失礼。車掌どの、こちらの汽車は、いつ発車なさるのでしょう」	Pardon me. Conductor, when does this train depart?
+「全員が、そろいしだいだ。切符が一枚、余っている。名前はあるのに、乗る者が来ない」	As soon as all are aboard. There is one ticket left over. It has a name on it, but its holder has not come.
+「それで、何百年も待ったのか。残りの客を、座らせたまま」	So you waited hundreds of years? With the other passengers sitting there?
+「置いては、ゆけぬ。本官は、一度も、だれひとり、乗せ忘れたことがないのだ」	I cannot leave anyone. This officer has never once, not once, left a passenger behind.
+「これ以上、名簿を乱すなら、実力で排除する。<b>白線の内側まで、下がりなさい！</b>」	If you disrupt the list any further, I will remove you by force. <b>Stand behind the white line!</b>
+「……定刻を、守れなかった。客も、守れなかった。車掌、失格だ」	...I could not keep the schedule. Nor could I keep my passengers. I have failed as a conductor.
+「いいえ。お待ちいただいたのでしょう。……その切符、拝見しても、よろしいですか」	Not at all. You waited, didn't you? ...That ticket. Might I have a look at it?
+車掌は、すり切れた切符を差し出した。ドクロ紳士は、そこに書かれた名前を、長いあいだ見つめていた。	The conductor held out the worn ticket. Sir Skull gazed at the name written there for a long, long time.
+「……ああ。こんな名前でございましたか。すっかり、忘れておりました」	...Ah. So that was my name. I had quite forgotten it.
+「おい。まさか、余ってた切符ってのは」	Hey. Don't tell me that leftover ticket was...
+「お待ちしておりました、お客さま。お席は、ずっと、空けてございます」	We have been expecting you, sir. Your seat has been kept free the whole time.
+「ありがとうございます。ですが、わたくし、ここで途中下車いたします。最後に笑った話を、まだ、書いておりませんので」	Thank you. But I shall be getting off here, mid-journey. I have yet to write down what last made me laugh.
+「途中下車……。そのような客は、はじめてだ。……承知した。はさみを入れよう。いつでも、また乗れるように」	Mid-journey... I have never had such a passenger. ...Understood. I will punch your ticket. So that you may board again, any time.
+「なら、見送りだ。四両目のへたくそ！ 預かった曲を、返してやる。乾杯の歌だ、いっしょに吹け！」	Then it's a send-off. Hey, you with the awful trumpet! Here's your tune back. It's a drinking song, so play along!
+「諸君、起立。二曲目を始めよう。……車掌、発車の合図は、最後の小節で頼む」	All rise, ladies and gentlemen. Let us begin the second piece. ...Conductor, give the signal on the final bar.
+夢のない寝室	The Dreamless Bedroom
+街の人が、だれも夢を見なくなった。古い屋敷の子ども部屋から、子守うたが聞こえる。	No one in town dreams anymore. From the nursery of an old house comes the sound of a lullaby.
+街の人が、夢を見なくなった。眠っても、朝まで、まっくらなだけだという。	The people of the town have stopped dreaming. They sleep, they say, but until morning it's just pitch-dark.
+「屋根の上から見てるとさ、みんなの寝顔が、からっぽなんだ。寝言も、ひとつもない。つまらない夜だよ」	I watch from the rooftops, and all their sleeping faces are blank. Nobody talks in their sleep. It's a boring night.
+「わ、わたしの電球が暗いせいでしょうか……。チカチカして、夢が逃げたんでしょうか」	I-is it because my bulb is dim...? Did I flicker and scare the dreams off?
+「ちがうわ。わたしの粉で眠った人も、同じなの。眠りはあるのに、夢だけがない」	No. It's the same for people put to sleep by my dust. There is sleep, but no dreams.
+「この屋敷だよ。夜ふけに、子守うたが聞こえるって、野良猫たちが言ってた」	It's this house. The stray cats said they hear a lullaby here, late at night.
+「子どもの寝室です。ベッドは、いっぱいあるのに……だれも、いません」	It's a children's bedroom. There are lots of beds, but... nobody's in them.
+「窓に、ひとつも灯りがないわね。……眠れない人の窓なら、灯りがついているはずなのに」	There isn't a light in any window. ...If someone can't sleep, there should be one.
+「あの……奥で、だれかが、まくらを抱いて立ってます。すごく、眠そうです」	Um... in the back, somebody's standing there hugging a pillow. They look really sleepy.
+「眠そうなのに、立ってる？ ……ああ。それは、ぼくのよく知ってるやつだ」	Sleepy, but standing up? ...Ah. That's a feeling I know very well.
+「だ、だめです。起きてちゃ、だめ。よい子は、もう、寝る時間です」	N-no. You mustn't be up. It's already bedtime for good children.
+「あなたが、みんなの夢を食べたの？」	Did you eat everyone's dreams?
+「わるい夢だけ、だったんです。でも、ずっと夜だから、食べつくしちゃって……おなかがすいて、いい夢まで、ひとくち」	Only the bad ones, at first. But it was night for so long, I ate them all up... and I was hungry, so I took one bite of a good one...
+「目の下、まっくろです。……ちゃんと、寝てますか？」	You've got dark circles under your eyes. ...Are you getting any sleep?
+「寝たこと、ありません。ぼくが寝たら、だれが、わるい夢を見張るんですか」	I've never slept. If I sleep, who's going to keep watch for bad dreams?
+「だから、みなさんが寝てください。<b>ねんねん、ころり。……おやすみなさい</b>」	So please, everyone, go to sleep. <b>Hush-a-bye now. ...Good night.</b>
+「うう……。もう、立ってられません。でも、寝たら、だめなんです。だれかが、こわい夢を見ちゃう」	Uuh... I can't stand up anymore. But I mustn't sleep. Somebody will have a scary dream.
+「見張りなら、ぼくがやるよ。夜ふかしは、だれにも負けないんだ。何百年も、練習してきたからね」	I'll keep watch. Nobody beats me at staying up late. I've had centuries of practice.
+「まくらもとは、わたしが照らします。小さい灯りだから、まぶしくないです。……ちょうどいい、って、はじめて思いました」	I'll light up your pillow. I'm just a small light, so I won't be too bright. ...It's the first time I've thought I was just right.
+「粉は、ひとつまみだけ。ひとりにするためじゃないわ。……起きるまで、窓のこちら側にいるから」	Only a pinch of dust. It isn't to leave you alone. ...I'll be here on this side of the window until you wake up.
+「……ほんとに？ ほんとに、起きたとき、いますか？」	...Really? You'll really be here when I wake up?
+「いるわ。だから、目をつぶって」	I will. So close your eyes.
+獏は、生まれてはじめて、眠った。寝息といっしょに、夢が、あぶくになって窓から飛んでいく。	For the first time in its life, the dream-eater slept. With each breath, dreams became bubbles and drifted out the window.
+「ほら、見なよ。パン屋の寝言が聞こえる。……ふふ、また、最後のお客さんの夢だ」	Hey, look. I can hear the baker talking in his sleep. ...Heh, it's the dream about the last customer again.
+「あ……。この子の夢も、ひとつ、浮かんでます。なんの夢でしょう」	Oh... There goes one of this little one's dreams, too. I wonder what it's about.
+「……むにゃ。……みんなで、朝ごはん……。パン、おいしい……」	...Mmm. ...Everyone's having breakfast... The bread's yummy...
+零時一秒前の塔	The Tower at One Second to Midnight
+動きだしたはずの時計塔が、また止まった。針は、零時の一秒前をさしている。	The clock tower had begun to move, and now it has stopped again. The hands point to one second before midnight.
+動きだしたはずの時計塔が、また止まった。針は、零時の、ちょうど一秒前をさしている。	The clock tower had begun to move, and now it has stopped again. The hands point to exactly one second before midnight.
+「……余ではないぞ。ねじは巻いた。日に二度、欠かさずにだ」	...It was not I. I wound it. Twice a day, without fail.
+「わかってるって、王さま。でも街のみんな、また同じところで笑ってる。こだまの舞台に、逆もどりさ」	We know, Your Majesty. But everyone in town is laughing at the same spot again. We're right back on the echo stage.
+「閉館の音楽も、最後の一音の手前で止まってしまったの。『またのお越しを』が、言えないままよ」	The closing music has stopped just before its last note, too. I can't get to "Please visit us again."
+「この塔には、余のほかに、だれもおらぬはず。……いや」	There should be no one in this tower but me. ...No, wait.
+「思いあたることが、おありなのね」	Something has come to mind.
+「針を止めたとき、指の先に、なにかが触れた。過ぎてゆこうとする、小さなものだ。余は……それを、つかんだ」	When I stopped the hands, something brushed my fingertips. Something small, trying to pass by. I... caught it.
+「つかんだまま、忘れてた？ それは怒るよ。ボクなら、舞台の袖で泣いてるね」	And you forgot you were holding it? Oh, she'll be mad. I'd be crying in the wings.
+「ごきげんよう。お静かに願いますわ。ここは、いちばん美しい一秒の、なかですの」	Good evening. I must ask you to be quiet. You are inside the most beautiful second there is.
+「そなたは……あの夜の、最後の一秒か」	You are... the last second of that night?
+「ええ。『行かないで』と、おっしゃったでしょう。わたくしは、選ばれた一秒なのです」	Yes. You said, "Do not go." I am the second that was chosen.
+「なのに、街の針は動きだした。だれも、あなたに、お別れを言わなかったのね」	And yet the town's clocks began to move. And nobody said goodbye to you.
+「……っ。もう一度、止めればよいのです。そうすれば、わたくしは、ずっと、最後の一秒でいられますもの」	...! I need only stop it once more. Then I can be the last second forever.
+「動かないでくださいまし。<b>すべて、このまま。永遠に、零時の一秒前で</b>」	Kindly do not move. <b>Everything stays as it is. One second to midnight, for all eternity.</b>
+「なぜですの……。過ぎてしまえば、わたくしは、だれにも思い出されない、ただの一秒ですのに」	Why...? Once I pass, I'll be just another second that nobody remembers.
+「そなたを止めたのは、余だ。さみしさに、付き合わせた。……すまなかった」	It was I who stopped you. I made you share my loneliness. ...I am sorry.
+「……王さまが、頭を、お下げになるなんて」	...The king himself, bowing his head...
+「だが、忘れたことはない。あの一秒があったから、余は、別れを言う支度ができた。……礼を言う」	But I never forgot you. Because of that one second, I could make ready to say goodbye. ...You have my thanks.
+ぱち、ぱち、ぱち。小さな拍手が、止まった塔にひびいた。	Clap, clap, clap. A small applause echoed through the still tower.
+「いい幕切れだ。ボクはね、大きな拍手より、こういうのを、ずっと覚えてるんだよ」	A good finale. You know, more than the big ovations, it's this kind I remember for years.
+「閉館の時間ね。でも、これは、さよならではないわ。……またの、お越しを」	It's closing time. But this isn't goodbye. ...Please visit us again.
+「一秒は、もどりませんの。……だから、よく見ていらして。いちばん、きれいに過ぎてみせますわ」	A second never comes back. ...So do watch closely. I shall pass more beautifully than any before me.
+彼女が一礼すると、針が動いた。零時の鐘が十二。そして、ひとつ、余計に鳴った。	She curtsied, and the hands moved. The midnight bell rang twelve times. And then once more, for good measure.
+「……あら。過ぎてしまっても、わたくし、ここにおりますのね」	...Oh my. I've passed, and yet here I am.
+光らない灯台	The Lighthouse That Won't Shine
+岬の灯台が、光らなくなって何年もたつ。それでも、だれかがベンチで、海を見ている。	The lighthouse on the cape went dark years ago. Still, someone sits on the bench and watches the sea.
+岬の灯台が、光らなくなって何年もたつ。海はまっくらで、波の音だけが聞こえる。	The lighthouse on the cape went dark years ago. The sea is pitch-black, and there is only the sound of the waves.
+「ここね、風がいつも止まってたの。ベンチに、待ってるひとがいたから。……いまも、とってもしずか」	The wind always stopped here, you know. Because there was someone waiting on the bench. ...It's still so quiet.
+「ぼ、ぼく、この道、知ってます。むかし、門を通した人が、この岬から、舟に乗ったんです」	I-I know this road. A long time ago, somebody I let through the gate took a boat from this cape.
+「奇遇だな。私が、声を聞いた海もここだ。嵐の夜、助けを呼んでいた」	What a coincidence. This is also the sea where I heard a voice. On a stormy night, it was calling for help.
+「その人、『ありがとう』って言って……戻って、こなかったんです。ぼくが、『どうぞ』って言ったから」	They told me "Thank you," and... they never came back. Because I said "Go ahead."
+「ねえ。待ってるひとと、舟のひとと、呼んでた声。……それって、おなじひとのお話じゃないかなあ」	Hey. The one who's waiting, the one in the boat, and the voice that called. ...Couldn't they all be the same story?
+「……三人そろって、ひとつの夜に、声をかけそびれたというわけか。笑えぬ歌だ」	...So the three of us, on one and the same night, each failed to speak up. That is no song to laugh at.
+「と、灯台に行きましょう。あの夜のこと、いちばん近くで見てたはず、です」	L-let's go to the lighthouse. It must have been watching that night, closer than anyone.
+「こ、来ないでください。ぼくは、もう光りません。光ったら、また、だれかが海へ出ちゃう」	D-don't come here. I won't shine anymore. If I do, somebody will go out to sea again.
+「あ、あの夜の舟を、見てたんですか」	W-were you watching the boat that night?
+「ぼくが光っていたから、海へ出たんです。それで、雷に打たれて、ぼくが消えたから……帰れなかったんです」	They went out to sea because I was shining. And then lightning struck me and I went out, so... they couldn't get home.
+「どっちも、あなたのせいにしちゃったの？」	You decided both of those were your fault?
+「待て、灯台。あの声の主のことなら、私が――」	Wait, lighthouse. If it is the owner of that voice you mean, I...
+「聞きたくない！ <b>まっくらでいいんです。だれも、どこへも、行かなければいい！</b>」	I don't want to hear it! <b>It's fine if it's dark! It's fine if nobody ever goes anywhere!</b>
+「どうして、照らそうとするんですか。ぼくは、一度、消えたんですよ」	Why are you trying to light me? I'm the one who went out.
+「聞け。あの声の主は、自力で岸に上がった。私は、本人から聞いた。広場で、石のかわりに、礼を言われた」	Listen. The owner of that voice made it to shore alone. I heard it from their own lips. In the square, instead of a stone, they gave me thanks.
+「……生きて、る？」	...They're... alive?
+「向こう岸でな。だが、帰る道がわからぬまま、年をとった。暗かったからだ」	On the far shore. But they grew old there, not knowing the way home. Because it was dark.
+「と、とまれ！ ……じ、自分のせいにするのは、そこで、とまれ、です！」	S-stop! ...B-blaming yourself: that stops here!
+「だいじょうぶ？ さむくない？ ……ずっと、ひとりで立ってたのね。こんどは、ちゃんと声をかけるわ」	Are you all right? Aren't you cold? ...You've been standing here alone this whole time. This time, I'll be sure to say hello.
+「飛べとは言わぬ。光れ。それだけで、帰れる者がいる」	I do not tell you to fly. Shine. That alone will bring someone home.
+灯室の奥で、小さな稲妻がはじけた。光が、海をすべっていく。いちばん遠い波の上に、小舟がひとつ、見えた。	Inside the lamp room, a little bolt of lightning sparked. The light swept over the sea. On the farthest wave, a small boat came into view.
+「あ……。ベンチのひと、立ちあがった。手、ふってる」	Oh... The one on the bench stood up. They're waving.
+「お、おかえりなさい！ ……言えました。ぼく、やっと、言えました」	W-welcome home! ...I said it. I finally, finally said it.
+「……ただいま、って、聞こえました。いま、ぼくに、言ったんでしょうか。……もうすこし、光っていても、いいかな」	...I heard them say "I'm home." Did they just say that to me? ...Maybe I can shine a little longer.
+消し忘れた火の森	The Forest of Unquenched Fire
+森が燃えている。何十年も、消えることなく。火の中で、だれかが手を振っている。	The forest is burning. For decades, without ever going out. Someone is waving from inside the flames.
+森が燃えている。何十年も、消えることなく。街の人は、だれも近づかない。	The forest is burning. For decades, without ever going out. No one from town goes near it.
+「この煙……。知ってる味だわ。アタシが最初に食べた、たき火と同じ。さびしい味よ」	This smoke... I know the taste. It's the same as the first campfire I ever ate. It tastes lonely.
+「ねえ、右目で見るとね、火の中で、だれかが手を振ってるの。おーい、って」	Hey, when I look with my right eye, somebody's waving in the fire. Like, heeey!
+「うん。聞こえるの。とっても大きな声で、笑ってる。でも……」	Yes. I hear it. It's laughing, in a great big voice. But...
+「でも？」	But?
+「その下にね、もうひとつ、小さい声があるの。小さすぎて、まだ、聞きとれない」	There's another voice under it, a little one. It's so small I can't make it out yet.
+「山火事は、泣き声の味しかしないのよ。……でも、行きましょ。食べ残しの、後始末だわ」	A forest fire only ever tastes like crying. ...But let's go. I should clean up what I left on my plate.
+「帰る場所の火は、ボクが守るの。迷子の火だって、おんなじだよ」	I look after the fire that people come home to. A lost fire is no different.
+「おーい！ ここだよ、ここー！ ははっ、来た来た！ やっと来てくれた！」	Heeey! Over here, over here! Haha, you came, you came! Somebody finally came!
+「ボクたちを、待ってたの？」	Were you waiting for us?
+「ん？ ……ああ、ちがうのか。いいや、だれでもいい！ 座って、座って！ 歌おうぜ、朝まで！」	Hm? ...Oh, you're not them. Ah, who cares! Sit down, sit down! Let's sing till morning!
+「アンタ、うしろを見なさい。森が、まるごと燃えてるのよ」	Look behind you. The whole forest is on fire.
+「だって、遠くからも見えるように、しないとさ。『また来るね』って、言ってたんだ。だから、もう少しだけ、大きく」	Well, they've gotta be able to see it from far away, right? They said "We'll come again." So just a little bigger...
+「……ねえ。もうひとつの声、なんて言ってるの？」	...Hey. What's the other voice saying?
+「<b>ほら、もっと近くへ！ もっと、もっと大きく燃えるから！ 今度は、消し忘れないでくれよ！</b>」	<b>Come on, closer! I'll burn bigger and bigger! Just don't forget to put me out this time!</b>
+「おーい……。ここ、だよ……。まだ、見えるかな。もっと、大きく、しないと……」	Heeey... Over here... Can you still see me? I've gotta get bigger...
+「……聞こえた。小さいほうの声。『さむいよ』って、言ってる」	...I heard it. The little voice. It's saying "I'm cold."
+「さむい？ オレが？ ……こんなに、燃えてるのに？ ……ああ。そうだ。ずっと、さむかったんだ」	Cold? Me? ...When I'm burning this much? ...Oh. That's right. I was cold the whole time.
+ヒダネコが、火のとなりに、ころんと丸くなった。	Embercat curled up in a ball right beside the fire.
+「大きくなくても、帰ってこられるよ。ボク、そういう火を知ってるもん。かまどの、ちいさいやつ」	They can come home even if you're not big. I know a fire like that. A little one, in an oven.
+「小さくて、いいのか？ ……見えなく、ならないかな」	Is it okay to be small? ...Won't they lose sight of me?
+「見えるよ。ここにいるって、知ってる人にはね」	They'll see you. If they know you're here.
+火は、どんどん小さくなった。森の夜が、ひさしぶりに暗くなり、まんなかに、手をかざせる大きさのたき火が残った。	The fire grew smaller and smaller. For the first time in years, night fell in the forest, and at its heart was left a campfire just big enough to warm your hands.
+「ちょっと味見。……うん。甘くなったわ。だれかと囲んでる火の味ね」	Just a taste. ...Mm. It's gotten sweet. That's how a fire tastes when you share it.
+「いい噂、ひとつできたの。『森のたき火は、朝まで、つきあってくれる』って」	There's a nice new rumor. "The campfire in the forest will stay up with you till morning."
+「……へへ。じゃあ、歌おうぜ。朝まで。それで、朝になったらさ。……今度は、いっしょに連れてってくれよ」	...Heh heh. Then let's sing. Till morning. And when it's morning... this time, take me with you.

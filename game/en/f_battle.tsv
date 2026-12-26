@@ -1,0 +1,330 @@
+3ターン以内に勝つ	Win within 3 turns
+共鳴カードを4枚使う	Play 4 Resonant cards
+階段を3段つなげる	Chain 3 Stairs
+HPを減らされずに勝つ	Win without losing HP
+決戦前の差し入れ HP+⟦0⟧	A gift before the showdown: HP +⟦0⟧
+幕が上がる。今夜のお題は――<br>	The curtain rises. Tonight's challenge is...<br>
+⟦1⟧</b><br>こなせば、お宝がひとつ贈られる。	⟦1⟧</b><br>Meet it, and you'll be given one Treasure.
+幕を開ける	Raise the Curtain
+花火が炸裂！	The firework goes off!
+主には<b>◆の守り</b>がある。弱点を3回突けばダウンだ。守りはターンをまたいでも減ったままだぞ。	The Master has <b>◆ Guards</b>. Hit its weakness 3 times for a Down. Broken guards stay broken between turns.
+それと、主にはそれぞれ<b>癖</b>がある。上の「癖」を押せば確かめられる。HPが半分を切ると本気を出すぞ。	Also, each Master has its own <b>quirk</b>. Tap “Quirk” above to check it. Below half HP, it gets serious.
+戦闘だ。カードは一度押して選び、もう一度押すと使う。敵を押せば狙いを変えられる。	It's a battle. Tap a card to select it, and tap again to play it. Tap an enemy to change your target.
+左の<b>サイコロ</b>が今ターンの出目。同じ数字のカードは<b>黄色く共鳴して0コスト</b>になる。	The <b>die</b> on the left is this turn's roll. Cards with the same number <b>glow yellow, Resonate, and cost 0</b>.
+敵の名前の横にあるのが<b>弱点属性</b>。突けばダウンし、エナジーと手札が増えて連続で動けるぞ。	Beside each enemy's name is its <b>weakness</b>. Hit it for a Down, and you gain Energy and a card to keep going.
+出目が気に入らない？ なら<b>サイコロを押して「ひねる」</b>といい。エナジー1で出目がひとつ増える。6の次は1だ。	Don't like the roll? Then <b>tap the die to Twist it</b>. For 1 Energy, the roll goes up by one. After 6 comes 1.
+慣れてきたね。<b>前より大きい数字</b>のカードを続けて出すと「階段」がつながり、1段ごとに威力が20%ずつ増すぞ。	You're getting the hang of it. Keep playing cards with <b>higher numbers than the last</b> to form “Stairs,” and your power grows by 20% per step.
+並べる順番ひとつで、結果は大きく変わる。	The order you play them in can change everything.
+相性	Guide
+<button class="twb" data-a="twist" aria-label="出目をひねる">	<button class="twb" data-a="twist" aria-label="Twist the roll">
+ターン終了	End Turn
+お題：⟦0⟧	Goal: ⟦0⟧
+戦闘	Battle
+癖：⟦0⟧	Quirk: ⟦0⟧
+弱⟦5⟧	Weak ⟦5⟧
+撃破</b>	Defeated</b>
+相性と癖	Matchups & Quirks
+右の属性が、左の属性に強い。<br>同じ属性どうしはダメージ半減。<br>斬は等倍。	Each element on the right beats the one on its left.<br>Damage is halved against the same element.<br>Slash is always neutral.
+<b>属性ごとの癖</b>（ダウンさせれば防げる）<br>炎：怒って攻撃力が上がり続ける<br>氷：次の手札を1枚凍らせる<br>雷：3回連続で攻撃<br>風：次に引く枚数を1枚減らす<br>呪：こちらの攻撃力を下げる	<b>Quirks by element</b> (a Down prevents them)<br>Fire: gets angry, its attack keeps rising<br>Ice: freezes 1 card in your next hand<br>Bolt: attacks 3 times in a row<br>Wind: you draw 1 card fewer next turn<br>Hex: lowers your attack
+凍	Ice
+怒	Rage
+が燃えた	 burned
+焚書！ 山札が<b>⟦0⟧枚</b>燃え、主の炎が強くなった<br>	Book Burning! <b>⟦0⟧ cards</b> in your deck burned, and the Master's fire grew<br>
+弱点を突いたターンのあとは、燃えない	Nothing burns after a turn in which you hit a weakness
+新月	New Moon
+半月	Half Moon
+満月	Full Moon
+赤ずきん	Red Riding Hood
+ピノキオ	Pinocchio
+人魚姫	The Little Mermaid
+白雪姫	Snow White
+シンデレラ	Cinderella
+狼が来る！	The wolf is coming!
+足音が近づいた	Footsteps draw near
+足音が遠ざかった	Footsteps back off
+潮が引いた	The tide went out
+嘘を見やぶった！	You saw through the lie!
+ほんとうだった	It was the truth
+棺にひび！	The coffin cracked!
+ページが破れた！	The page tore!
+灰をかぶった	Covered in ash
+狼の一撃！	The wolf strikes!
+大波！	A great wave!
+十二の鐘！ <b>12枚目</b>の札は効き目3倍|そのあとは灰で半分。弱点を突いていれば、灰はかぶらない	The Twelve Bells! The <b>12th card</b> has 3x effect|After that, ash halves your cards. Hit a weakness and there's no ash
+十二の鐘！ 鐘が<b>2つずつ</b>鳴る|とっておきの札を、合わせよう	The Twelve Bells! They ring <b>two at a time</b>|Time your best card to match
+つぎはぎのお話！ <b>2ターンごと</b>に癖と弱点が変わる|弱点を突くと、そのターンはページが破れる	The Patchwork Tale! Quirk and weakness change <b>every 2 turns</b>|Hit a weakness and the page tears for that turn
+つぎはぎのお話！ <b>二つのお話</b>がまざった|弱点は、はじめに書かれたお話のもの	The Patchwork Tale! <b>Two tales</b> are mixed|The weakness belongs to the tale written first
+寄り道の花！ 手札に<b>花</b>がまざった|HPが回復するが、3つで狼が来る。弱点を突くと遠ざかる	Wayside Flowers! A <b>flower</b> joined your hand|It restores HP, but at 3 the wolf comes. Hit a weakness to drive it back
+寄り道の花！ 花が<b>2枚</b>になった|つみすぎに、ご用心	Wayside Flowers! Now <b>two flowers</b>|Take care not to pick too many
+のびる鼻！ 主の予告は、<b>ときどき嘘</b>|嘘のたびに鼻がのび、ダメージが通りやすくなる	The Growing Nose! The Master's announcement is <b>sometimes a lie</b>|Each lie makes its nose grow, and damage gets through more easily
+のびる鼻！ 予告は<b>いつも嘘</b>|攻撃と言えば守り、守りと言えば攻撃だ	The Growing Nose! The announcement is <b>always a lie</b>|Attack means guard, and guard means attack
+満ち潮！ <b>水かさ以下の数字</b>の札は沈む|効き目が半分。弱点を突くと、潮が2引く	High Tide! Cards <b>at or below the water level</b> sink|Their effects are halved. Hit a weakness to lower it by 2
+満ち潮！ 水かさが<b>2ずつ</b>上がる|弱点を突いて、引かせよう	High Tide! The water rises <b>2 at a time</b>|Hit a weakness to push it back
+七つの椅子！ 使った数字の<b>合計を7か14</b>に|ちょうどで棺が開き、1.5倍通る	The Seven Chairs! Make your numbers <b>total 7 or 14</b>|Hit it exactly to open the coffin for 1.5x damage
+七つの椅子！ 棺の守りが<b>3分の1</b>まで固くなった|弱点でひび、合計7で全開	The Seven Chairs! The coffin now cuts damage to <b>a third</b>|A weakness cracks it. A total of 7 opens it
+十二時！ 次の札は3倍	Midnight! Next card is 3x
+鐘 ⟦0⟧/12⟦1⟧	Bells ⟦0⟧/12⟦1⟧
+ 灰で半分	 Ash: half
+ページは破れている	The page is torn
+足音 ⟦0⟧⟦1⟧	Steps ⟦0⟧⟦1⟧
+鼻 +⟦0⟧% ⟦1⟧	Nose +⟦0⟧% ⟦1⟧
+本当の予告	True move
+予告は嘘	It's a lie
+嘘かも	Maybe a lie
+大波が来る ⟦0⟧以下は沈む	Wave coming, ⟦0⟧ or less sink
+水かさ ⟦0⟧ ⟦1⟧以下は沈む	Water ⟦0⟧, ⟦1⟧ or less sink
+潮は引いている	The tide is out
+棺が開いた 1.5倍	Coffin open 1.5x
+⟦0⟧合計 ⟦1⟧/⟦2⟧	⟦0⟧Total ⟦1⟧/⟦2⟧
+ひび 	Cracked 
+ねんねんころり	Hush-a-bye
+発車！	Departing!
+停車中	Held
+みいつけた！	Found you!
+もっと上！	Higher!
+もっと下！	Lower!
+弱	Weak 
+ダウン中	Down
+汽車 	Train 
+狼 	Wolf 
+大波 	Wave 
+大技 	Big hit 
+攻撃 	Attack 
+力を溜める	Charging up
+守り	Guard
+呪い	Curse
+防⟦0⟧	Bk ⟦0⟧
+弱体	Weak
+回復なし	No healing
+回復⟦0⟧	Heals ⟦0⟧
+おかわり⟦0⟧	Eats ⟦0⟧
+おかわりなし	Nothing to eat
+見切り ⟦0⟧	Seen ⟦0⟧
+罪の数字 ⟦0⟧	Condemned ⟦0⟧
+音が戻った	Sound is back
+あと⟦0⟧枚	⟦0⟧ left
+焚書 ⟦0⟧枚	Burns ⟦0⟧
+燃えない	Won't burn
+火 ⟦0⟧枚 残すと-⟦1⟧	Fire ×⟦0⟧, keep: -⟦1⟧
+火の気なし	No fire
+光がさす 次のターンも	Lit, next turn too
+光がさす	Lit
+時が動く	Time moves
+停止中 終えると攻撃↑	Stopped, end: attack↑
+停止中	Stopped
+眠り ⟦0⟧人	Asleep: ⟦0⟧
+みんな起きている	All awake
+発車まで⟦0⟧ ⟦1⟧	Departs in ⟦0⟧ ⟦1⟧
+止める⟦0⟧/2	Stop ⟦0⟧/2
+見つけた！	Found it!
+⟦0⟧に隠れている	Hiding in ⟦0⟧
+どこかな ⟦0⟧〜⟦1⟧	Where? ⟦0⟧–⟦1⟧
+済	Used
+ひねる	Twist
+無料	Free
+来る？</b>	Incoming?</b>
+来る⟦1⟧</b>	Incoming ⟦1⟧</b>
+攻撃UP ⟦0⟧	Attack Up ⟦0⟧
+呪い ⟦0⟧	Curse ⟦0⟧
+階段⟦0⟧	Stairs ⟦0⟧
+奥義	Ultimate
+<b>封がされている</b> 使うまで中身はわからない	<b>It's sealed</b>. You won't know what it is until you play it
+<b>⟦0⟧</b> 糸で縛られている。弱点を突けば切れる	<b>⟦0⟧</b> is bound by thread. Hit a weakness to cut it
+⟦0⟧⟦1⟧ダメージ⟦2⟧⟦3⟧⟦4⟧	⟦0⟧⟦1⟧ damage⟦2⟧⟦3⟧⟦4⟧
+弱点！</b>	Weakness!</b>
+ 半減	 Halved
+見切られている</b>	Seen through</b>
+罪：自分に⟦0⟧</b>	Sin: ⟦0⟧ to you</b>
+<b>音が消えた。</b>もう札を使えない	<b>Sound has vanished.</b> No more cards this turn
+<b>⟦0⟧より大きい数字</b>で階段がつながる	<b>Higher than ⟦0⟧</b> continues the Stairs
+カードを選ぶ	Choose a card
+山札 ⟦0⟧	Deck ⟦0⟧
+⟦1⟧⟦2⟧捨札 ⟦3⟧	⟦1⟧⟦2⟧Discard ⟦3⟧
+疲労 ⟦0⟧　	Tired ⟦0⟧, 
+燃 ⟦0⟧　	Burned ⟦0⟧, 
+封	✉
+中身は<br>わからない	Contents<br>unknown
+消	Mute
+罪	Sin
+ここ	Here
+七！	7!
+灰	Ash
+沈	Sunk
+花	Flower
+眠	Zzz
+火	Fire
+偽	Fake
+半減	Half
+全体 	All 
+乱れ 	Rand. 
+<br>(出目×⟦0⟧)	<br>(Roll×⟦0⟧)
+<br>毒⟦0⟧	<br>Poison ⟦0⟧
+<br>HP吸収	<br>Drain HP
+<br>+防御の値	<br>+Block
+<br>必ず階段	<br>Stairs
+<br>ダウンに2倍	<br>2x vs. Down
+<br>エナジー+1	<br>Energy +1
+<br>HP⟦0⟧回復	<br>Heal ⟦0⟧
+<br>奥義+⟦0⟧%	<br>Ult. +⟦0⟧%
+<br>⟦0⟧枚引く	<br>Draw ⟦0⟧
+<br>弱体	<br>Weaken
+<br>防御⟦0⟧	<br>Block ⟦0⟧
+<br>ダメージ	 dmg
+針は止まったまま	The hands stay stopped
+花ざかり！ 主のHPが回復した<br>	Full Bloom! The Master restored HP<br>
+弱点を突いたターンは、回復しない	It won't on a turn you hit a weakness
+発車時刻！ 数字が<b>0</b>になると汽車が突っこむ<br>	Departure Time! At <b>0</b>, the train charges<br>
+弱点の札を<b>2枚</b>使ったターンは、数字が進まない	The countdown holds on a turn you play <b>2</b> weakness cards
+めぐる木馬！<br>	The Turning Carousel!<br>
+札を使うたび、残りの手札の数字が進む	Each card you play moves your other cards' numbers up
+逆鱗 攻撃↑	Wrath: attack↑
+弱点が変わった	The weakness changed
+月蝕！ 共鳴できない<br>	Eclipse! You can't Resonate<br>
+弱点を突くと、月が戻る	Hit a weakness to bring back the moon
+いかさま！	Sleight of hand!
+消音！ 使える札は、1ターンに<b>⟦0⟧枚</b>まで<br>	Mute! Only <b>⟦0⟧ cards</b> per turn<br>
+弱点を突くと、音が戻る	Hit a weakness to bring back sound
+飛び火！ 札<b>⟦0⟧枚</b>に火がついた<br>	Flying Sparks! <b>⟦0⟧ card(s)</b> caught fire<br>
+効き目は1.5倍。使わずに終えると、やけどする	1.5x effect. End the turn without using it and you get burned
+闇夜！ 暗いあいだは<b>手札の数字</b>も見えない<br>	Dark Night! In the dark, <b>your hand's numbers</b> are hidden too<br>
+弱点を突けば、光がさす	Hit a weakness to shed light
+闇夜！ 主の<b>次の行動</b>が見えない<br>	Dark Night! You can't see the Master's <b>next move</b><br>
+弱点を突くと、次のターンの終わりまで光がさす	Hit a weakness for light until the end of the next turn
+止まった針！<br>	The Stopped Hands!<br>
+時を止めたままターンを終えると、主の<b>攻撃が上がる</b>	End a turn with time stopped and the Master's <b>attack rises</b>
+止まった針！ <b>出目も手札も</b>そのまま残る<br>	The Stopped Hands! <b>The roll and your hand</b> stay as they are<br>
+弱点を突いたターンのあとは、時が動く	Time moves after a turn in which you hit a weakness
+子守うた！ <b>⟦0⟧</b>が眠ってしまった<br>	Lullaby! <b>⟦0⟧</b> fell asleep<br>
+札の効き目が半分になる。弱点を突くと、目をさます	Their cards have half effect. Hit a weakness to wake them
+</b>と<b>	</b> and <b>
+もういいかい	Ready or not?
+かくれんぼ！ 主が<b>どれかの数字</b>に隠れた<br>	Hide-and-Seek! The Master hid in <b>one of the numbers</b><br>
+同じ数字の札を使えば見つかる。弱点を突くと、場所がわかる	Play a card with that number to find it. Hit a weakness to learn where it is
+満ち欠け！ 新月は<b>守りが固く</b>、満月は<b>狙い目</b><br>	Wax and Wane! <b>Tough</b> at new moon, <b>vulnerable</b> at full moon<br>
+満月は攻撃も強い。大技は満月にぶつけよう	Its attack is stronger at full moon, too. Save your big hits for then
+焚書！ 毎ターン、山札が<b>1枚</b>燃える<br>	Book Burning! <b>1 card</b> in your deck burns each turn<br>
+封かん！ 札<b>⟦0⟧枚</b>が封筒へ<br>	Sealed Letters! <b>⟦0⟧ cards</b> went into envelopes<br>
+弱点を突くと、封が開く	Hit a weakness to break the seals
+判決！ 数字の<b>⟦0⟧</b>は罪となった<br>	Verdict! The number <b>⟦0⟧</b> is condemned<br>
+その数字の札を使うと、傷を負う	Playing a card with that number hurts you
+操り糸！ 手札⟦0⟧枚が縛られた<br>	Puppet Strings! ⟦0⟧ card(s) bound<br>
+弱点を突けば、糸は切れる	Hit a weakness to cut the threads
+防御	Block
+羽を貫いた！	Pierced the feathers!
+「まだ、おしまいに、しないで！」<br>	“Don't let it be The End yet!”<br>
+アリスが立ち上がった	Alice got back up
+撃破	Defeated
+いかさま！ 札<b>1枚</b>の数字がすり替わった|弱点を突くと、次のターンはすり替わらない	Sleight of Hand! <b>1 card's</b> number was swapped|Hit a weakness and nothing is swapped next turn
+いかさま！ <b>2枚</b>ずつすり替わる|弱点を突くと、次のターンは防げる	Sleight of Hand! Now <b>2 at a time</b>|Hit a weakness to prevent it next turn
+凍る指先！ 札が<b>1枚</b>凍った|弱点を突けば、氷は割れる	Freezing Fingertips! <b>1 card</b> froze|Hit a weakness to shatter the ice
+凍る指先！ <b>2枚</b>ずつ凍る|弱点を突けば、氷は割れる	Freezing Fingertips! Now <b>2 at a time</b>|Hit a weakness to shatter the ice
+月蝕！ <b>3ターンごと</b>に出目が隠れる|弱点を突けば、月は戻る	Eclipse! The roll is hidden <b>every 3 turns</b>|Hit a weakness to bring back the moon
+月蝕！ <b>2ターンごと</b>に出目が隠れる|弱点を突けば、月は戻る	Eclipse! The roll is hidden <b>every 2 turns</b>|Hit a weakness to bring back the moon
+逆鱗！ 毎ターン<b>攻撃が上がる</b>|弱点を突いたターンのあとは、上がらない	Dragon's Wrath! Its <b>attack rises</b> each turn|It won't after a turn in which you hit a weakness
+逆鱗！ 攻撃の上がり方が<b>2倍</b>になった|弱点を突いて、しずめよう	Dragon's Wrath! Its attack rises <b>twice as fast</b>|Hit a weakness to calm it
+羽の衣！ 毎ターン、最初の一撃が<b>半分</b>になる|弱点の札なら、羽を貫く	Robe of Feathers! The first hit each turn is <b>halved</b>|Weakness cards pierce the feathers
+羽の衣！ 引く札が<b>1枚減る</b>|弱点を突いたターンのあとは減らない	Robe of Feathers! You draw <b>1 card fewer</b>|Not after a turn in which you hit a weakness
+賽は投げられた！ <b>出目で弱点が変わる</b>|賽をひねると、弱点も変わる	The Die Is Cast! <b>The roll changes its weakness</b>|Twist the die to change it again
+賽は投げられた！ <b>氷と月蝕</b>が加わった|弱点を突けば、どちらも消える	The Die Is Cast! <b>Ice and Eclipse</b> were added|Hit a weakness to clear both
+種が割れた 次は防ぐ	Exposed, safe next turn
+すり替えなし	No swaps
+いかさま ⟦0⟧枚	Swaps ⟦0⟧
+氷 ⟦0⟧枚	Frozen ⟦0⟧
+氷はない	No ice
+月蝕まで ⟦0⟧	Eclipse in ⟦0⟧
+逆鱗しずまる	Wrath calmed
+逆鱗 次に+⟦0⟧%	Wrath: next +⟦0⟧%
+羽の衣 なし	No feathers
+羽の衣 最初は半分	Feathers: first hit half
+ひねると弱点も変わる	Twist changes weakness
+氷が割れた！	The ice shattered!
+月が戻った！	The moon is back!
+火が消えた	The fire's out
+目がさめた！	Everyone woke up!
+⟦0⟧に隠れてる！	It's hiding in ⟦0⟧!
+封が開いた！	The seals broke!
+糸が切れた！	The threads snapped!
+糸で縛られている<br>	It's bound by thread<br>
+弱点を突くか奥義を使えば、糸は切れる	Hit a weakness or use an Ultimate to cut it
+音が消えている<br>	Sound has vanished<br>
+このターンは、もう札を使えない	You can't play any more cards this turn
+エナジーが足りない	Not enough Energy
+棺が開いた！	The coffin opened!
+発車を止めた！	Stopped the train!
+階段 +⟦0⟧%	Stairs +⟦0⟧%
+急停車！	Emergency stop!
+溜め阻止！	Charge broken!
+見切った	Seen through
+見切り！ ダメージが半分になった<br>	Seen Through! Damage was halved<br>
+ちがう属性か、援の札をはさもう	Play a different element or an Aid card in between
+⟦0⟧ヒット	⟦0⟧ hits
+合計 <b>⟦1⟧</b>	Total <b>⟦1⟧</b>
+防御+	Block +
+攻撃UP	Attack Up
+十二時の鐘！	The bells of midnight!
+アンコール！	Encore!
+本気だ！	It's serious now!
+主の癖「⟦0⟧」<br>	Master's quirk: “⟦0⟧”<br>
+全員ダウン	All Enemies Down
+総攻撃	All-Out Attack
+全員で一斉にたたみかける	Everyone strikes at once
+勧誘	Recruit
+1体に話しかけ、成功すれば戦闘終了	Talk to one. If it works, the battle ends
+まだ動く	Keep Going
+カードを使い続ける	Play more cards
+総攻撃</b>	All-Out Attack</b>
+誰を誘う？	Recruit Whom?
+性格 ⟦0⟧⟦1⟧	⟦0⟧⟦1⟧
+・共鳴アップ	, Resonance up
+・新しい仲間	, new companion
+怒らせてしまった！	You made it angry!
+奥義はゲージが満タンで使える	The Ultimate needs a full gauge
+紅蓮乱舞	Crimson Frenzy
+氷華葬送	Frozen Requiem
+万雷喝采	Thunderous Ovation
+天翔烈風	Skyrending Gale
+常闇蝕葬	Endless Eclipse
+月蝕で出目が見えない	The eclipse hides the roll
+ひねるのは1ターンに⟦0⟧回	You can Twist ⟦0⟧ time(s) per turn
+おまかせ中	Auto On
+おまかせ	Auto
+おまかせ：札を自動で出す<br>	Auto: cards play themselves<br>
+主との戦いでは、自分の手で	Against a Master, you play by hand
+自分で札を出す	You play the cards yourself
+<b>はじめ</b><br>⟦0⟧<br><br><b>HP半分以下</b><br>⟦1⟧	<b>At first</b><br>⟦0⟧<br><br><b>At half HP or less</b><br>⟦1⟧
+0コストのカードが残っている<br>	You still have 0-cost cards<br>
+もう一度押すとターン終了	Tap again to end the turn
+おかわり！ 手札を⟦0⟧枚食べて回復した<br>	Second Helpings! It ate ⟦0⟧ card(s) and restored HP<br>
+手札を使い切れば、回復しない	Use up your hand and it can't
+やけど -	Burned -
+攻撃上昇	Attack rose
+嘘だった！ 鼻がのびた	It was a lie! Its nose grew
+防いだ	Resisted
+凍結	Freeze
+突風	Gust
+攻撃低下	Attack Down
+怒り	Rage
+溜め…	Charging...
+「キミは、何度負けても振り直した。そうだろう？」<br>	“However often you lost, you rolled again. Didn't you?”<br>
+ダイス卿の賽で、立ち上がった	Lord Dice's die put you back on your feet
+経験値 <b>⟦3⟧</b>　コイン <b>⟦4⟧</b><br>	XP <b>⟦3⟧</b>, Coins <b>⟦4⟧</b><br>
+夜を奪還	Night Reclaimed
+勝利	Victory
+経験値は、いつもの仲間に届く	XP goes to your usual companions
+控えにも経験値の半分が入る	Your bench gets half the XP, too
+覚醒！	Awakened!
+戦利品	Spoils
+お題達成	Challenge Met
+お題は果たせなかった…	You didn't meet the challenge...
+外伝 踏破	Side Story Cleared
+最後の一行	The Last Line
+夜明け前	Before Dawn
+⟦0⟧⟦1⟧を⟦2⟧踏破した！<br>	⟦0⟧You cleared ⟦1⟧⟦2⟧!<br>
+速さ＝残りターン、余力＝残りHP、武勇＝強敵とお題	Speed = turns left, Vigor = HP left, Valor = Elites and challenges
+<br>評価と残り⟦5⟧ターンのボーナスほか、コイン<b>⟦6⟧枚</b>⟦7⟧	<br>With bonuses for your grade and ⟦5⟧ turns left, you got <b>⟦6⟧ coins</b>⟦7⟧
+深さ⟦0⟧で	 at Depth ⟦0⟧
+速さ	Speed
+余力	Vigor
+武勇	Valor
+仕切り直し	A Fresh Start
+うまく動かなくなったため、アジトに戻りました。記録は残っています。盤の途中なら「出撃」から続けられます。	Something stopped working, so you're back home. Your data is safe. If you were on a board, you can continue from “Set Out.”
