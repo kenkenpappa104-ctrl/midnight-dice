@@ -2,7 +2,7 @@
 
 ![真夜中ダイス](cover.jpg)
 
-**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約6MBを読み込みます）
+**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約11MBを読み込みます）
 
 記録は、遊んだスマホのブラウザに保存されます。
 
@@ -52,6 +52,7 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
 | `node lost_t.js` | 合体で手放した仲間が、もとのLvで戻るか |
 | `node side_t.js`、`node side_t.js s1 s2`、`node side_t.js s3 s4`、`node side_t.js s5 s6 s7`・`s8 s9`・`s10 s11 s15`・`s12 s13 s14` | 外伝（固定編成、会話、主、報酬） |
+| `node act_t.js` | 第一幕の幕開けと幕切れの会話、主の癖の対処法、読み返し |
 | `node pre_t.js` | 本編と終わらない夜の、主の前の会話 |
 | `node bg_t.js s0` | 外伝の専用背景（取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
