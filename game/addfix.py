@@ -524,3 +524,40 @@ def _aby(im,M):
     return Image.fromarray(np.maximum(m,q).astype('u1'))
 FN['n110']=_aby
 S['n112']=[[(420, 500), (452, 501), (466, 512), (496, 514), (516, 512), (501, 532), (518, 542), (516, 545), (480, 545), (428, 539), (452, 556), (380, 559)], [(876, 1605), (897, 1605), (897, 1618), (918, 1625), (947, 1618), (960, 1607), (1001, 1607), (999, 1638), (991, 1657), (990, 1703), (866, 1703), (871, 1644)], [(1064, 1605), (1091, 1605), (1105, 1657), (1113, 1695), (1123, 1696), (1126, 1729), (1059, 1674), (1066, 1657), (1062, 1631)]] # 翼のすきま、足もとの石畳
+
+# 外伝23〜28の主。オーロージュ：光る文字盤は、ガラスのように円ごと残す。円の外の髪は、明るい所を拾う
+def _clk(cx,cy,r,ext,th=16):
+    def f(im,M):
+        import numpy as np
+        from PIL import Image
+        from scipy import ndimage as nd
+        k=im.size[0]/1932;L=np.asarray(im.convert('L')).astype('f4');Y,X=np.mgrid[:L.shape[0],:L.shape[1]]/k
+        q=Image.fromarray(L.astype('u1')).resize((966,966),1);b=nd.gaussian_filter(nd.grey_opening(np.asarray(q).astype('f4'),25),6);b=np.asarray(Image.fromarray(b).resize(im.size,2))
+        d=np.hypot(X-cx,Y-cy);R=np.zeros(d.shape,bool)
+        for x,y,x2,y2 in ext: R|=(X>x)&(X<x2)&(Y>y)&(Y<y2)
+        g=nd.binary_closing((nd.gaussian_filter(L,.8)-b>th)&R,iterations=2)&R|(d<r)
+        l,_=nd.label(g|(np.asarray(M)>120));z=np.bincount(l.ravel());z[0]=0;g&=l==z.argmax()
+        return Image.fromarray(np.maximum(np.asarray(M),nd.gaussian_filter(g.astype('f4'),1)*255).astype('u1'))
+    return f
+FN['n119']=_ap(_clk(965,613,483,[(600,820,790,1130),(1190,820,1390,1150)],27),[P("750,1757 756,1742 775,1726 795,1708 815,1700 835,1700 855,1710 872,1728 897,1736 897,1745 860,1752 830,1764 790,1770 755,1765"),P("1092,1785 1090,1765 1095,1745 1110,1732 1135,1728 1155,1732 1170,1750 1182,1780 1180,1800 1165,1815 1140,1821 1115,1815 1098,1802"),P("895,1700 895,1745 922,1752 935,1765 975,1771 1010,1760 1045,1769 1060,1762 1092,1757 1092,1700")])
+S['n119']=[P("690,1775 750,1768 800,1772 850,1757 897,1745 922,1752 935,1765 975,1771 1010,1760 1045,1769 1060,1762 1092,1757 1090,1850 690,1850")]
+S['n115']=[P("680,1746 720,1746 775,1742 810,1733 835,1716 850,1704 862,1702 866,1712 900,1706 916,1699 960,1690 960,1800 660,1800")]
+S['n117']=[P("600,1772 650,1783 700,1784 745,1775 775,1766 790,1752 805,1735 825,1735 830,1742 885,1727 930,1720 930,1830 590,1830")]
+for _n,_b in {'n115':[(320,170,470,700)],'n116':[(490,860,860,1340),(1180,1180,1350,1480,38)],'n118':[(960,130,1080,220)]}.items(): FN[_n]=_pl(_b)
+# ノワルー：煙としっぽは背景より暗く、まわりよりも暗い所、紙きれは背景より黄色い所だけを足す
+def _wolf(im,M):
+    import numpy as np
+    from PIL import Image
+    from scipy import ndimage as nd
+    k=im.size[0]/1932;P_=np.asarray(Image.open('img/plate.jpg').resize(im.size)).astype('f4');N=np.asarray(Image.open('img/plate_no.png').resize(im.size))>0
+    ix=nd.distance_transform_edt(N,return_distances=False,return_indices=True);P_=nd.gaussian_filter(P_[ix[0],ix[1]],(3,3,0))
+    T=nd.gaussian_filter(np.asarray(im).astype('f4'),(.8,.8,0));Y,X=np.mgrid[:T.shape[0],:T.shape[1]]/k
+    L=T.mean(2);q=np.asarray(Image.fromarray(L.astype('u1')).resize((1000,1000),1)).astype('f4');q=np.asarray(Image.fromarray(nd.gaussian_filter(nd.grey_closing(q,31),4).astype('u1')).resize(im.size,2)).astype('f4')
+    dk=(P_.mean(2)-L>8)&(q-L>15);pa=(T[...,0]-T[...,2]>14)&(T[...,0]>95)&(Y<1140)&(X<1450)&(X>700)
+    R=(X>400)&(X<1530)&(Y>100)&(Y<1500);R&=~((X>870)&(X<985)&(Y>1240));R&=~((X>985)&(X<1190)&(Y>1390));R&=~((X<900)&(Y>1290));R&=~((X>1190)&(Y>1450))
+    for x,y,x2,y2 in [(1400,430,1540,870),(1362,680,1420,800),(620,640,738,800),(740,920,875,1010)]: R&=~((X>x)&(X<x2)&(Y>y)&(Y<y2))  # 家並み
+    m=np.asarray(M);D=nd.binary_closing((dk|pa)&R,iterations=1)
+    l,_=nd.label(D|(m>120));z=np.bincount(l.ravel());z[0]=0;J=(l==z.argmax())&D
+    l,_=nd.label(pa&R);z=np.bincount(l.ravel());z[0]=0;J|=z[l]>900
+    return Image.fromarray(np.maximum(m,nd.gaussian_filter(J.astype('f4'),1)*255).astype('u1'))
+FN['n114']=_wolf

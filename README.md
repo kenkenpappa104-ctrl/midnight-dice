@@ -29,7 +29,7 @@
 | `game/c4_act2.js` | 第二幕の夜と会話 |
 | `game/c5_book.js` | 第二幕の道中の36体（設定、夜話、仮の絵）。夜話は、次の12体を足して全120体で480話 |
 | `game/c6_alt.js` | 外伝17〜22「破りすてた下書き」（六人の主の札・癖の説明・夜話・会話。癖の動きは `f_battle.js` の alt* ） |
-| `game/c7_last.js` | 外伝23〜28「おしまいの、つづき」（六人の主の札・癖の説明・夜話・会話・仮の絵） |
+| `game/c7_last.js` | 外伝23〜28「おしまいの、つづき」（六人の主の札・癖の説明・夜話・会話） |
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
 | `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
