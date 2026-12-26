@@ -35,7 +35,7 @@ await E(()=>{S.clear=6;B=null;btEnd=null;return 1});
 // 影
 ok('影は倒した主だけ',await E(()=>{S.sd={s0:1};S.a2=2;const a=shadows();return a.length===8&&a.includes(50)&&a.includes(67)&&!a.includes(68)}));
 ok('同じ影は続かない',await E(()=>{let l=-1;for(let i=0;i<60;i++){newRun(6);if(S.run.boss===l)return false;l=S.run.boss}return true}));
-ok('どの主にも影の台詞がある',await E(()=>{S.a2=6;for(const k in SIDE)S.sd[k]=1;return shadows().length===27&&shadows().every(b=>ECHO[b]&&GIM[b])}));
+ok('どの主にも影の台詞がある',await E(()=>{S.a2=6;for(const k in SIDE)S.sd[k]=1;return shadows().length===33&&shadows().every(b=>ECHO[b]&&GIM[b])}));
 const bad=[];for(let id=50;id<72;id++){await E(id=>{B=null;btEnd=null;modal.classList.remove('on');modal.innerHTML='';newRun(6);S.run.boss=id;S.run.pos=S.run.ns.length-1;S.spd=1.8;board();fight(2);return 1},id);await wait(()=>!!$('.skp'));if(id===71)await sh('echo');await g.click('.skp');if(!await wait(()=>!!B&&!B.busy&&B.h.length>0))bad.push(id)}
 ok('22体の影と戦える',!bad.length,bad.join());
 await E(()=>{S.own[71].plus=1;const e=B.es[0];e.rv=1;e.hp=0;win();return 1});

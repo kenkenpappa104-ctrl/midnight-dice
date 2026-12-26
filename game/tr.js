@@ -5,7 +5,7 @@
 // 文の中の ⟦0⟧ は元の式の場所。英語では順番を入れかえてよい
 const fs=require('fs'),path=require('path');
 const acorn=(()=>{for(const p of['acorn','/opt/node-tools/node_modules/acorn'])try{return require(p)}catch(e){}throw Error('npm i acorn が必要です')})();
-const FILES='b_art c2_story c3_talk c4_act2 c5_book c_data d_hub e_board f_battle g_pwa'.split(' ');
+const FILES='b_art c2_story c3_talk c4_act2 c5_book c6_alt c_data d_hub e_board f_battle g_pwa'.split(' ');
 const JA=/[\u3005\u3040-\u30ff\u3400-\u9fff\uff01-\uff5e「」『』、。・…ー]/,JW=/[\u3005\u3040-\u309f\u30a1-\u30fa\u3400-\u9fff]/;
 // ソースを式ごとにたどり、文字の並びを集める
 function lits(src,has=k=>JW.test(k)){const ast=acorn.parse(src,{ecmaVersion:'latest',sourceType:'script'}),out=[],rx=[];

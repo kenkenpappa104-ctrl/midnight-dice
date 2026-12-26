@@ -218,6 +218,7 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   await E(()=>{B.es[0].ph=1;return 1});const c=await nx();ok('後半は2枚',c[2]===2,c.join());await g.screenshot({path:'brh'+n+'.png'});await E(()=>{B.es[0].ph=0;return 1});
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
+Object.assign(X,require('./side_x.js'));
 const more=async(b,n,w,h,id)=>{
   const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a),x=X[id];let c=0;
   g.on('pageerror',e=>console.log('ERR',n,e.message.slice(0,200)));
@@ -225,7 +226,7 @@ const more=async(b,n,w,h,id)=>{
   const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();await g.mouse.click(w/2,h-60);await W(60)}return seen};
   try{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
+    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
     ok('一覧に出る',await E(k=>!!$(`.stg.sd[data-v=${k}]:not(.lock) .slh`),id));
     await g.click(`.stg.sd[data-v=${id}]`);await shot();
     ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));
@@ -235,7 +236,7 @@ const more=async(b,n,w,h,id)=>{
     await E(()=>{const r=S.run;r.pos=r.ns.length-1;settle();return 1});await W(700);
     const m=await talk(2);ok('主の前の会話',m.length===await E(k=>SIDE[k].bo.length,id),m.length);await W(1500);await shot(1500);
     await x.gim(g,E,W,ok,n);await shot();
-    await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});await W(900);await g.click('#modal .btn.r');await W(900);
+    await E(()=>{B.es[0].hp=0;B.busy=1;win();return 1});for(let i=0;i<12;i++){await W(700);if(await E(()=>!!$('.scn',modal)))break;if(await E(()=>!!$('.btn.r',modal)))await g.click('#modal .btn.r')}
     const z=await talk(5);await shot();
     const all=a.concat(m,z);ok('会話の数',all.length===await E(k=>SIDE[k].on.length+SIDE[k].bo.length+SIDE[k].end.length,id),all.length);
     ok('台詞が収まり、話し手が正しい',all.every(s=>!s.over&&(!s.on||s.on===s.n)),JSON.stringify(all.filter(s=>s.over||s.on&&s.on!==s.n)));

@@ -27,7 +27,8 @@
 | `game/b_art.js` | アイコンと絵の表示 |
 | `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（番号0〜71）、外伝 |
 | `game/c4_act2.js` | 第二幕の夜と会話 |
-| `game/c5_book.js` | 第二幕の道中の36体（設定、夜話、仮の絵）。夜話は全108体で432話 |
+| `game/c5_book.js` | 第二幕の道中の36体（設定、夜話、仮の絵）。夜話は、次の6体を足して全114体で456話 |
+| `game/c6_alt.js` | 外伝17〜22「破りすてた下書き」（六人の主の札・癖の説明・夜話・会話。癖の動きは `f_battle.js` の alt* ） |
 | `game/c_data.js` | カード、ノクト、ステージなどのデータと共通処理 |
 | `game/d_hub.js`、`game/e_board.js`、`game/f_battle.js` | アジト、すごろく、カードバトル |
 | `game/g_pwa.js`、`game/pwa.py` | ホーム画面への追加と、電波なしで遊ぶ仕組み。`manifest.webmanifest` と `sw.js` は `build.sh` が作る |
@@ -68,14 +69,15 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 | `node t4.js`、`node t9.js` | 戦闘の再開、以前のセーブの引き継ぎ |
 | `node t15.js`、`node bp2.js`、`node yb.js` | 機能一式、集める機能と敗北画面、夜話 |
 | `node lost_t.js` | 合体で手放した仲間が、もとのLvで戻るか |
-| `node side_t.js`、`node side_t.js s1 s2`、`node side_t.js s3 s4`、`node side_t.js s5 s6 s7`・`s8 s9`・`s10 s11 s15`・`s12 s13 s14` | 外伝（固定編成、会話、主、報酬） |
+| `node alt_look.js` | 外伝17〜22の主の状態表示が、小さい画面・横画面・英語で収まるか |
+| `node side_t.js`、`node side_t.js s1 s2`、`node side_t.js s3 s4`、`node side_t.js s5 s6 s7`・`s8 s9`・`s10 s11 s15`・`s12 s13 s14`・`s16 s17 s18`・`s19 s20 s21` | 外伝（固定編成、会話、主、報酬） |
 | `node act_t.js` | 第一幕の幕開けと幕切れの会話、主の癖の対処法、読み返し |
 | `node act2_t.js t0`（t0〜t5） | 第二幕（客演、盤の仕掛け、主の癖、会話、報酬） |
 | `node pre_t.js` | 本編と終わらない夜の、主の前の会話 |
 | `node bg_t.js s0` | 専用背景（本編は 0〜5、第二幕は t0〜t5、外伝は s0〜s15。取り込みは `python3 addbg.py s0 元画像`） |
 | `node say_t.js` | 会話を進めたときのチラつき |
 | `node pwa_t.js` | インストール、電波なしでの起動、更新 |
-| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全108体のデータと文字切れ |
+| `node chk50.js`、`node look52.js`、`node look54.js`、`node look56.js` | 全114体のデータと文字切れ |
 | `node nb_t.js` | 第二幕の道中の36体（出会い、合体と召喚の開放、新しい札、画面） |
 | `node brush_t.js` | 出撃の三つのタブ、おまかせ、終わらない夜の影、第二幕の深さ、札とボタンの重なり |
 | `node tour.js`、`node tour2.js` | 全画面を大小2つの大きさで撮影（目で確かめる用） |

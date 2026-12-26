@@ -20,6 +20,9 @@ a8.txt node side_t.js s8 s9
 a9.txt node side_t.js
 a10.txt node side_t.js s10 s11 s15
 a11.txt node side_t.js s12 s13 s14
+a12.txt node side_t.js s16 s17 s18
+a13.txt node side_t.js s19 s20 s21
+al.txt node alt_look.js
 r7.txt node yb.js
 r2.txt node t3.js
 r6.txt node lost_t.js
@@ -32,6 +35,6 @@ b9.txt node bg_t.js s9
 r8.txt node chk50.js
 b7.txt node bg_t.js t5
 E
-grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt b8.txt b9.txt r7.txt r6.txt r3.txt r5.txt r9.txt rp.txt act.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt att?.txt
+grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt a12.txt a13.txt al.txt b8.txt b9.txt r7.txt r6.txt r3.txt r5.txt r9.txt rp.txt act.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt att?.txt
 grep -c "overflow 0" r2.txt; tr -d '\n ' < r8.txt | cut -c1-200; echo
 grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt act.txt la.txt lp.txt en1.txt en2.txt att?.txt

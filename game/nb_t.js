@@ -3,13 +3,13 @@ const{chromium}=require('playwright');(async()=>{const b=await chromium.launch()
 const wait=async(f,N=80)=>{for(let i=0;i<N;i++){if(await E(f))return 1;await W(100)}return 0};
 try{await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
 await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;SP.slice(0,72).forEach((s,i)=>{S.own[i]=N(35);S.dex[i]=2});S.clear=5;S.a2=0;S.coin=99999;hub();return 1});
-ok('36体、★2〜4が12体ずつ、性格も12体ずつ',await E(()=>{const A=SP.slice(72);return A.length===36&&[2,3,4].every(r=>A.filter(s=>s.r===r).length===12)&&[0,1,2].every(p=>A.filter(s=>s.per===p).length===12)}));
+ok('36体、★2〜4が12体ずつ、性格も12体ずつ',await E(()=>{const A=SP.slice(72,108);return A.length===36&&[2,3,4].every(r=>A.filter(s=>s.r===r).length===12)&&[0,1,2].every(p=>A.filter(s=>s.per===p).length===12)}));
 ok('三人組は★も性格も属性もばらばら',await E(()=>{for(let i=72;i<108;i+=3)for(const k of['r','per','e'])if(new Set([0,1,2].map(j=>SP[i+j][k])).size<3)return false;return true}));
 ok('各夜に六体ずつ',await E(()=>A2K.every(k=>nbK(k).every(i=>ACT2[k].pool.includes(i))&&ACT2[k].pool.filter(i=>i>=72).length===6)));
-ok('夜話が4話ずつ',await E(()=>SP.slice(72).every(s=>[0,1,2,3].every(i=>{const T=tale(s.id,i);return T.t&&T.l.length>=2&&T.l.every(l=>l.length>5)}))));
-ok('第二幕の前は合体と召喚に出ない',await E(()=>{for(let a=0;a<72;a++)for(let c=0;c<72;c++)if(a!==c&&a!==30&&c!==30&&fuseRes(a,c)>=72)return false;return!SP.slice(72).some(s=>nbOK(s.id))&&/まだ見ぬ夜の道中/.test(where(72))}));
-await E(()=>{S.clear=6;S.a2=2;return 1});ok('進んだ夜までの18体が召喚に出る',await E(()=>SP.slice(72).filter(s=>nbOK(s.id)).length===18&&/狼のいない森」の道中/.test(where(72))&&/召喚/.test(where(72))&&!/召喚/.test(where(107))));
-ok('全員が合体でも作れる',await E(()=>{const f=new Set();for(let a=0;a<108;a++)for(let c=72;c<108;c++)if(a!==c&&a!==30)f.add(fuseRes(a,c));return SP.slice(72).every(s=>f.has(s.id))}));
+ok('夜話が4話ずつ',await E(()=>SP.slice(72,108).every(s=>[0,1,2,3].every(i=>{const T=tale(s.id,i);return T.t&&T.l.length>=2&&T.l.every(l=>l.length>5)}))));
+ok('第二幕の前は合体と召喚に出ない',await E(()=>{for(let a=0;a<72;a++)for(let c=0;c<72;c++)if(a!==c&&a!==30&&c!==30&&fuseRes(a,c)>=72)return false;return!SP.slice(72,108).some(s=>nbOK(s.id))&&/まだ見ぬ夜の道中/.test(where(72))}));
+await E(()=>{S.clear=6;S.a2=2;return 1});ok('進んだ夜までの18体が召喚に出る',await E(()=>SP.slice(72,108).filter(s=>nbOK(s.id)).length===18&&/狼のいない森」の道中/.test(where(72))&&/召喚/.test(where(72))&&!/召喚/.test(where(107))));
+ok('全員が合体でも作れる',await E(()=>{const f=new Set();for(let a=0;a<108;a++)for(let c=72;c<108;c++)if(a!==c&&a!==30)f.add(fuseRes(a,c));return SP.slice(72,108).every(s=>f.has(s.id))}));
 // 出会いと戦い
 for(let i=0;i<6;i++){const r=await E(i=>{S.a2=i;S.run=null;S.auto=0;B=null;btEnd=null;modal.classList.remove('on');modal.innerHTML='';for(const k in ACT2)S.tut['bd'+ACT2[k].bd]=1;newRun(A2K[i]);S.run.pos=1;board();fight(0,0,nbK(A2K[i]).slice(0,3));return 1},i);await wait(()=>!!B&&!B.busy&&B.h.length>0);await W(200);
 ok('t'+i+' 三体と戦える',await E(()=>$$('.en').length===3&&$$('.en .nm').every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1})),await E(()=>$$('.en .nm').map(e=>Math.round(e.getBoundingClientRect().left)+'-'+Math.round(e.getBoundingClientRect().right)).join()));await sh('f'+i);

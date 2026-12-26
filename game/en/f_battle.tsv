@@ -328,3 +328,62 @@ HPを減らされずに勝つ	Win without losing HP
 武勇	Valor
 仕切り直し	A Fresh Start
 うまく動かなくなったため、アジトに戻りました。記録は残っています。盤の途中なら「出撃」から続けられます。	Something stopped working, so you're back home. Your data is safe. If you were on a board, you can continue from “Set Out.”
+大砲	Cannon
+鉄板	Iron Plate
+噴射器	Booster
+小さい順に出せ	Play in ascending order
+同じ属性を続けるな	No same element in a row
+札は三枚まで	3 cards at most
+奇数を使うな	No odd numbers
+偶数を使うな	No even numbers
+翼が⟦0⟧枚落ちた	⟦0⟧ wings fell
+地に下りた！	Grounded!
+一斉砲撃！	Full Broadside!
+を増設	 added
+深さ ⟦0⟧	Depth ⟦0⟧
+ふたたび、羽ばたいた	It takes wing again
+すきあり！	Wide open!
+⟦0⟧がお気に入り	⟦0⟧ is the favorite
+照準がはずれた！	Sights thrown off!
+⟦0⟧が外れた！	⟦0⟧ knocked off!
+浮き上がった！	It floated up!
+毒が抜けた！	Poison cleared!
+命令は取り消された！	Command canceled!
+よけた！	Dodged!
+水圧 	Pressure 
+命令にそむいた！ 攻撃↑	Command broken! Attack ↑
+狙撃 	Sniped 
+毒 	Poison 
+命令を守りきった	Command obeyed
+照準 ⟦0⟧ 残すと-⟦1⟧	Sights ⟦0⟧, miss -⟦1⟧
+照準なし	No sights
+ 次は一斉砲撃	, broadside next
+武装なし	Unarmed
+深さ⟦0⟧ コスト⟦1⟧まで	Depth ⟦0⟧, cost ⟦1⟧ left
+好き：⟦0⟧⟦1⟧	Likes: ⟦0⟧⟦1⟧
+<br>毒⟦0⟧ 終わりに-⟦1⟧	<br>Poison ⟦0⟧, turn end -⟦1⟧
+翼 ⟦0⟧枚 ダメージ-⟦1⟧%	⟦0⟧ wings, damage -⟦1⟧%
+地に下りている 1.4倍	Grounded 1.4x
+すきあり 1.35倍<br>	Wide open 1.35x<br>
+命令にそむいた	Command broken
+命令なし	No command
+赤い照準！ 数字がひとつ<b>狙われた</b>|その数字の札を使えばよけられる。弱点でも、はずれる	Red Sights! A number has been <b>targeted</b>|Play a card with that number to dodge. A weakness works, too
+赤い照準！ <b>2つ</b>の数字が狙われる|よけきれないぶんは、狙撃される	Red Sights! <b>2</b> numbers are targeted|You get sniped for each one you miss
+増設！ 毎ターン<b>武装</b>が増える|3つそろうと一斉砲撃。弱点を突くと、ひとつ外れる	Armament! It adds a <b>weapon</b> every turn|All 3 means a broadside. Hit a weakness to knock one off
+増設！ 武装が<b>2つずつ</b>増える|弱点を突いて、砲撃を遅らせよう	Armament! It adds <b>2 weapons</b> each turn|Hit its weakness to delay the broadside
+水圧！ 使える<b>コスト</b>に限度がある|こえると傷を負う。共鳴した札は0コスト	Water Pressure! There's a limit on the <b>cost</b> you can spend|Going over hurts. Resonating cards cost 0
+水圧！ <b>2ずつ</b>深く潜る|弱点を突くと、2浮き上がる	Water Pressure! It dives <b>by 2</b> each turn|Hit a weakness to bring it up by 2
+やきもち！ <b>お気に入り</b>の札は1.2倍|ほかの仲間の札を使うと、毒がたまる	Jealousy! The <b>favorite's</b> cards have 1.2x effect|Other allies' cards build up poison
+やきもち！ 毒が<b>2つずつ</b>たまる|弱点を突くと、3つ抜ける	Jealousy! Poison builds <b>2 at a time</b>|Hit a weakness to clear 3
+六枚の翼！ 1枚ごとに<b>ダメージ-10%</b>|共鳴で1枚、弱点で2枚落ちる。0枚で地に下りる	Six Wings! Each one means <b>-10% damage</b>|Resonance drops 1, a weakness 2. At 0 it's grounded
+六枚の翼！ 毎ターン<b>1枚もどる</b>|一気に落として、たたみかけよう	Six Wings! <b>1 returns</b> every turn|Drop them all at once and pile on
+暴君の命令！ <b>そむくと攻撃が上がる</b>|守りきれば、次のターンにすきができる	Tyrant's Command! <b>Breaking it raises its attack</b>|Obey, and it's left open next turn
+暴君の命令！ 命令が<b>2つ</b>になった|弱点を突けば、取り消される	Tyrant's Command! Now there are <b>2 commands</b>|Hit a weakness to cancel them
+砲撃 	Barrage 
+狙	Aim
+圧	Deep
+禁	Ban
+好	Fav
+妬	Envy
+砲撃阻止！	Barrage stopped!
+武装3つ 次は一斉砲撃	All 3 armed, broadside next

@@ -11,7 +11,7 @@ SUB={'n7':[[(1359, 1552), (1363, 1542), (1372, 1536), (1388, 1536), (1395, 1545)
 from PIL import ImageDraw,ImageChops
 import addfix; FIX.update(addfix.F); ADD.update(addfix.A); SUB.update(addfix.S)
 for n in sys.argv[1:]:
-    im=Image.open(f'img/{n}.jpg').convert('RGB'); a=np.asarray(im.resize((1024,1024),3)).astype('f4'); a=a/a.max()-np.array([.485,.456,.406],'f4')
+    im=Image.open(f'img/{n}.jpg').convert('RGB'); gm=addfix.GAM.get(n,1); a=np.asarray(im.point(lambda v:int(255*(v/255)**gm)).resize((1024,1024),3)).astype('f4'); a=a/a.max()-np.array([.485,.456,.406],'f4')
     m=s.run(None,{s.get_inputs()[0].name:a.transpose(2,0,1)[None].astype('f4')})[0][0,0]; m=(m-m.min())/(m.max()-m.min())
     lab,k=nd.label(m>.4); sz=nd.sum(m>.4,lab,range(1,k+1)); keep=np.isin(lab,[i+1 for i,q in enumerate(sz) if q>sz.max()*.012])
     m=m*nd.binary_dilation(keep,iterations=4); print(n,k,(m>.5).mean())
@@ -57,4 +57,4 @@ for n in sys.argv[1:]:
     o=Image.new('RGBA',pad.size,(232,222,200,0)); o.putalpha(Image.fromarray(ring.astype('u1'))); o.alpha_composite(pad)
     o.crop((0,0,1060,1030)).resize((1000,972),1) if 0 else None
     Z_=addfix.ZOOM.get(n);o=(o.crop(Z_) if Z_ else o).resize((1000,1000),1)  # 小さく描かれた絵は拡大
-    o.save(f'img/{n}.webp',quality=70,method=6)
+    o.save(f'img/{n}.webp',quality=70,alpha_quality=60,method=6)
