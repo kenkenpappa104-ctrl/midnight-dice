@@ -2,6 +2,8 @@
 while read -r out cmd; do echo "$out $cmd"; done <<'E' | xargs -P4 -L1 sh -c 'o=$0; timeout 170 "$@" > $o 2>&1; r=$?; [ $r = 124 ] && echo "NG 時間切れで停止" >> $o; exit 0'
 a7.txt node side_t.js s5 s6 s7
 act.txt node act_t.js
+rl1.txt node rel_t.js ja
+rl2.txt node rel_t.js en
 en1.txt node en_t.js m s
 en2.txt node en_t.js y p
 rb.txt node brush_t.js
@@ -46,6 +48,6 @@ bd.txt node bg_t.js s22
 r8.txt node chk50.js
 b7.txt node bg_t.js t5
 E
-grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt a12.txt a13.txt a14.txt a15.txt a16.txt al.txt am.txt b8.txt b9.txt bb.txt bc.txt bd.txt r7.txt r6.txt r3.txt r5.txt r4.txt fl1.txt fl2.txt fl3.txt r9.txt rp.txt act.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt att?.txt
+grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt a12.txt a13.txt a14.txt a15.txt a16.txt al.txt am.txt b8.txt b9.txt bb.txt bc.txt bd.txt r7.txt r6.txt r3.txt r5.txt r4.txt fl1.txt fl2.txt fl3.txt r9.txt rp.txt act.txt rl1.txt rl2.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt att?.txt
 grep -c "overflow 0" r2.txt; tr -d '\n ' < r8.txt | cut -c1-200; echo
-grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt fl?.txt act.txt la.txt lp.txt en1.txt en2.txt att?.txt
+grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt fl?.txt rl?.txt act.txt la.txt lp.txt en1.txt en2.txt att?.txt
