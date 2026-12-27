@@ -117,7 +117,12 @@ const STAGES=[
 {n:'終わらない夜',d:'踏破するほど深くなる無限の盤。',a:'#742250',o:'#f6ecd8',len:26,lv:13,pool:[2,6,10,14,18,1,5,9,13,17,20,21,22,23,24,25,26,27,28,29,32,33,36,37,40,41,43,44,47,48],boss:-1}];
 Object.assign(STAGES,SIDE,ACT2); // 外伝は STAGES.s0 のように名前で引く（番号の夜には混ざらない）
 // 外伝の盤にいる間は、編成とLvが固定になる。自分の編成と記録には触れない
-const sideS=()=>mode!=='hub'&&S.run&&STAGES[S.run.st].pt?STAGES[S.run.st]:null,PT=()=>(sideS()||S).pt||S.party,OW=id=>{const s=sideS();return s&&s.pt.includes(id)?N(s.plv):S.own[id]},TK=i=>!!sideS()||S.talk[i];
+// 物語の夜の初回：推奨レベル r.cap を超えた仲間は、そこまで下げる。r.dn=下げる数（夜の間に上がった分は残る） r.ef=アジトに戻ったときの強さ
+const isNew=k=>{const i=A2K.indexOf(k);return i>=0?i===S.a2:k===S.clear&&k<END};
+const capLv=id=>{const r=S.run,l=S.own[id].lv,d=r.dn[id];return Math.max(1,l-(d??Math.max(0,l-r.cap)))};
+const capIn=()=>{const r=S.run;if(r&&r.cap&&!r.ef){r.ef={};Object.keys(S.own).forEach(i=>r.ef[i]=capLv(i))}};
+const capOut=()=>{const r=S.run;if(!r||!r.cap)return;if(r.ef){r.dn={};Object.keys(S.own).forEach(i=>r.dn[i]=Math.max(0,S.own[i].lv-Math.max(r.cap,r.ef[i]||0)));r.ef=0}r.hp=Math.min(r.hp,maxHP())};
+const sideS=()=>mode!=='hub'&&S.run&&STAGES[S.run.st].pt?STAGES[S.run.st]:null,PT=()=>(sideS()||S).pt||S.party,OW=id=>{const s=sideS();if(s&&s.pt.includes(id))return N(s.plv);const o=S.own[id],r=mode!=='hub'&&S.run;return o&&r&&r.cap?{...o,lv:capLv(id)}:o},TK=i=>!!sideS()||S.talk[i];
 const RARE=[34,38,45,49]; // 深い夜の強敵にまれに混じる★4
 // 終わらない夜に出る影：第一幕の五人と、倒したことのある外伝・第二幕の主
 const shadows=()=>[3,7,11,15,19,...Object.keys(SIDE).filter(k=>S.sd[k]>0).map(k=>SIDE[k].boss),...A2K.slice(0,S.a2).map(k=>ACT2[k].boss)];

@@ -232,3 +232,4 @@ body,html{color:#f3ead6}
 .btn .up{display:block;font-style:normal;font-weight:700;color:#8a1626}
 .rll{display:flex;gap:10px;align-items:center;margin:7px 0;text-align:left}.rll small{display:block;font-size:13px;line-height:1.4}.rll b{font-size:15px}
 .rls{max-height:min(58vh,560px);overflow-y:auto;overscroll-behavior:contain}@media(max-height:480px){.rls{max-height:40vh}}
+.cpn{color:#ffd98a;font-weight:700}
