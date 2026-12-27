@@ -6,7 +6,7 @@ const blm=e=>Math.round(e.max*(e.ph?.07:.045));
 const eat=e=>Math.min(B.h.length,e.ph?2:1),eatH=e=>Math.round(e.max*.02)*eat(e);
 // 影の強さ：外伝と第二幕の主は、もとの夜の調整を半分だけ持ちこむ
 const shB=id=>{const s=[...Object.values(SIDE),...Object.values(ACT2)].find(s=>s.boss===id);return s&&s.bm?s.bm.map(v=>Math.max(.75,Math.min(1.15,(1+v)/2))*([51,53,56,58,63,113,114].includes(id)?.9:[108,112,116].includes(id)?.8:id===118?.68:1)):0};
-const mkE=(id,lv,k)=>{const s=SP[id],bm=k===2&&(S.run.st===END?shB(id):STAGES[S.run.st].bm)||[1,1],g=(1+.15*(lv-1))*(lawIs(1)?1.15:1),h=(k===2?205+s.r*5:k===1?76+s.r*12:23+s.r*8)*g*(1+lv*.02)*EH[k]*bm[0],a=(k===2?11:k===1?8.6:5+s.r*.8)*(1+.14*(lv-1))*EA[k]*bm[1]*(k<2?1-Math.max(0,Math.min(.32,(lv-28)*.013)):1);return{id,lv,k,el:s.e,hp:Math.round(h),max:Math.round(h),a,gd:k===2?3:k===1?2:1,gm:k===2?3:k===1?2:1,dn:0,bl:0,wk:0,po:0,ch:0,it:null,t:rnd(3)}};
+const mkE=(id,lv,k)=>{const s=SP[id],bm=k===2&&(S.run.st===END?shB(id):STAGES[S.run.st].bm)||[1,1],dp=k===2?1+(ACT2[S.run.st]?.04:.06)*(S.run.rank||0):1,g=(1+.15*(lv-1))*(lawIs(1)?1.15:1),h=(k===2?205+s.r*5:k===1?76+s.r*12:23+s.r*8)*g*(1+lv*.02)*EH[k]*bm[0]*dp,a=(k===2?11:k===1?8.6:5+s.r*.8)*(1+.14*(lv-1))*EA[k]*bm[1]*dp*(k<2?1-Math.max(0,Math.min(.32,(lv-28)*.013)):1);return{id,lv,k,el:s.e,hp:Math.round(h),max:Math.round(h),a,gd:k===2?3:k===1?2:1,gm:k===2?3:k===1?2:1,dn:0,bl:0,wk:0,po:0,ch:0,it:null,t:rnd(3)}};
 // 舞台のお題
 const SHOW=[['3ターン以内に勝つ',b=>b.turn<=3],['共鳴カードを4枚使う',b=>b.rs>=4],['階段を3段つなげる',b=>b.mx>=3],['総攻撃を決める',b=>b.ac>0],['HPを減らされずに勝つ',b=>!b.hurt]];
 const gG=n=>{const r=S.run;r.g=Math.min(100,r.g+n*(1+rx('ul')))};
