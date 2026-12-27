@@ -1,5 +1,6 @@
 # 作り直せるもの・確認用の出力
 game/b0_img.js
+midnight-dice-one.html
 game/*.png
 game/*.txt
 game/tmpart/
@@ -13,3 +14,4 @@ node_modules/
 .env*
 *.pem
 *.key
+game/rd_*.json

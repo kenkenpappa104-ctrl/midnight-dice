@@ -214,8 +214,8 @@ textarea{width:100%;height:120px;border:3px solid #000;background:var(--pp);colo
 .ov>*{flex:none}
 .ov>:first-child{margin-top:auto}.ov>:last-child{margin-bottom:auto}
 @keyframes fd{from{opacity:0}}
-.ov .btn,.ov .pane{animation:pop .25s both var(--ease)}
-@keyframes pop{from{transform:scale(.7) rotate(-5deg)}}
+.ov .btn,.ov .pane{animation:pop .25s backwards var(--ease)}
+@keyframes pop{from{transform:translateY(22px);opacity:0}}
 .mt{font-size:34px;transform:rotate(-4deg);transform-origin:left;margin-bottom:4px}
 .mart{width:min(48%,26dvh);margin:0 auto -14px}
 .dlg{justify-content:flex-end;background:#0008;cursor:pointer}

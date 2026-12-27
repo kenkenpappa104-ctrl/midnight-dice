@@ -1,0 +1,25 @@
+// 文字の読みやすさ：文字を消した画面と比べて、背景との明暗差が足りない文字、ほかの部品に隠れた文字、重なった文字を探す。node read_t.js m|s|l ja|en 0|1|2|3（0=画面と盤、1〜3=主を3つに分けて）
+const{chromium}=require('playwright'),fs=require('fs'),{execFileSync}=require('child_process');
+const V={m:[390,844],s:[320,568],l:[844,390]};
+(async()=>{const b=await chromium.launch(),n=process.argv[2]||'m',en=process.argv[3]==='en',g=await b.newPage({viewport:{width:V[n][0],height:V[n][1]}}),E=(f,a)=>g.evaluate(f,a),W=t=>g.waitForTimeout(t);g.on('pageerror',e=>console.log('ERR',e.message));
+await g.goto('file://'+__dirname+'/../midnight-dice.html'+(en?'?lang=en':''));await g.waitForSelector('.title');await W(500);const PT_=+(process.argv[4]||0),jobs=[];let k=0;const tag=n+(en?'en':'')+PT_;
+const look=async(t,f,a,ms=700)=>{try{if(f)await E(f,a);await W(ms);
+ // 動きを止め、文字ごとの場所と色を集める
+ const L=await E(()=>{document.getAnimations().forEach(a=>{try{if(a.effect.getComputedTiming().iterations===Infinity)a.pause();else a.finish()}catch(e){}});const o=[],w=document.createTreeWalker(document.querySelector('#app'),NodeFilter.SHOW_TEXT);let q;const top=document.querySelector('#modal.on');
+  while(q=w.nextNode()){const s=q.data.trim();if(!s)continue;const e=q.parentElement,c=getComputedStyle(e);if(c.visibility==='hidden'||e.closest('defs,style,script'))continue;if(top&&!top.contains(e)&&!e.closest('#fx'))continue;let op=1;for(let x=e;x;x=x.parentElement)op*=+getComputedStyle(x).opacity;if(op<.05)continue;
+   const R=document.createRange();R.selectNodeContents(q);for(const r of R.getClientRects()){if(r.width<3||r.height<5||r.left<0||r.top<0||r.right>innerWidth||r.bottom>innerHeight)continue;let cl=0;for(let x=e;x&&x.id!=='app';x=x.parentElement){const z=getComputedStyle(x);if(z.overflowY!=='visible'||z.overflowX!=='visible'){const a=x.getBoundingClientRect();if(r.top<a.top-1||r.bottom>a.bottom+1)cl=1}}if(cl)continue;
+    const h=[.2,.5,.8].map(p=>{const ps=[];const x=r.left+r.width*p,y=r.top+r.height/2;const el=document.elementsFromPoint(x,y);const i=el.findIndex(z=>z===e||e.contains(z)||z.contains(e)&&z!==document.body);return i<0?'':0?ps:(()=>{const t=el[0];return t===e||e.contains(t)||t.contains(e)||t.closest('.gc')&&e.closest('.gc')?'':(t.className.baseVal??t.className)||t.tagName})()}).filter(Boolean);
+    const im=!!e.closest('svg');o.push({s:s.slice(0,22),c:im?c.fill:c.color,op,b:[r.left,r.top,r.right,r.bottom],f:parseFloat(c.fontSize),sh:c.textShadow!=='none'||parseFloat(c.webkitTextStrokeWidth)>0||c.stroke!=='none'&&im,h:c.pointerEvents==='none'?[]:h,p:(e.className.baseVal??e.className)||e.parentElement.className||e.tagName})}}return o});
+ const id=tag+'_'+k++;await g.screenshot({path:`rd_${id}a.png`});await g.addStyleTag({content:'/*RD*/#app *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;-webkit-text-stroke-color:transparent!important}#app svg text,#app svg tspan{fill:transparent!important;stroke:transparent!important}'});await W(60);await g.screenshot({path:`rd_${id}b.png`});await E(()=>{document.querySelectorAll('style').forEach(s=>{if(s.textContent.startsWith('/*RD*/'))s.remove()});document.getAnimations().forEach(a=>{if(a.playState==='paused')a.play()})});jobs.push({t,id,L})}catch(e){console.log('NG',tag,t,'停止',e.message.slice(0,200))}};
+const cl=()=>E(()=>{modal.classList.remove('on','wt');modal.innerHTML='';fx.innerHTML='';res_=null;return 1});
+await look('表紙');await E(()=>{localStorage.removeItem('x');S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;for(const k in ACT2)S.tut['bd'+ACT2[k].bd]=1;SP.forEach((s,i)=>{S.own[i]=N(20+i%30);S.dex[i]=2;S.talk[i]=i%5});S.clear=6;S.a2=6;S.coin=54321;S.party=[7,40,9];return 1});
+const st=await E(()=>Object.keys(STAGES));if(!PT_){
+await look('アジト',()=>{hub();return 1});for(const a of['stages','team','fuse','gacha','quest','dex','opt'])await look(a,a=>{ACT[a]();return 1},a);await cl();
+for(const i of[0,1,2])await look('夜を選ぶ'+i,i=>{ACT.stt(i);return 1},i);await look('仲間の詳細',()=>{ACT.noct(60);return 1});
+// 盤：背景が違うすべての夜
+for(const s of st)await look('盤 '+s,s=>{B=null;S.run=null;newRun(isNaN(s)?s:+s);S.run.rel=[0,1,2];board();return 1},s,250);
+await look('店',()=>{shop();return 1});await cl();}else{
+// 決戦の会話と戦闘：全部の主
+for(const s of st.filter((_,i)=>i%3===PT_-1)){await E(s=>{B=null;btEnd=null;S.run=null;newRun(isNaN(s)?s:+s);S.run.pos=S.run.ns.length-1;board();fight(2);return 1},s);await look('会話 '+s,null,0,350);for(let i=0;i<60&&!await E(()=>!!B&&!B.busy&&B.h.length>0);i++){await E(()=>{const s=$('.skp',modal)||$('[data-a=ans]',modal);s&&s.click();return 1});await W(80)}await W(300);await look('決戦 '+s,null,0,150);await cl();await E(()=>{B=null;btEnd=null;return 1})}
+for(const s of[['0','t2','s22'][PT_-1]])await look('戦闘3体 '+s,s=>{B=null;S.run=null;newRun(isNaN(s)?s:+s);board();fight(0,0,[1,5,9]);return 1},s,3200)}
+fs.writeFileSync(`rd_${tag}.json`,JSON.stringify(jobs));await b.close();process.stdout.write(execFileSync('python3',['read_t.py',tag]).toString())})();

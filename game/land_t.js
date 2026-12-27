@@ -14,6 +14,7 @@ await E(()=>{ACT.noct(7);return 1});await W(150);r=await wide();ok('詳細が横
 // 盤
 await E(()=>{newRun(2);S.run.rel=[0,1,2,3,4,5,6,7,8,9];S.run.pos=S.run.ns.findIndex(n=>n.lv===8);board();return 1});await W(700);r=[...await hit('.hud button,.dock button,.rel button'),...await wide()];ok('盤の操作が押せる',!r.length,r);
 ok('駒が道の側に見える',await E(()=>{const p=$('#pawnb').getBoundingClientRect(),d=$('.dock').getBoundingClientRect();return p.top>20&&p.bottom<innerHeight-20&&p.left>0&&p.right<d.left+4}));
+ok('「駒へもどる」は駒が見えるあいだ出ない',await E(()=>{here();return !$('.here')}));await E(()=>{$('.bview').scrollTop=0;return 1});ok('離れると「駒へもどる」が出る',await wait(()=>!!$('.here'),40));await E(()=>{place(true);return 1});await W(250);
 ok('残りの数字が欠けない',await E(()=>$('.togo').getBoundingClientRect().right<=$('.hpw').getBoundingClientRect().right));
 // 戦闘
 for(const[k,q]of[['3体',[1,5,9]],['2体',[2,6]]]){await E(q=>{B=null;btEnd=null;fight(0,0,q);return 1},q);await wait(()=>!!B&&!B.busy&&B.h.length>0);await W(300);await wait(()=>$$('.hand .gc').every(e=>e.getAnimations().every(a=>a.playState==='finished')));await W(200);r=[...await hit('.scr>.hud button,.en,.bdock .endt,.twb,.ult,.hand .gc'),...await E(()=>{const d=$('.bdock').getBoundingClientRect().left;return $$('.en .it,.en .nm,.en .hp,.en .st').filter(e=>e.textContent.trim()&&(a=>a.left<-1||a.right>d+1||a.bottom>innerHeight+1)(e.getBoundingClientRect())).map(e=>e.textContent.slice(0,12))})];ok(k+'の戦闘がすべて押せて収まる',!r.length,r)}

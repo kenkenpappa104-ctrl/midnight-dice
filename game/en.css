@@ -12,3 +12,5 @@ html[lang=en] .ens.n3 .en .nm,html[lang=en] .ens.n2 .en .nm{flex-wrap:wrap;justi
 html[lang=en] .stg h2{font-size:21px;line-height:1.15;max-width:74%}
 html[lang=en] .stt em{top:-7px;right:-2px;padding:2px 5px;font-size:11px}html[lang=en] .rel button{font-size:14px;letter-spacing:-.03em}
 html[lang=en] .mt .rs>span{flex-wrap:wrap}@media(max-width:340px){html[lang=en] .dock .gc .t{font-size:10px;letter-spacing:-.03em}html[lang=en] .nc .nm>span{font-size:10.5px!important;letter-spacing:-.02em}}html[lang=en] .g5c .nm{font-size:10.5px;letter-spacing:-.03em}
+
+@media(max-width:340px){html[lang=en] .gimb{white-space:normal;font-size:11.5px;line-height:1.15;text-align:center;letter-spacing:-.02em}html[lang=en] .hud .dawn{letter-spacing:-.03em}}

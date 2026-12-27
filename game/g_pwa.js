@@ -7,7 +7,8 @@ add('link',{rel:'manifest',href:'manifest.webmanifest'});add('link',{rel:'icon',
 add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});add('meta',{name:'mobile-web-app-capable',content:'yes'});add('meta',{name:'apple-mobile-web-app-title',content:'真夜中ダイス'});add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'black'});
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});
 addEventListener('appinstalled',()=>{ev=null;toast('ホーム画面に追加した')});
-if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator){// 新しい版の準備ができても、まれに交代が始まらないことがある。待ったままなら、もう一度うながす
+navigator.serviceWorker.register('sw.js').then(r=>{let n=0;const go=()=>{if(!r.waiting)return;r.waiting.postMessage('skip');if(++n<20)setTimeout(go,1500)},w=v=>v&&v.addEventListener('statechange',()=>{if(v.state==='installed')setTimeout(go,1000)});r.addEventListener('updatefound',()=>w(r.installing));w(r.installing);go()}).catch(()=>{});
 window.swTell=()=>toast('新しい版が届いた<br><span style="font-size:13px">次に開くと新しくなる</span>');if(window.swNew)addEventListener('load',()=>setTimeout(swTell,300))}
 if(app_&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}
 return{can:()=>on&&!app_,async ask(){if(ev){const e=ev;ev=null;e.prompt();await e.userChoice.catch(()=>{});return}

@@ -1,7 +1,9 @@
 /* ===== アジト ===== */
 const top_=(back='hub')=>`<div class="top"><button class="back" data-a="${back}">もどる</button><div class="coin">${COIN}<span>${S.coin}</span></div></div>`;
 const draw=h=>{scr.innerHTML=`<div class="scr">${h}</div>`};
-function title(){fit();theme(0,1);draw(`${bg()}<div class="hero" style="background-image:url(${PIC.title})"></div><div class="logo">${rs('真夜中')}<br>${rs('ダイス')}<br><p>賽を振れ、夜を盗め</p></div><div class="go">タップではじめる</div><button class="lng" data-a="lang" lang="${EN?'ja':'en'}">${EN?'\u65e5\u672c\u8a9e':'English'}</button>`);$('.scr').classList.add('title');$('.scr').dataset.a='begin'}
+function title(){fit();theme(0,1);draw(`${bg()}<div class="hero" style="background-image:url(${PIC.title})"></div><div class="logo">${rs('真夜中')}<br>${rs('ダイス')}<br><p>賽を振れ、夜を盗め</p></div><div class="go">タップではじめる</div><button class="lng" data-a="lang" lang="${EN?'ja':'en'}">${EN?'\u65e5\u672c\u8a9e':'English'}</button>`);$('.scr').classList.add('title');$('.scr').dataset.a='begin';
+if(!picS.all)picAll(['title','hero','navi','bg','bg_'+Math.min(S.clear,5),...S.party.map(pk),...(S.run?['bg_'+S.run.st,pk(S.run.boss)]:[])]);
+const n=$('.lng');(picS.up=()=>{if(!n.isConnected||picS.n>=picS.all){picS.up=null;const q=$('.pcn');if(q)q.remove();return}(n.parentNode.querySelector('.pcn')||el('<div class="pcn"></div>',n.parentNode)).textContent=`絵の準備 ${Math.floor(picS.n/picS.all*100)}%`})()}
 ACT.begin=async()=>{delete $('.scr').dataset.a;await wipe(hub);if(!S.intro){await say(-1,['ようこそ、怪盗クン。吾輩はダイス卿。この街の夜を取り仕切る……いや、取り仕切って<b>いた</b>者だ。','三人の「夜の主」が時計を止め、街から朝を奪ってしまった。','主へ続く道は<b>すごろくの盤</b>。キミの武器は、夜の住人「ノクト」と、彼らが宿る<b>カード</b>だ。','さあ、最初の仲間を三体預けよう。賽を振りたまえ！']);S.intro=1;save()}};
 const LINES=['合体の相手に迷ったら、同じ星どうしがおすすめだ。','カードの左上の数字、あれは移動にも共鳴にも使えるのだよ。','カードを足に使えば、次の戦闘の手札が減る。悩ましいだろう？','小さい数字から順に出せば「階段」だ。威力がどんどん増すぞ。','出目が悪ければ、賽をひねりたまえ。エナジーひとつで済む。','弱点を突けばダウン。全員ダウンで総攻撃だ。','三色そろえるか、一色に染めるか。編成は美学だよ。','陽気な者には冗談を、臆病な者には優しさを。','溜めている敵は、ダウンさせれば止まる。','夜明けを過ぎると、体が灼けるぞ。急ぎたまえ。','楽な戦いは<b>おまかせ</b>にして、主のために頭を休めておくのも手だ。','終わらない夜の影は、倒した主たちの名残だ。倒せば、その者との共鳴が深まる。'];
 // ひとこと：いま出来ることがあれば優先して教える

@@ -105,7 +105,7 @@ body,html{color:#f3ead6}
 .cut b{color:#fbf0d8;-webkit-text-stroke-color:#1d0508}
 .atk{background:linear-gradient(100deg,#0d0b10 0 6%,#c9a25a 6.5% 8%,var(--e) 8.5%,#17121a 88%,#c9a25a 88.5%)}
 .num{color:#fbf0d8;-webkit-text-stroke-color:#1d0f10}.num.wk{color:#ffcf62}.num.hl{color:#9fe0b0}
-.flash{background:#ffe9c4}
+.flash{background:radial-gradient(70% 50% at 50% 42%,#ffe9c4,#ffe9c400);opacity:.34;animation:fla .32s both ease-out}
 #wipe i{background:var(--lea);box-shadow:inset 0 3px 0 #c9a25a,inset 0 -3px 0 #6e5023}#wipe i:nth-child(even){background:linear-gradient(#7a1424,#3a0610)}#wipe i:nth-child(3){background:linear-gradient(#4a4438,#1f1c18)}
 .load{background:radial-gradient(#1c2836,#0d0b10)}
 @media(prefers-reduced-motion:reduce){.title .go,.bg .fg{animation:none}}
@@ -205,3 +205,19 @@ body,html{color:#f3ead6}
 .togo{margin-left:auto;white-space:nowrap}
 @media(max-width:340px){.hud .hpw>div:last-child{flex-wrap:wrap;row-gap:0}}
 @media(max-width:380px){.ens.n3 .en .nm{font-size:11px;padding:2px 4px;gap:2px;letter-spacing:-.03em}}
+
+/* 絵の読み込み */
+.pcn{position:absolute;left:16px;bottom:14px;font-size:12px;color:#cdbf9f;text-shadow:0 1px 3px #000;pointer-events:none}
+#wipe[data-t]::after{content:attr(data-t);position:absolute;left:0;right:0;top:46%;text-align:center;font-size:15px;color:#f3ead6;text-shadow:0 1px 4px #000,0 0 10px #000}
+#modal.wt{pointer-events:none}#modal.wt .scn{opacity:0}
+
+/* 読みやすさ：盤の上の帯に、流れてきたマスや文字が重なって見えないようにする */
+.scr:has(.bview)>.hud::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:126px;background:linear-gradient(#0d0b10 40%,#0d0b10b8 72%,#0d0b1000);pointer-events:none}
+.tls button:disabled{opacity:.9;color:#b5ac9d}
+.nc .lv{text-shadow:0 0 0 #000,1px 1px 0 #000,-1px 1px 0 #000,1px -1px 0 #000,-1px -1px 0 #000,0 0 5px #000,0 0 9px #000c}
+.hud .dawn{white-space:nowrap;flex:none}html:not([lang=en]) .gimb{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+@media(max-width:340px){.hud .hpw .n{font-size:15.5px!important;letter-spacing:-.03em}.gimb{font-size:12.5px;padding:0 9px!important;letter-spacing:-.03em}}
+@media(max-height:620px){.ens .en.boss .it{margin-top:8px}}
+.gc .t.lg{font-size:11px;letter-spacing:-.03em}.dock .gc .t.lg{font-size:10px;letter-spacing:-.05em}
+@media(max-width:340px){.dock .gc .t{font-size:10.5px;letter-spacing:-.03em}.dock .gc .t.lg{font-size:9.5px;letter-spacing:-.07em}}
+@media(prefers-reduced-motion:reduce){.flash{display:none}}

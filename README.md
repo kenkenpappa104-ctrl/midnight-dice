@@ -2,9 +2,9 @@
 
 ![真夜中ダイス](cover.jpg)
 
-**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。約16MBを読み込みます）
+**▶ [ブラウザで遊ぶ](https://kenkenpappa104-ctrl.github.io/midnight-dice/)**（無料、登録不要。本体は約1MB、絵は約13MBで、遊びながら読み込みます）
 
-**▶ [Play in English](https://kenkenpappa104-ctrl.github.io/midnight-dice/?lang=en)** (free, no sign-up, about 16 MB)
+**▶ [Play in English](https://kenkenpappa104-ctrl.github.io/midnight-dice/?lang=en)** (free, no sign-up, about 1 MB to start, plus 13 MB of art loaded as you play)
 
 日本語と英語で遊べます。表紙の右上のボタンか、「設定」で切り替えます。記録はどちらの言語でも共通です。
 
@@ -16,13 +16,15 @@
 **ホーム画面に追加**すると、アプリのように全画面で開き、電波がなくても遊べます。やり方は、ゲームの「設定」→「ホーム画面に追加」で見られます。
 
 すごろく、キャラクターの収集と育成、カードバトルを組み合わせた、スマホ向けのゲームです。
-完成品は `midnight-dice.html` の1ファイルだけで、ブラウザで開くと遊べます。
+完成品は `midnight-dice.html` と、絵の入った `art/` です。2つを同じ場所に置いて、ブラウザで開くと遊べます。
+1ファイルだけで持ち運びたいときは、`game` で `sh build.sh one` を実行すると、絵も中に入った `midnight-dice-one.html` ができます。
 
 ## 構成
 
 | 場所 | 内容 |
 |---|---|
-| `midnight-dice.html` | 完成品。`game/build.sh` で作る |
+| `midnight-dice.html`、`art/` | 完成品の本体と絵。どちらも `game/build.sh` で作る（`art/` は `game/img/*.webp` の写し） |
+| `game/b1_pic.js`、`game/mkimg.py` | 絵の読み込み（題字を先に、残りは裏で読み、場面の絵がそろうまで幕を閉じて待つ）と、絵の一覧作り |
 | `game/a_head.html`、`game/skin.css` | 画面の土台と見た目 |
 | `game/b_art.js` | アイコンと絵の表示 |
 | `game/c2_story.js`、`game/c3_talk.js` | 物語、依頼、夜話（番号0〜71）、外伝 |
@@ -64,6 +66,10 @@ Node.js と Playwright（Chromium）が必要です。`game` の中で実行し�
 
 | 命令 | 内容 |
 |---|---|
+| `node art_t.js` | 別ファイルの絵（遅い回線、読み込みの失敗、電波なし、前の版からの更新） |
+| `node flick_t.js m`・`l` | ちらつき（画面を1コマずつ録り、一瞬だけ別の絵や白一色になるコマを探す） |
+| `node flick2_t.js 40` | お知らせの箱が、開いてから閉じるまでに一瞬消えないか |
+| `node read_t.js m ja 0` | 文字の読みやすさの一覧（背景との明暗差、隠れ、重なり）。`m`・`s`・`l` は画面の大きさ、`ja`・`en`、`0` は画面と盤、`1`〜`3` は主との戦い。目で見て判断するための道具で、合否は出ない |
 | `node land_t.js` | 横向きの画面（スマホ4つとパソコン2つの大きさ、途中で回す操作） |
 | `node en_t.js` | 英語版（日本語の残り、文字のはみ出し、主28体との戦い、切り替えと記録） |
 | `node t3.js` | スマホ3機種を想定した実際のタップ操作 |

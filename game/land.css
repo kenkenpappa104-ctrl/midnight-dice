@@ -72,3 +72,5 @@
 .stg h2{font-size:21px}.stg p{font-size:13px}.stg.sd svg{width:104px}.stg.sd{min-height:0}
 .gch>.pane{padding:9px 14px;font-size:13px;line-height:1.4}.gch>.pane>span:last-child{display:none}.gch>.btn{min-height:44px;padding-block:5px}.gpr{margin:5px 0 0}
 }
+
+.scr:has(.bview)>.hud::before{display:none}

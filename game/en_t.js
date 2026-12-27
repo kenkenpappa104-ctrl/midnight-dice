@@ -41,7 +41,7 @@ for(let k=0;k<3;k++){await E(()=>{if(B&&!B.busy){const x=B.h.findIndex(k=>cost(k
 if(!t)await look('癖',()=>{if(B&&!B.busy)ACT.gim();return 1}).then(cl);
 await E(()=>{if(B&&!B.busy){const e=B.es[0];if(e&&e.hp>e.max*.5)e.hp=Math.round(e.max*.49);S.run.hp=maxHP();B.ask=1;ACT.endt()}return 1});await idle(40);if(await E(()=>!B))break}}
 ok('主'+part.length+'体と戦える',done===part.length,done);
-await E(()=>{S.run.hp=1;return 1});
+await E(()=>{if(S.run)S.run.hp=1;return 1});
 await keep();const j=[...J_],v=[...V_];ok('画面に日本語が出ない',!j.length,j.slice(0,25).join(' / '));ok('文字がはみ出さない',!v.length,v.slice(0,40).join(' / '));
 await E(()=>{B=null;btEnd=null;modal.classList.remove('on');modal.innerHTML='';busy=false;S.run=null;newRun(2);S.coin=4321;save();title();return 1});
 ok('記録に文が入っていない',await E(()=>!/[\u3040-\u30ff\u3400-\u9fff]/.test(JSON.stringify(S))));

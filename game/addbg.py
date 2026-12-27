@@ -3,7 +3,7 @@
 import sys,glob
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor
-Q=50
+Q=76
 def web(k): Image.open(f'img/bg_{k}.jpg').convert('RGB').resize((900,1600),1).save(f'img/bg_{k}.webp',quality=Q,method=6)
 if len(sys.argv)>2:
     k,f=sys.argv[1:3];i=Image.open(f).convert('RGB')
