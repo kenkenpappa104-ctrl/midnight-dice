@@ -2,7 +2,7 @@
 const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();await Promise.all([['s',320,568],['m',412,892]].map(async([n,w,h])=>{const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a);
 g.on('pageerror',e=>console.log('ERR',n,e.message));const ok=(t,v,x='')=>console.log(v?'OK':'NG',n,t,v?'':x);
 try{await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.clear=6;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;SP.forEach((s,i)=>S.own[i]=N(20));hub()});
+await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.clear=6;for(const k of['b','n','bt','tw','cn','bs','ko'])S.tut[k]=1;SP.forEach((s,i)=>S.own[i]=N(20));hub()});
 const go=(st,pt,boss)=>E(([st,pt,boss])=>{B=null;S.party=pt;newRun(st);if(boss!=null)S.run.boss=boss;S.run.pos=S.run.ns.length-1;board();fight(2);return 1},[st,pt,boss]);
 // 最後の1つ手前まで読み、残りは画面を閉じて次へ（戦闘は始めない）
 const talk=async img=>{const r=[];for(let k=0;k<12;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),z=q.getBoundingClientRect(),m=$('.cast .on',modal),c=$$('.cast>div',modal).map(d=>+d.dataset.w);return{t:q.textContent,over:q.scrollHeight>q.clientHeight+1||z.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent,c,last:!keep_}});if(!s)break;r.push(s);if(img&&k===img[1]){await W(350);await g.screenshot({path:`pre${n}${img[0]}.png`})}if(s.last)break;await g.mouse.click(w/2,h-60);await W(50)}return r};

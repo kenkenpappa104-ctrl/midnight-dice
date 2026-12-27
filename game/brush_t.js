@@ -4,7 +4,7 @@ const wait=async(f,N=80)=>{for(let i=0;i<N;i++){if(await E(f))return 1;await W(1
 const clr=()=>E(()=>{modal.classList.remove('on');modal.innerHTML='';return 1});
 const btn=i=>E(i=>{$$('.ov .btn',modal)[i].click();return 1},i);
 try{await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;SP.forEach((s,i)=>{S.own[i]=N(30);S.dex[i]=2});S.clear=0;stT=0;hub();ACT.stages();return 1});
+await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko'])S.tut[k]=1;SP.forEach((s,i)=>{S.own[i]=N(30);S.dex[i]=2});S.clear=0;stT=0;hub();ACT.stages();return 1});
 ok('はじめはタブなし',await E(()=>!$('.stt')));
 await E(()=>{S.clear=2;hub();ACT.stages();return 1});ok('途中は二つ',await E(()=>$$('.stt button').length===2));
 await E(()=>{S.clear=6;S.a2=0;stT=0;hub();ACT.stages();return 1});await W(300);

@@ -48,8 +48,9 @@ bb.txt node bg_t.js s18
 bc.txt node bg_t.js s21
 bd.txt node bg_t.js s22
 r8.txt node chk50.js
+tri.txt node trio_t.js
 b7.txt node bg_t.js t5
 E
-grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt a12.txt a13.txt a14.txt a15.txt a16.txt al.txt am.txt b8.txt b9.txt bb.txt bc.txt bd.txt r7.txt r6.txt r3.txt r5.txt r4.txt fl1.txt fl2.txt fl3.txt r9.txt rp.txt act.txt cp1.txt cp2.txt rl1.txt rl2.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt att?.txt
+grep -c OK a5.txt a6.txt a7.txt a8.txt a9.txt a10.txt a11.txt a12.txt a13.txt a14.txt a15.txt a16.txt al.txt am.txt b8.txt b9.txt bb.txt bc.txt bd.txt r7.txt r6.txt r3.txt r5.txt r4.txt fl1.txt fl2.txt fl3.txt r9.txt rp.txt act.txt cp1.txt cp2.txt rl1.txt rl2.txt rb.txt b7.txt rn.txt la.txt lp.txt en1.txt en2.txt tri.txt att?.txt
 grep -c "overflow 0" r2.txt; tr -d '\n ' < r8.txt | cut -c1-200; echo
-grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt fl?.txt rl?.txt cp?.txt act.txt la.txt lp.txt en1.txt en2.txt att?.txt
+grep -HE "NG|ERR|停止" a?.txt a1?.txt b?.txt r?.txt fl?.txt rl?.txt cp?.txt act.txt la.txt lp.txt en1.txt en2.txt tri.txt att?.txt

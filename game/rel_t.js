@@ -4,7 +4,7 @@ const ok=(t,v,x='')=>console.log(v?'OK':'NG',t,v?'':JSON.stringify(x));
 (async()=>{const b=await chromium.launch();
 const open=async(w,h)=>{const g=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:1});g.on('pageerror',e=>console.log('ERR',e.message));
  await g.goto('file://'+__dirname+'/../midnight-dice.html'+(L==='en'?'?lang=en':''));await g.waitForTimeout(300);
- await g.evaluate(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','rl'])S.tut[k]=1;SP.forEach((s,i)=>{if(i<40){S.own[i]=N(20);S.dex[i]=2}});S.clear=4;S.coin=5000;S.party=[7,14,9];newRun(2);board();
+ await g.evaluate(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko','rl'])S.tut[k]=1;SP.forEach((s,i)=>{if(i<40){S.own[i]=N(20);S.dex[i]=2}});S.clear=4;S.coin=5000;S.party=[7,14,9];newRun(2);board();
   window.id_=(k,t)=>RELIC.findIndex(x=>x[4]===k&&x[3]===t);return 1});return g};
 try{
  const g=await open(390,844),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a);

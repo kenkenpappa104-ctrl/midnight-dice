@@ -12,7 +12,7 @@ await c.send('Page.startScreencast',{format:'jpeg',quality:60,maxWidth:w,maxHeig
 const rec=async(t,f,a,ms=900)=>{tag=t;try{if(f)await E(f,a);await W(ms)}catch(e){console.log('NG',t,e.message.slice(0,160))}tag='';await W(60)};
 const tap=async(t,q,ms=700)=>{tag=t;try{await E(q=>{const e=$$(q).at(-1);if(e)e.click();return 1},q);await W(ms)}catch(e){console.log('NG',t,e.message.slice(0,160))}tag=''};
 const shut=()=>E(()=>{modal.classList.remove('on');modal.innerHTML='';res_=null;return 1});
-await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;for(const k in ACT2)S.tut['bd'+ACT2[k].bd]=1;SP.forEach((s,i)=>{S.own[i]=N(30);S.dex[i]=2});S.clear=6;S.a2=6;S.coin=99999;S.party=[7,40,9];return 1});
+await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko'])S.tut[k]=1;for(const k in ACT2)S.tut['bd'+ACT2[k].bd]=1;SP.forEach((s,i)=>{S.own[i]=N(30);S.dex[i]=2});S.clear=6;S.a2=6;S.coin=99999;S.party=[7,40,9];return 1});
 await rec('表紙からアジト',()=>{wipe(hub);return 1},0,1800);await rec('アジト（待機）',null,0,1500);
 for(const a of['stages','team','fuse','gacha','quest','dex','hub'])await rec('切り替え '+a,a=>{ACT[a]();return 1},a,700);
 await rec('仲間の詳細',()=>{ACT.noct(7);return 1},0,600);await rec('特訓',()=>{ACT.train(7);return 1},0,900);

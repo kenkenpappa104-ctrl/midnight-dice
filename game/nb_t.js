@@ -2,7 +2,7 @@
 const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();await Promise.all([['s',320,568],['m',412,892]].map(async([n,w,h])=>{const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a);g.on('pageerror',e=>console.log('ERR',n,e.message));const ok=(t,v,x='')=>console.log(v?'OK':'NG',n,t,v?'':x),sh=t=>g.screenshot({path:`nb${n}${t}.png`});
 const wait=async(f,N=80)=>{for(let i=0;i<N;i++){if(await E(f))return 1;await W(100)}return 0};
 try{await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;SP.slice(0,72).forEach((s,i)=>{S.own[i]=N(35);S.dex[i]=2});S.clear=5;S.a2=0;S.coin=99999;hub();return 1});
+await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko'])S.tut[k]=1;SP.slice(0,72).forEach((s,i)=>{S.own[i]=N(35);S.dex[i]=2});S.clear=5;S.a2=0;S.coin=99999;hub();return 1});
 ok('36体、★2〜4が12体ずつ、性格も12体ずつ',await E(()=>{const A=SP.slice(72,108);return A.length===36&&[2,3,4].every(r=>A.filter(s=>s.r===r).length===12)&&[0,1,2].every(p=>A.filter(s=>s.per===p).length===12)}));
 ok('三人組は★も性格も属性もばらばら',await E(()=>{for(let i=72;i<108;i+=3)for(const k of['r','per','e'])if(new Set([0,1,2].map(j=>SP[i+j][k])).size<3)return false;return true}));
 ok('各夜に六体ずつ',await E(()=>A2K.every(k=>nbK(k).every(i=>ACT2[k].pool.includes(i))&&ACT2[k].pool.filter(i=>i>=72).length===6)));

@@ -2,7 +2,7 @@
 const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();await Promise.all([['s',320,568],['m',412,892]].map(async([n,w,h])=>{const g=await b.newPage({viewport:{width:w,height:h}}),W=t=>g.waitForTimeout(t),E=(f,a)=>g.evaluate(f,a);
 g.on('pageerror',e=>console.log('ERR',n,e.message));const ok=(t,v,x='')=>console.log(v?'OK':'NG',n,t,v?'':x);
 try{await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-const per=await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs'])S.tut[k]=1;SP.forEach((s,i)=>S.own[i]=N(20));hub();return[0,1,2].map(p=>SP.findIndex((s,i)=>s.per===p&&s.e<5&&![3,7,11,15,19,30].includes(i)))});
+const per=await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko'])S.tut[k]=1;SP.forEach((s,i)=>S.own[i]=N(20));hub();return[0,1,2].map(p=>SP.findIndex((s,i)=>s.per===p&&s.e<5&&![3,7,11,15,19,30].includes(i)))});
 const read=async(img)=>{const r=[];for(let k=0;k<12;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),z=q.getBoundingClientRect();return{t:q.textContent,over:q.scrollHeight>q.clientHeight+1||z.bottom>innerHeight,last:!keep_}});if(!s)break;r.push(s);if(img&&k===img[1]){await W(350);await g.screenshot({path:`act${n}${img[0]}.png`})}await g.mouse.click(w/2,h-60);await W(50);if(s.last)break}return r};
 const good=(r,len)=>r.length===len&&r.every(s=>!s.over&&!/undefined|\[object/.test(s.t));
 const wait=async f=>{for(let i=0;i<60;i++){if(await E(f))return 1;await W(100)}return 0};

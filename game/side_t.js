@@ -24,7 +24,7 @@ const run=async(b,n,w,h)=>{
   try{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
     ok('はじめは開いていない',await E(()=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.sd=undefined;save();S=norm(JSON.parse(localStorage.getItem(KEY)));hub();ACT.stages();return !$('.stt')&&!sdNew()&&typeof S.sd==='object'}));
-    await E(()=>{S.clear=1;S.own[41]=N(3);S.own[0].lv=9;S.tro.g1=0;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};save();hub()});
+    await E(()=>{S.clear=1;S.own[41]=N(3);S.own[0].lv=9;S.tro.g1=0;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1,ko:1};save();hub()});
     ok('三人がそろうまで開かない',await E(()=>{S.dex[41]=2;S.dex[48]=1;hub();stT=1;ACT.stages();return !sdNew()&&!!$('.stg.sd.lock')&&!$('.stg.sd .nxt')&&/1\/3/.test(scr.innerText)&&$$('.stg.sd[data-v=s0] .ptr .no').length===2}));await shot(500);
     await g.click('.stg.sd');await shot();
     ok('会いかたの案内',await E(()=>/ウツロ鎧/.test(modal.innerText)&&/まだ/.test(modal.innerText)&&$$('.whr',modal).length===2&&$('.ov',modal).scrollWidth<=$('.ov',modal).clientWidth&&!S.run));
@@ -226,7 +226,7 @@ const more=async(b,n,w,h,id)=>{
   const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();const p=await E(()=>$('.pgn',modal)?.textContent);await g.mouse.click(w/2,h-60);await g.waitForFunction(p=>!$('.scn',modal)||$('.pgn',modal)?.textContent!==p,p,{timeout:2500}).catch(()=>{});await W(60)}return seen};
   try{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
+    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1,ko:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
     ok('一覧に出る',await E(k=>!!$(`.stg.sd[data-v=${k}]:not(.lock) .slh`),id));
     await g.click(`.stg.sd[data-v=${id}]`);await shot();
     ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));
