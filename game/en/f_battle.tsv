@@ -457,3 +457,15 @@ HPを減らされずに勝つ	Win without losing HP
 <b>⟦2⟧</b>：⟦3⟧<br><b>HP半分以下</b>：⟦4⟧	<b>⟦2⟧</b>: ⟦3⟧<br><b>Below half HP</b>: ⟦4⟧
 （撃破）	 (defeated)
 癖が解けるのは、弱点を突いた主だけ。奥義は両方に効く。倒した主の癖は消える。	A weakness hit counters the quirk of that Master only; an Ultimate counters both. A fallen Master's quirk is gone.
+偶数	Even
+奇数	Odd
+どれも当たり！	All win!
+どの数字も当たり ⟦0⟧倍	Every number wins ⟦0⟧x
+当たり ⟦0⟧<br>⟦1⟧	Win: ⟦0⟧<br>⟦1⟧
+次も同じ	Same next
+次は ⟦0⟧	Next: ⟦0⟧
+赤か黒か！ 盤が<b>奇数か偶数</b>を指す|当たりの札は1.3倍、はずれは0.7倍。弱点を突けば、ぜんぶ当たり	Red or Black! The wheel points to <b>odd or even</b>|Winning cards 1.3x, the rest 0.7x. Hit the weakness and they all win
+赤か黒か！ 当たりが<b>二つの数字</b>だけになった|当たれば1.6倍。盤のつぎの目も、見ておこう	Red or Black! Now only <b>two numbers</b> win|Winners are 1.6x. Keep an eye on what comes next
+当	Win
+外	Miss
+取りもどしたもの	Won Back

@@ -241,3 +241,4 @@ body,html{color:#f3ead6}
 .abd{display:grid;grid-template-columns:1fr 1fr;gap:8px}.abd .pane{margin:0;min-width:0;font-size:12.5px;line-height:1.55;padding:10px 11px;overflow-wrap:anywhere}.abd h2{font-size:18px}.aba{width:min(68%,150px);margin:0 auto}.abt{font-size:13px;margin:10px 2px 0;line-height:1.6}.abw{display:flex;justify-content:center;gap:10px;margin-bottom:6px}.abw>div{width:min(42%,130px)}
 /* 主が2体 */
 .ens.n2 .en.boss{max-width:50%;min-width:0}.ens.n2 .en.boss .art{max-width:min(210px,24dvh)}.ens.n2 .en.boss .nm{font-size:12px;padding:2px 5px;gap:3px;max-width:100%;flex-wrap:wrap;justify-content:center;row-gap:0}.ens.n2 .en.boss .st{white-space:normal;max-width:100%;font-size:11.5px}.ens.n2 .en.boss .st u{display:inline-block;margin:0 1px 1px}.ens.n2 .en.boss .it{font-size:13px;padding:1px 7px}.ens.n2 .en.boss .it .n{font-size:17px}
+@media(max-width:350px){.stg h2{font-size:21px}.sec.act{letter-spacing:.04em;padding-right:12px}}

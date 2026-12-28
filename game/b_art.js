@@ -41,6 +41,7 @@ const NAVI=pic('navi',''),NAVIUP=pic('navi','',1);
 const STAR=`<svg viewBox="0 0 100 100" aria-hidden="true">${p('M50 0l14 34 36 3-28 23 9 38-31-21-31 21 9-38L0 37l36-3z',W)}</svg>`;
 const COIN=`<svg viewBox="0 0 24 24" aria-hidden="true">${c(12,12,11,'#d9a441')}${p('M12 5l5 7-5 7-5-7z')}</svg>`;
 const IC={
+wheel:p('M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM11 4v5L7.500 5.500Q9 4.200 11 4zM13 4q2 .2 3.500 1.500L13 9zM18.500 7.500Q19.800 9 20 11h-5zM20 13q-.2 2-1.500 3.500L15 13zM16.500 18.500Q15 19.800 13 20v-5zM11 20q-2-.2-3.500-1.500L11 15zM5.500 16.500Q4.200 15 4 13h5zM4 11q.2-2 1.500-3.500L9 11z','currentColor','fill-rule="evenodd"'),
 battle:p('M4 3l11 10-2 2L3 5zM20 3L9 13l2 2L21 5zM5 14l5 5-2 2-2-2-3 3-1-1 3-3-2-2zM19 14l-5 5 2 2 2-2 3 3 1-1-3-3 2-2z','currentColor'),
 elite:p('M4 2l4 4h8l4-4 1 11-3 4v5H6v-5l-3-4zM7 10l4 4-4 1zM17 10l-4 4 4 1z','currentColor','fill-rule="evenodd"'),
 coin:p('M12 1l9 11-9 11-9-11zM12 7l-4 5 4 5 4-5z','currentColor','fill-rule="evenodd"'),

@@ -120,7 +120,7 @@ details p{padding-left:4px}
 </head>
 <body>
 <header class="top w"><div class="sky" id="sky"></div>
-<div class="ttl"><h1><span>真夜中ダイス</span> <span>設定資料集</span></h1><p>キャラクター120体と主人公、40の夜、第三幕の構想</p></div>
+<div class="ttl"><h1><span>真夜中ダイス</span> <span>設定資料集</span></h1><p>キャラクター121体と主人公、41の夜、第三幕の構想</p></div>
 <div class="cast" id="cast"></div></header>
 <div class="bar w"><div class="in">
 <div class="tabs" role="tablist"><button role="tab" id="t0" data-t="0">キャラクター</button><button role="tab" id="t1" data-t="1">夜と舞台</button><button role="tab" id="t2" data-t="2">第三幕の構想</button></div>
@@ -133,7 +133,7 @@ details p{padding-left:4px}
 <script>
 {
 const D=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),ART='../art/',TH='t/',v=k=>D.V[k]?'?v='+D.V[k]:'';
-const GN=['第一幕の主','第二幕の主','外伝の主','道中の仲間（第一幕）','道中の仲間（第二幕）'],NG=['第一幕','第二幕「おしまいのない絵本」','外伝'];
+const GN=['第一幕の主','第二幕の主','外伝の主','道中の仲間（第一幕）','道中の仲間（第二幕）','第三幕の主'],NG=['第一幕','第二幕「おしまいのない絵本」','外伝','第三幕「夜を賭けた者たち」'];
 const H={id:'hero',n:'怪盗（主人公）',en:'The Thief',r:0,e:6,p:-1,g:-1,d:'白い手袋の怪盗。ダイス卿には「怪盗クン」、仲間には「キミ」と呼ばれ、本当の名まえは、まだだれも口にしていない。',sk:D.hero,t:[],at:[]};
 const all=[H,...D.ch],by=i=>all.find(c=>c.id==i),nt=k=>D.nights.find(n=>n.k===k),pk=c=>c.id==='hero'?'hero':c.id===30?'n30':'n'+c.id;
 const big=c=>c.id===30?ART+'navi.webp'+v('navi'):ART+pk(c)+'.webp'+v(pk(c)),th=c=>TH+pk(c)+'.webp'+v(c.id===30?'navi':pk(c)),bg=n=>ART+n.bg+'.webp'+v(n.bg),bt=n=>TH+n.bg+'.webp'+v(n.bg);
@@ -156,7 +156,7 @@ function draw(){
   M.innerHTML=`<p class="cnt" aria-live="polite">${list.length}件</p><div class="grid">${h||'<p class="none">あてはまるキャラクターがいません。条件をへらしてみてください。</p>'}</div>`}
  if(tab===1){const L=D.nights.filter(n=>!q||[n.n,n.d,n.j,by(n.boss).n,...(n.pt||[]).map(i=>by(i).n)].join(' ').toLowerCase().includes(q));
   M.innerHTML=NG.map((g,i)=>{const z=L.filter(n=>n.g===i);return z.length?`<h2 class="sect">${g}<small>${z.length}</small></h2><div class="ng" style="padding-bottom:14px">${z.map(NL).join('')}</div>`:''}).join('')||'<p class="none">あてはまる夜がありません。</p>'}
- if(tab===2)M.innerHTML=`<div class="a3"><h2>夜を賭けた者たち</h2><p>まだゲームには入っていない、これからの案です。名まえも数字も変わることがあります。</p><p>絵本の裏から落ちた質札には「怪盗の名まえ」、借り主は「ダイス卿」とある。取られたものを取り返すため、真夜中のあいだだけ開く地下の賭場へ向かう。</p></div><div class="ac">${D.act3.map(a=>{const e=D.EL.findIndex(z=>a.a.includes('・'+z[0]+'・'));return`<article style="--e:${ec(e)}"><div class="ap" style="background-image:url(a3/${a.bg}.webp)"><img src="a3/${a.pic}.webp" alt="${a.n}の絵" loading="lazy"></div><button class="bo" data-bo aria-pressed="false">背景だけを見る</button><small class="note">${a.night}　${a.h.join('　')}</small><h3>${a.n}</h3><ul class="fa"><li>${a.a.split('　')[0]}</li><li>${a.a.split('　')[1]||''}</li></ul><p class="lead">${a.q}</p><dl><dt>生い立ち</dt><dd>${a.bio}</dd><dt>取られたもの</dt><dd>${a.lost}</dd><dt>結末</dt><dd>${a.end}</dd><dt>癖「${a.gim[0]}」</dt><dd>${a.gim[1]}<br>HP半分以下：${a.half}</dd><dt>盤「${a.bd[0]}」</dt><dd>${a.bd[1]}</dd></dl></article>`}).join('')}</div>`;
+ if(tab===2)M.innerHTML=`<div class="a3"><h2>夜を賭けた者たち</h2><p>第十三夜は、もうゲームで遊べます。そのほかの夜は、これからの案です。名まえも数字も変わることがあります。</p><p>絵本の裏から落ちた質札には「怪盗の名まえ」、借り主は「ダイス卿」とある。取られたものを取り返すため、真夜中のあいだだけ開く地下の賭場へ向かう。</p></div><div class="ac">${D.act3.map(a=>{const e=D.EL.findIndex(z=>a.a.includes('・'+z[0]+'・'));return`<article style="--e:${ec(e)}"><div class="ap" style="background-image:url(${a.in?ART:'a3/'}${a.bg}.webp)"><img src="${a.in?ART:'a3/'}${a.pic}.webp" alt="${a.n}の絵" loading="lazy"></div><button class="bo" data-bo aria-pressed="false">背景だけを見る</button><small class="note">${a.in?'<b>ゲームで遊べます</b>　':''}${a.night}　${a.h.join('　')}</small><h3>${a.n}</h3><ul class="fa"><li>${a.a.split('　')[0]}</li><li>${a.a.split('　')[1]||''}</li></ul><p class="lead">${a.q}</p><dl><dt>生い立ち</dt><dd>${a.bio}</dd><dt>取られたもの</dt><dd>${a.lost}</dd><dt>結末</dt><dd>${a.end}</dd><dt>癖「${a.gim[0]}」</dt><dd>${a.gim[1]}<br>HP半分以下：${a.half}</dd><dt>盤「${a.bd[0]}」</dt><dd>${a.bd[1]}</dd></dl></article>`}).join('')}</div>`;
 }
 const nav=()=>`<div class="nav"><button data-go="-1" aria-label="前へ">前へ</button><button data-go="1" aria-label="次へ">次へ</button><button class="x" data-x>とじる</button></div>`;
 const pr=t=>`<p>${t}</p>`,lines=(L,n)=>L.map(([w,t])=>{const nm=w===-2?'':w==='p'?'仲間（先頭）':w==='q'?'仲間（二番手）':w==='r'?'仲間（三番手）':by(w)?by(w).n:'';const b=Array.isArray(t)?t.map((z,i)=>`<span class="v3"><em>${D.PERS[i]||''}</em>${z}</span>`).join(''):t;return`<div class="ln ${nm?'':'nr'}">${nm?`<b>${nm}</b><div>${b}</div>`:`<p style="grid-column:1/-1;margin:0">${b}</p>`}</div>`}).join('');
@@ -176,7 +176,7 @@ ${c.tr?`<h3>得意技「${c.tr[0]}」</h3><p>${c.tr[1]}</p>`:''}
 ${c.at.length?`<h3>出てくる夜</h3><div class="lk">${c.at.map(([k,w])=>{const z=nt(k);return`<button data-n="${k}"><img class="bgp" src="${bt(z)}" alt="" loading="lazy"><span>${z.n}<small>${z.j}・${w}</small></span></button>`}).join('')}</div>`:''}</div>`;
  const A=$('#art'),set=b=>{bgm=b;A.className='art b'+b;A.style.backgroundImage=b===3?`url("${bg(n||nt(c.at[0][0]))}")`:'';A.querySelectorAll('[data-b]').forEach(q=>q.setAttribute('aria-pressed',+q.dataset.b===b))};A.set=set;set(bgm===3&&!c.at.length?0:bgm)}
 function night(n){const b=by(n.boss);$('#dlg').innerHTML=`<div class="art b3" id="art" style="--e:${ec(b.e)};background-image:url('${bg(n)}');background-position:50% 50%">${nav()}</div>
-<div class="tx"><p class="en">${n.j}　${NG[n.g]}　推奨Lv${n.lv}</p><h2>${n.n}</h2><p class="lead">${n.d}</p>${n.tale?`<p>もとの童話：${n.tale}</p>`:''}${n.page?`<p>書きなおした最後の一行：『${n.page}』</p>`:''}
+<div class="tx"><p class="en">${n.j}　${NG[n.g]}　推奨Lv${n.lv}</p><h2>${n.n}</h2><p class="lead">${n.d}</p>${n.tale?`<p>もとの童話：${n.tale}</p>`:''}${n.page?`<p>${n.g===3?'取りもどすもの':'書きなおした最後の一行'}：『${n.page}』</p>`:''}
 <h3>主</h3><div class="lk">${lk(b)}</div>${n.pt?`<h3>出撃する三人</h3><div class="lk">${n.pt.map(i=>lk(by(i))).join('')}</div>`:''}${n.gs!=null?`<h3>客演</h3><div class="lk">${lk(by(n.gs))}</div>`:''}
 <h3>会話</h3>${[['はじまり',n.on],['決戦の前',n.bo],['幕切れ',n.end]].filter(z=>z[1].length).map(([t,l],i)=>`<details${i?'':' open'}><summary>${t}</summary>${lines(l)}</details>`).join('')}
 <h3>道中で会う者たち</h3><div class="lk">${n.pool.map(i=>lk(by(i))).join('')}</div></div>`}
