@@ -239,3 +239,7 @@ HP20%回復	Restore 20% HP
 不死鳥の灰で、立ち上がった	The Phoenix Ash brought you back
 ⟦1⟧枚	⟦1⟧ coins
 同じ段階のお宝。運がよければ、一つ上	A Treasure of the same grade. With luck, one grade higher
+⟦1⟧踏み込んだ距離 <b>⟦2⟧/⟦3⟧マス</b><br>手に入れたコイン <b>⟦4⟧枚</b><br>	⟦1⟧Distance covered: <b>⟦2⟧/⟦3⟧ spaces</b><br>Coins earned: <b>⟦4⟧</b><br>
+<b>ダイス卿の見立て</b><br>⟦5⟧	<b>Lord Dice's verdict</b><br>⟦5⟧
+<b>⟦0⟧階</b>で力つきた。踏破 <b>⟦1⟧階</b>・最高 <b>⟦2⟧階</b><br>	You fell on <b>floor ⟦0⟧</b>. Cleared: <b>⟦1⟧</b> · Best: <b>⟦2⟧</b><br>
+もう一度、七体を選ぶ	Choose seven again

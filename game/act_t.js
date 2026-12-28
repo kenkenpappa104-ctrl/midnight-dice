@@ -8,7 +8,7 @@ const good=(r,len)=>r.length===len&&r.every(s=>!s.over&&!/undefined|\[object/.te
 const wait=async f=>{for(let i=0;i<60;i++){if(await E(f))return 1;await W(100)}return 0};
 for(let st=0;st<6;st++){let bad=[];for(let p=0;p<3;p++){for(const[k,L]of[['OPN',6],['EDN',5]]){await E(([k,st,pt])=>{S.party=pt;const s=STAGES[st];scene(cast_((k==='OPN'?OPN:EDN)[st],s.boss),['第一夜',s.n],s.boss);return 1},[k,st,[per[p],per[(p+1)%3],per[(p+2)%3]]]);const r=await read(p===0?[k+st,k==='OPN'?1:2]:0);if(!good(r,L))bad.push(r)}}ok('会話'+(st+1),!bad.length,JSON.stringify(bad).slice(0,300))}
 // 本物の流れ：初めてだけ幕開けが出る→主を倒すと幕切れ
-await E(()=>{S.clear=1;S.party=[0,4,8];S.tut.o1=0;hub();stT=0;ACT.stages();return 1});await W(400);await g.screenshot({path:`act${n}list.png`});ok('一覧に第一幕',await E(()=>/第一幕/.test($('.body').textContent)&&$$('.stg').length===STAGES.length));
+await E(()=>{S.clear=1;S.party=[0,4,8];S.tut.o1=0;hub();stT=0;ACT.stages();return 1});await W(400);await g.screenshot({path:`act${n}list.png`});ok('一覧に第一幕',await E(()=>/第一幕/.test($('.body').textContent)&&$$('.stg').length===STAGES.length+1));
 await E(()=>{ACT.go('1');return 1});ok('初めては幕開けが出る',await wait(()=>!!$('.scn',modal)));await read();await W(300);
 await E(()=>{S.run=null;hub();ACT.go('1');return 1});await wait(()=>!!$('.dlg',modal));ok('二度目は短い案内',await E(()=>!$('.scn',modal)&&!!$('.dlg',modal)));await g.mouse.click(w/2,h-60);await W(300);
 const fightB=async st=>{await E(st=>{B=null;S.clear=Math.max(S.clear,st);S.party=[0,4,8];newRun(st);S.run.pos=S.run.ns.length-1;board();fight(2);return 1},st);await W(400);await g.click('.skp');await wait(()=>!!B&&!B.busy&&B.h.length>0&&!!$('.blm'));await W(200)};

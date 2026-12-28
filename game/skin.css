@@ -235,3 +235,7 @@ body,html{color:#f3ead6}
 .cpn{color:#ffd98a;font-weight:700}
 
 .ov{justify-content:safe center}.pile .kok{color:#e6c98a}.pile .kok.ok{color:#ffd76a;font-weight:700}
+
+.abb{display:flex;gap:8px;padding:0 14px 8px;position:relative;z-index:3}.abb .btn{margin:0;flex:1}.abb .btn.r{flex:2}
+.abn{position:absolute;left:5px;bottom:40px;min-width:28px;padding:2px 6px;background:#a3202f;color:#fbf0d8;font:400 14px/1.4 var(--disp);text-align:center;box-shadow:0 0 0 1.5px #d9a441;z-index:3;white-space:nowrap}
+.abo{display:flex;align-items:center;gap:8px}.aba{width:42%;flex:none}.abo .pane{flex:1;min-width:0;font-size:13.5px;padding:12px 14px}.abo h2{font-size:20px}
