@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>真夜中ダイス 設定資料集</title>
+<meta name="claude:search" content="ゲーム「真夜中ダイス」の設定資料集（図鑑・アートブック）。キャラクター120体と主人公の絵、性格、生い立ち、癖、札、夜話を、名前や属性で探して読める。40の夜の背景と会話、第三幕の構想ものっている。夜の街と羊皮紙の見た目。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1d1526;--deep:#140e1b;--ink:#f3ead6;--sub:#c3b5c4;--line:#4a3a55;--pp:#efe5cd;--pi:#2b1d1a;--ps:#6b5548;--red:#a3202f;--gold:#d9a441;--disp:"Kaisei Tokumin","Hiragino Mincho ProN","Noto Serif JP",serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+h1 span{display:inline-block}
+.up{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:4;min-height:48px;padding:0 16px;background:var(--red);color:#fff6e6;border-radius:4px;font-weight:700}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1.2;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:auto}
+/* 表紙 */
+.top{position:relative;overflow:hidden;background:var(--deep)}
+.top .sky{position:absolute;inset:0;background-size:cover;background-position:50% 42%;opacity:.62}
+.top .sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#140e1b99,#140e1b22 45%,#1d1526 98%)}
+.cast{position:relative;height:clamp(210px,min(42vw,52vh),440px);max-width:1100px;margin:auto}
+.cast button{position:absolute;bottom:0;transform:translateX(-50%);filter:drop-shadow(0 8px 14px #000b)}
+.cast img{height:100%;width:auto;max-width:none}
+.ttl{position:relative;padding-top:clamp(20px,4vw,44px);text-align:center;text-shadow:0 2px 12px #000}
+.ttl h1{font-size:clamp(32px,6vw,52px);line-height:1.08}
+.ttl p{margin:8px 0 0;color:#efe3ea}
+/* 上の帯 */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1 1 0;min-height:46px;font:800 clamp(14px,3.7vw,18px)/1.2 var(--disp);background:var(--deep);color:var(--sub);border-radius:4px;padding:4px 6px}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff6e6}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;margin-top:8px}
+.fl input,.fl select{height:44px;font-size:16px;background:var(--deep);border:1px solid var(--line);border-radius:4px;padding:0 12px;width:100%}
+.fl input::placeholder{color:#a597a8}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:2px;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:0 13px;border-radius:22px;background:var(--deep);border:1px solid var(--line);font-size:14px;font-weight:700}
+.chips button[aria-pressed=true]{background:var(--c,var(--pp));color:var(--ci,var(--pi));border-color:transparent}
+.cnt{color:var(--sub);font-size:14px;margin:14px 0 10px}
+/* 一覧 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,46%),1fr));gap:10px;padding-bottom:60px}
+.cd{position:relative;display:block;text-align:left;border-radius:6px;overflow:hidden;background:linear-gradient(165deg,color-mix(in oklab,var(--e) 88%,#fff),color-mix(in oklab,var(--e) 52%,#140e1b) 74%);aspect-ratio:3/4}
+.cd img{position:absolute;inset:4% 4% 22%;width:92%;height:74%;object-fit:contain;filter:drop-shadow(0 5px 6px #0008);transition:transform .2s}
+.cd:hover img{transform:scale(1.05)}
+.cd span{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;background:linear-gradient(#140e1b00,#140e1bdd 38%)}
+.cd b{display:block;font:800 16px/1.25 var(--disp)}
+.cd small{font-size:13px;color:#f0dfb4;line-height:1.3;display:block}
+.sect{grid-column:1/-1;font-size:22px;margin:18px 0 2px;display:flex;align-items:baseline;gap:10px}
+.sect small{font:500 14px/1.4 "Zen Kaku Gothic New",sans-serif;color:var(--sub)}
+.none{grid-column:1/-1;padding:40px 0;color:var(--sub)}
+/* 夜 */
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px;padding-bottom:60px}
+.nc{position:relative;display:block;text-align:left;border-radius:6px;overflow:hidden;background:var(--deep)}
+.nc>img{width:100%;aspect-ratio:480/298;object-fit:cover}
+.nc>.bs{aspect-ratio:auto;object-fit:contain;max-width:60%;position:absolute;right:6px;top:10px;width:auto;height:calc(100% - 92px);max-height:170px;filter:drop-shadow(0 4px 7px #000c)}
+.nc span{display:block;padding:10px 14px 14px}
+.nc b{font:800 19px/1.3 var(--disp);display:block}
+.nc small{font-size:14px;color:var(--sub);line-height:1.5;display:block}
+/* 詳細 */
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog[open]{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr)}
+.art{position:relative;overflow:hidden;background:linear-gradient(165deg,color-mix(in oklab,var(--e) 85%,#fff),color-mix(in oklab,var(--e) 45%,#140e1b) 78%);display:flex;align-items:center;justify-content:center}
+.art.b1{background:#fff}.art.b2{background:#0b080e}.art.b3{background-size:cover;background-position:50% 60%}
+.art>img{width:100%;height:100%;object-fit:contain;padding:8px;filter:drop-shadow(0 8px 12px #0007)}
+.art.b1>img{filter:none}
+.art.big{position:fixed;inset:0;z-index:9;overflow:auto;display:block}
+.art.big>img{width:max(100%,1000px);height:auto;max-width:none;cursor:zoom-out}
+.abtn{position:absolute;left:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.abtn button,.nav button{min-height:44px;min-width:44px;padding:0 13px;background:#140e1bdd;color:var(--ink);border-radius:4px;font-size:14px;font-weight:700}
+.abtn button[aria-pressed=true]{background:var(--pp);color:var(--pi)}
+.nav{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));left:10px;right:10px;display:flex;gap:6px;z-index:2}
+.nav .x{margin-left:auto}
+.tx{overflow-y:auto;background:var(--pp);color:var(--pi);padding:26px clamp(18px,3vw,44px) 60px;overscroll-behavior:contain}
+.tx>*{max-width:720px}
+.tx h2{font-size:clamp(30px,4.4vw,44px)}
+.tx .en{color:var(--ps);font-size:15px;margin:2px 0 0}
+.tx h3{font-size:20px;margin:30px 0 8px;padding-bottom:5px;border-bottom:2px solid var(--pi)}
+.tx p{margin:0 0 10px}
+.lead{font:800 18px/1.65 var(--disp);margin:14px 0!important}
+.fa{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;padding:0;list-style:none}
+.fa li{background:#dccdae;border-radius:3px;padding:3px 10px;font-size:14px;font-weight:700}
+.fa .el{color:#fff;background:color-mix(in oklab,var(--c) 78%,#000)}
+.tx dl{margin:0;display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:8px 14px}
+.tx dt{font-weight:700;color:#8a1a28}.tx dd{margin:0}
+.sk{list-style:none;margin:0;padding:0}
+.sk li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 10px;padding:8px 0;border-bottom:1px solid #cdbd9c}
+.sk i{grid-row:1/3;font:800 18px/34px var(--disp);width:34px;height:34px;text-align:center;border-radius:50%;color:#fff;background:color-mix(in oklab,var(--c) 78%,#000)}
+.sk b{line-height:1.4}.sk small{font-size:14px;line-height:1.5;color:var(--ps)}
+details{border-bottom:1px solid #cdbd9c}
+summary{cursor:pointer;min-height:48px;padding:10px 0;font:800 17px/1.6 var(--disp)}
+details p{padding-left:4px}
+.ln{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr);gap:4px 12px;margin-bottom:10px}
+.ln>b{color:#8a1a28;font-size:14px;line-height:1.9}
+.nr p{color:var(--ps)}
+.v3{display:block;font-size:15px}.v3 em{font-style:normal;color:var(--ps);font-size:13px;margin-right:6px}
+.lk{display:flex;flex-wrap:wrap;gap:8px}
+.lk button{display:flex;align-items:center;gap:8px;background:#dccdae;border-radius:4px;min-height:48px;padding:3px 12px 3px 4px;text-align:left;font-weight:700;font-size:14px;line-height:1.35}
+.lk img{width:42px;height:42px;object-fit:contain}.lk .bgp{width:62px;object-fit:cover;border-radius:3px}
+.lk small{display:block;font-weight:500;color:var(--ps);font-size:13px}
+.note{font-size:14px;color:var(--ps)}
+/* 第三幕 */
+.a3{max-width:760px;padding-block:20px 6px}.a3 h2{font-size:clamp(26px,5vw,38px)}
+.ac{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));padding-bottom:60px}
+.ac article{background:var(--pp);color:var(--pi);border-radius:6px;padding:18px 20px;border-top:10px solid color-mix(in oklab,var(--e) 80%,#000)}
+.ac h3{font-size:26px}.ac p{margin:8px 0}.ac dl{margin:12px 0 0}.ac dt{font-weight:700;color:#8a1a28;margin-top:10px}.ac dd{margin:0;font-size:15px}
+@media(max-width:760px){dialog[open]{display:block;overflow-y:auto}.art{height:min(58dvh,100vw)}.art.big{height:auto}.tx{overflow:visible;padding-top:20px}.nav{position:fixed;top:auto;bottom:0;left:0;right:0;padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));background:#140e1b;border-top:1px solid var(--line)}.nav button{background:#33263e;padding:0 20px}.tx{padding-bottom:110px}.tx dl{display:block}.tx dt{margin-top:10px}.ln{display:block}.bar{position:static}
+.fl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fl .q{grid-column:1/-1}html{scroll-padding-top:220px}}
+@media(max-height:560px){.bar{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top w"><div class="sky" id="sky"></div>
+<div class="ttl"><h1><span>真夜中ダイス</span> <span>設定資料集</span></h1><p>キャラクター120体と主人公、40の夜、第三幕の構想</p></div>
+<div class="cast" id="cast"></div></header>
+<div class="bar w"><div class="in">
+<div class="tabs" role="tablist"><button role="tab" id="t0" data-t="0">キャラクター</button><button role="tab" id="t1" data-t="1">夜と舞台</button><button role="tab" id="t2" data-t="2">第三幕の構想</button></div>
+<div id="fil"><div class="fl"><input class="q" id="q" type="search" placeholder="名前・設定・癖・夜話で探す" aria-label="探す"><select id="grp" aria-label="分類"></select><select id="srt" aria-label="ならび"><option value="0">分類ごと</option><option value="1">番号順</option><option value="2">星の多い順</option><option value="3">属性順</option></select></div>
+<div class="chips" id="chips"></div></div></div></div>
+<main class="w"><div class="in" id="main"></div></main>
+<button class="up" data-up hidden>上へ</button>
+<dialog id="dlg" aria-label="くわしい設定"></dialog>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),$=s=>document.querySelector(s),ART='../art/',TH='t/',v=k=>D.V[k]?'?v='+D.V[k]:'';
+const GN=['第一幕の主','第二幕の主','外伝の主','道中の仲間（第一幕）','道中の仲間（第二幕）'],NG=['第一幕','第二幕「おしまいのない絵本」','外伝'];
+const H={id:'hero',n:'怪盗（主人公）',en:'The Thief',r:0,e:6,p:-1,g:-1,d:'白い手袋の怪盗。ダイス卿には「怪盗クン」、仲間には「キミ」と呼ばれ、本当の名まえは、まだだれも口にしていない。',sk:D.hero,t:[],at:[]};
+const all=[H,...D.ch],by=i=>all.find(c=>c.id==i),nt=k=>D.nights.find(n=>n.k===k),pk=c=>c.id==='hero'?'hero':c.id===30?'n30':'n'+c.id;
+const big=c=>c.id===30?ART+'navi.webp'+v('navi'):ART+pk(c)+'.webp'+v(pk(c)),th=c=>TH+pk(c)+'.webp'+v(c.id===30?'navi':pk(c)),bg=n=>ART+n.bg+'.webp'+v(n.bg),bt=n=>TH+n.bg+'.webp'+v(n.bg);
+const st=c=>'★'.repeat(c.r),ec=e=>D.EL[e][1],en=e=>D.EL[e][0],strip=s=>s.replace(/<[^>]+>/g,'');
+for(const c of all)c.s=[c.n,c.en,c.d,c.tr&&c.tr.join(),c.gim&&c.gim.join(),c.m&&Object.values(c.m).join(),c.sk.map(s=>s[0]).join(),c.t.map(t=>t.t+t.l.join('')).join(),c.at.map(a=>nt(a[0]).n).join(),c.tale,c.tie].join(' ').toLowerCase();
+let tab=0,f={e:-1,r:0,p:-1},list=all;
+$('#sky').style.backgroundImage=`url("${ART}bg_0.webp${v('bg_0')}")`;
+$('#cast').innerHTML=[[71,10,70],[15,90,72],[19,26,82],[7,75,80],[11,62,88],[3,43,92],['hero',52,78]].map(([i,x,h])=>`<button style="left:${x}%;height:${h}%" data-c="${i}" aria-label="${by(i).n}"><img src="${th(by(i))}" alt=""></button>`).join('');
+$('#grp').innerHTML='<option value="-1">すべての分類</option>'+GN.map((g,i)=>`<option value="${i}">${g}</option>`).join('');
+const chips=()=>{$('#chips').innerHTML=[0,1,2,3,4].map(e=>`<button data-f="e" data-v="${e}" aria-pressed="${f.e===e}" style="--c:${ec(e)};--ci:#140e1b">${en(e)}</button>`).join('')+[5,4,3,2,1].map(r=>`<button data-f="r" data-v="${r}" aria-pressed="${f.r===r}">★${r}</button>`).join('')+D.PERS.map((p,i)=>`<button data-f="p" data-v="${i}" aria-pressed="${f.p===i}">${p}</button>`).join('')};
+const card=c=>`<button class="cd" style="--e:${ec(c.e)}" data-c="${c.id}"><img src="${th(c)}" alt="" loading="lazy"><span><b>${c.n}</b><small>${c.r?st(c)+' '+en(c.e):'主人公'}</small></span></button>`;
+const lk=(c,s='')=>`<button data-c="${c.id}"><img src="${th(c)}" alt="" loading="lazy"><span>${c.n}<small>${s||st(c)+' '+en(c.e)}</small></span></button>`;
+const NL=n=>`<button class="nc" data-n="${n.k}"><img src="${bt(n)}" alt="" loading="lazy"><img class="bs" src="${th(by(n.boss))}" alt="" loading="lazy"><span><small>${n.j}　推奨Lv${n.lv}　主：${by(n.boss).n}</small><b>${n.n}</b><small>${n.d}</small></span></button>`;
+function draw(){
+ document.querySelectorAll('.tabs button').forEach((b,i)=>b.setAttribute('aria-selected',i===tab));$('#fil').hidden=tab===2;$('#chips').hidden=$('#grp').hidden=$('#srt').hidden=tab===1;
+ const q=$('#q').value.trim().toLowerCase(),M=$('#main');
+ if(tab===0){chips();const g=+$('#grp').value,so=+$('#srt').value;list=all.filter(c=>(!q||c.s.includes(q))&&(g<0||c.g===g)&&(f.e<0||c.e===f.e)&&(!f.r||c.r===f.r)&&(f.p<0||c.p===f.p));
+  const ord=c=>c.id==='hero'?-1:c.id;list.sort((a,b)=>so===0?a.g-b.g||(a.g<2?D.nights.findIndex(n=>n.boss===a.id)-D.nights.findIndex(n=>n.boss===b.id):ord(a)-ord(b)):so===2?b.r-a.r||ord(a)-ord(b):so===3?a.e-b.e||b.r-a.r||ord(a)-ord(b):ord(a)-ord(b));
+  let h='',p=-9;for(const c of list){if(so===0&&c.g!==p&&c.g>=0){p=c.g;h+=`<h2 class="sect">${GN[p]}<small>${list.filter(z=>z.g===p).length}体</small></h2>`}h+=card(c)}
+  M.innerHTML=`<p class="cnt" aria-live="polite">${list.length}件</p><div class="grid">${h||'<p class="none">あてはまるキャラクターがいません。条件をへらしてみてください。</p>'}</div>`}
+ if(tab===1){const L=D.nights.filter(n=>!q||[n.n,n.d,n.j,by(n.boss).n,...(n.pt||[]).map(i=>by(i).n)].join(' ').toLowerCase().includes(q));
+  M.innerHTML=NG.map((g,i)=>{const z=L.filter(n=>n.g===i);return z.length?`<h2 class="sect">${g}<small>${z.length}</small></h2><div class="ng" style="padding-bottom:14px">${z.map(NL).join('')}</div>`:''}).join('')||'<p class="none">あてはまる夜がありません。</p>'}
+ if(tab===2)M.innerHTML=`<div class="a3"><h2>夜を賭けた者たち</h2><p>まだゲームには入っていない、これからの案です。名まえも数字も変わることがあり、絵はこれから作ります。</p><p>絵本の裏から落ちた質札には「怪盗の名まえ」、借り主は「ダイス卿」とある。取られたものを取り返すため、真夜中のあいだだけ開く地下の賭場へ向かう。</p></div><div class="ac">${D.act3.map(a=>{const e=D.EL.findIndex(z=>a.a.includes('・'+z[0]+'・'));return`<article style="--e:${ec(e)}"><small class="note">${a.night}　${a.h.join('　')}</small><h3>${a.n}</h3><ul class="fa"><li>${a.a.split('　')[0]}</li><li>${a.a.split('　')[1]||''}</li></ul><p class="lead">${a.q}</p><dl><dt>生い立ち</dt><dd>${a.bio}</dd><dt>取られたもの</dt><dd>${a.lost}</dd><dt>結末</dt><dd>${a.end}</dd><dt>癖「${a.gim[0]}」</dt><dd>${a.gim[1]}<br>HP半分以下：${a.half}</dd><dt>盤「${a.bd[0]}」</dt><dd>${a.bd[1]}</dd></dl></article>`}).join('')}</div>`;
+}
+const nav=()=>`<div class="nav"><button data-go="-1" aria-label="前へ">前へ</button><button data-go="1" aria-label="次へ">次へ</button><button class="x" data-x>とじる</button></div>`;
+const pr=t=>`<p>${t}</p>`,lines=(L,n)=>L.map(([w,t])=>{const nm=w===-2?'':w==='p'?'仲間（先頭）':w==='q'?'仲間（二番手）':w==='r'?'仲間（三番手）':by(w)?by(w).n:'';const b=Array.isArray(t)?t.map((z,i)=>`<span class="v3"><em>${D.PERS[i]||''}</em>${z}</span>`).join(''):t;return`<div class="ln ${nm?'':'nr'}">${nm?`<b>${nm}</b><div>${b}</div>`:`<p style="grid-column:1/-1;margin:0">${b}</p>`}</div>`}).join('');
+const sk=L=>`<ul class="sk">${L.map(s=>`<li style="--c:${ec(s[1])}"><i>${s[4]}</i><b>${s[0]}</b><small>${en(s[1])}　コスト${s[2]}　${s[3]}</small></li>`).join('')}</ul>`;
+let cur=null,bgm=0;
+function chara(c){const nb=c.at.find(a=>a[1]==='主'),n=nb&&nt(nb[0]),m=c.m||{};
+ $('#dlg').innerHTML=`<div class="art" id="art" style="--e:${ec(c.e)}"><img id="pic" src="${big(c)}" alt="${c.n}の絵">${nav()}<div class="abtn"><button data-b="0">属性の色</button><button data-b="1">白</button><button data-b="2">黒</button>${c.at.length?'<button data-b="3">夜の背景</button>':''}<button data-z>拡大</button></div></div>
+<div class="tx"><h2>${c.n}</h2><p class="en">${c.en}${c.id==='hero'?'':`　No.${c.id+1}`}</p>
+<ul class="fa">${c.r?`<li>${st(c)}</li><li class="el" style="--c:${ec(c.e)}">${en(c.e)}属性</li><li>弱点 ${en((c.e+1)%5)}</li><li>${D.PERS[c.p]}</li><li>${GN[c.g]}</li>${c.tale?`<li>もとの童話：${c.tale}</li>`:''}`:'<li>主人公</li>'}</ul>
+<p class="lead">${c.d}</p>${c.echo?`<p>回廊に出る影のせりふ：${c.echo}</p>`:''}
+${m.bio?`<h3>生い立ちと結末</h3><dl><dt>生い立ち</dt><dd>${m.bio}</dd>${m.dig?`<dt>掘り下げ</dt><dd>${m.dig}</dd>`:''}${m.end?`<dt>結末</dt><dd>${m.end}</dd>`:''}</dl><p class="note" style="margin-top:8px">作ったときの設定メモから。ゲームの会話とは、言いまわしがちがうことがあります。</p>`:''}
+${c.tie?`<h3>三人組のつながり</h3><p>${c.tie}</p><div class="lk">${c.trio.map(i=>lk(by(i))).join('')}</div>`:''}
+${c.gim?`<h3>主としての癖「${c.gim[0]}」</h3><p>${c.gim[1]}。</p><p><b>HP半分以下</b>：${c.gim[2]}</p>`:''}
+${c.t.length?`<h3>夜話</h3>${c.t.map((t,i)=>`<details${i?'':' open'}><summary>第${'一二三四'[i]}話「${t.t}」</summary>${t.l.map(pr).join('')}</details>`).join('')}`:''}
+<h3>札</h3>${sk(c.sk)}<p class="note" style="margin-top:8px">丸の数字は、移動と共鳴に使う札の目。威力はLv1のときの値です。</p>
+${c.tr?`<h3>得意技「${c.tr[0]}」</h3><p>${c.tr[1]}</p>`:''}
+${c.at.length?`<h3>出てくる夜</h3><div class="lk">${c.at.map(([k,w])=>{const z=nt(k);return`<button data-n="${k}"><img class="bgp" src="${bt(z)}" alt="" loading="lazy"><span>${z.n}<small>${z.j}・${w}</small></span></button>`}).join('')}</div>`:''}</div>`;
+ const A=$('#art'),set=b=>{bgm=b;A.className='art b'+b;A.style.backgroundImage=b===3?`url("${bg(n||nt(c.at[0][0]))}")`:'';A.querySelectorAll('[data-b]').forEach(q=>q.setAttribute('aria-pressed',+q.dataset.b===b))};A.set=set;set(bgm===3&&!c.at.length?0:bgm)}
+function night(n){const b=by(n.boss);$('#dlg').innerHTML=`<div class="art b3" id="art" style="--e:${ec(b.e)};background-image:url('${bg(n)}');background-position:50% 50%">${nav()}</div>
+<div class="tx"><p class="en">${n.j}　${NG[n.g]}　推奨Lv${n.lv}</p><h2>${n.n}</h2><p class="lead">${n.d}</p>${n.tale?`<p>もとの童話：${n.tale}</p>`:''}${n.page?`<p>書きなおした最後の一行：『${n.page}』</p>`:''}
+<h3>主</h3><div class="lk">${lk(b)}</div>${n.pt?`<h3>出撃する三人</h3><div class="lk">${n.pt.map(i=>lk(by(i))).join('')}</div>`:''}${n.gs!=null?`<h3>客演</h3><div class="lk">${lk(by(n.gs))}</div>`:''}
+<h3>会話</h3>${[['はじまり',n.on],['決戦の前',n.bo],['幕切れ',n.end]].filter(z=>z[1].length).map(([t,l],i)=>`<details${i?'':' open'}><summary>${t}</summary>${lines(l)}</details>`).join('')}
+<h3>道中で会う者たち</h3><div class="lk">${n.pool.map(i=>lk(by(i))).join('')}</div></div>`}
+const seq=()=>cur&&cur[0]==='n'?D.nights:list.some(c=>'c'+c.id===cur)?list:all;
+function open_(h){cur=h;const n=h[0]==='n'&&nt(h.slice(1)),c=h[0]==='c'&&by(h.slice(1));if(!n&&!c)return close_();n?night(n):chara(c);const d=$('#dlg');if(!d.open)d.showModal();d.scrollTop=0;document.documentElement.style.overflow='hidden'}
+function close_(){cur=null;const d=$('#dlg');if(d.open)d.close();document.documentElement.style.overflow=''}
+const go=h=>{try{history[cur?'replaceState':'pushState']({b:1},'',h?'#'+h:location.pathname+location.search)}catch(e){}h?open_(h):close_()};
+const step=d=>{const s=seq(),i=s.findIndex(z=>(z.k?'n'+z.k:'c'+z.id)===cur),z=s[(i+d+s.length)%s.length];go(z.k?'n'+z.k:'c'+z.id)};
+document.addEventListener('click',e=>{const t=e.target.closest('button,#pic');if(!t)return;const d=t.dataset;
+ if('up'in d)scrollTo({top:0,behavior:'smooth'});else if(d.t){tab=+d.t;$('#q').value='';draw();const y=$('.bar').offsetTop;if(scrollY>y)scrollTo(0,y)}
+ else if(d.f){const x=+d.v;f[d.f]=f[d.f]===x?(d.f==='r'?0:-1):x;const L=$('#chips').scrollLeft;draw();$('#chips').scrollLeft=L}
+ else if(d.c)go('c'+d.c);else if(d.n)go('n'+d.n);else if(d.go)step(+d.go);else if('x'in d)go('');else if(d.b)$('#art').set(+d.b);
+ else if('z'in d||t.id==='pic'){const a=$('#art'),on=a.classList.toggle('big');a.querySelector('.nav').hidden=a.querySelector('.abtn').hidden=on;a.querySelectorAll('.nav,.abtn').forEach(q=>q.style.display=on?'none':'');if(on){a.scrollLeft=(a.scrollWidth-a.clientWidth)/2}}});
+$('#q').addEventListener('input',draw);$('#grp').addEventListener('change',draw);$('#srt').addEventListener('change',draw);
+$('#dlg').addEventListener('cancel',e=>{e.preventDefault();const a=$('#art');a.classList.contains('big')?$('#pic').click():go('')});
+addEventListener('keydown',e=>{if(cur&&!$('.art.big')){if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)}});
+addEventListener('popstate',()=>{const h=location.hash.slice(1);h?open_(h):close_()});
+addEventListener('scroll',()=>{$('.up').hidden=scrollY<900},{passive:true});
+draw();if(location.hash.length>1)open_(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
