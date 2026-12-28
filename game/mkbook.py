@@ -12,4 +12,4 @@ def one(f):
     i.save(o,quality=80,method=4);return 1
 if __name__=='__main__':
     os.makedirs('book/t',exist_ok=True)
-    with Pool(4) as p:print('小さい絵',sum(p.map(one,glob.glob('art/n*.webp')+['art/hero.webp']+glob.glob('art/bg_*.webp'))))
+    with Pool(4) as p:print('小さい絵',sum(p.map(one,glob.glob('art/n[0-9]*.webp')+['art/navi.webp']+['art/hero.webp']+glob.glob('art/bg_*.webp'))))
