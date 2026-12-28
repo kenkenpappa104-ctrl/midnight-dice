@@ -13,7 +13,7 @@ const field=(b,k)=>{const m=b.match(new RegExp('^　'+k+'：(.*)$','m'));return 
 const act3=[];
 for(const f of docs){const t=fs.readFileSync(d+'../docs/'+f,'utf8');for(const s of t.split(/\n━+\n(?=[^\n]*\n━+\n)/).slice(1)){const m=s.match(/■ 主：([^（\n]+)（([^）]*)）([^\n]*)\n([\s\S]*?)(?=\n■|$)/);if(!m)continue;
  const o={q:(m[4].match(/^　(「.*)$/m)||[])[1]||'',bio:field(m[4],'生い立ち'),dig:field(m[4],'掘り下げ'),end:field(m[4],'結末')};
- if(/第三幕/.test(f)){const h=s.split('\n')[0];act3.push({n:m[1],pic:'n'+(120+act3.length),a:m[2],night:h.split('　')[0],h:h.split('　').slice(1),...o,lost:field(m[4],'賭けで取られたもの'),gim:(m[4].match(/^　癖「([^」]+)」：(.*)$/m)||[]).slice(1),half:field(m[4],'HP半分以下'),bd:(m[4].match(/^　盤「([^」]+)」：(.*)$/m)||[]).slice(1)})}else memo[m[1]]=o}}
+ if(/第三幕/.test(f)){const h=s.split('\n')[0];act3.push({n:m[1],pic:'n'+(120+act3.length),bg:'bg_u'+act3.length,a:m[2],night:h.split('　')[0],h:h.split('　').slice(1),...o,lost:field(m[4],'賭けで取られたもの'),gim:(m[4].match(/^　癖「([^」]+)」：(.*)$/m)||[]).slice(1),half:field(m[4],'HP半分以下'),bd:(m[4].match(/^　盤「([^」]+)」：(.*)$/m)||[]).slice(1)})}else memo[m[1]]=o}}
 // もとの童話と、三人組のつながり
 const tale={},tie={};for(const f of docs){const t=fs.readFileSync(d+'../docs/'+f,'utf8');for(const m of t.matchAll(/^第.+?夜「(.+?)」　もとの童話：([^　\n]+)/gm))tale[m[1]]=tale[m[1]]||m[2].replace(/^アリス$/,'不思議の国のアリス');
  for(const m of t.matchAll(/^外伝\d+「(.+?)」　\S*?(赤ずきん|ピノキオ|人魚姫|白雪姫|シンデレラ|アリス)$/gm))tale[m[1]]=m[2].replace(/^アリス$/,'不思議の国のアリス');
