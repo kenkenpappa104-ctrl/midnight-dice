@@ -10,5 +10,6 @@
 
 ## 設定資料集（book/）
 - `book/index.html` は自動生成。キャラ・夜・設定メモ（docs/）を変えたら `cd game && python3 mkbook.py && node mkbook.js` で作り直す。見た目は `game/book.html`。
+- 第三幕の主の絵は、まだゲームに入れていないので `book/a3/`（n120〜n125）。組み込むときに `game/img/` へ移す。
 - 絵は `art/` をそのまま使い、一覧用の小さい絵だけ `book/t/` に置く。`sh build.sh` のあとに実行する（絵の版の番号を `b0_img.js` から読むため）。
 - Artifact版は `../art/` を `art/` に置きかえた index.html と、`t/`・`art/` を一緒に送る。
