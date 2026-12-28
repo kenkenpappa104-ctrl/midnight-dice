@@ -209,7 +209,7 @@ const EDN=[
 [30,'「おや。……<b>椅子が、足りないな</b>」']]];
 // 'p' 'q' を、いまの編成の顔と性格の台詞に置きかえる
 const cast_=(c,b)=>{const w=PT().filter(i=>SP[i]&&![].concat(b).includes(i));return c.filter(q=>typeof q[0]==='number'||w.length).map(q=>typeof q[0]==='number'?q:(i=>[i,q[1][SP[i].per]])(q[0]==='q'&&w[1]!=null?w[1]:w[0]))};
-const preB=r=>{const s=STAGES[r.st],b=r.boss;if(s.bo)return s.gs!=null?cast_(s.bo,[b,s.gs]):s.bo;if(s.ab)return[[-2,'回廊の突きあたりで、扉がひとりでに開いた。立っているのは、主の影。'],[b,ECHO[b]]];if(r.st===END)return[[-2,'闇の底で、見おぼえのある影が立ちあがる。こちらの声は、届いていないようだ。'],[b,ECHO[b]]];
+const preB=r=>{const s=STAGES[r.st],b=r.boss;if(s.bo)return s.gs!=null?cast_(s.bo,[b,s.gs]):s.bo;if(s.ab)return r.b2!=null?[[-2,'回廊の突きあたりで、扉がひとりでに開いた。影が、ふたつ。'],[b,ECHO[b]],[r.b2,ECHO[r.b2]]]:[[-2,'回廊の突きあたりで、扉がひとりでに開いた。立っているのは、主の影。'],[b,ECHO[b]]];if(r.st===END)return[[-2,'闇の底で、見おぼえのある影が立ちあがる。こちらの声は、届いていないようだ。'],[b,ECHO[b]]];
 return cast_(BOSST[b],b)};
 const AFTER=[
 ['見事だ、怪盗クン！ 時計の針がひとつ進んだ。次は<b>沈黙の水族館</b>。女王は氷使い、雷がよく効くぞ。'],

@@ -34,7 +34,8 @@
 .bg.bt .ct{bottom:0;background-position:50% 72%}
 .scr:has(>.ens)>.hud{right:auto;left:var(--sl);width:calc(100% - var(--pw) - var(--sl) - var(--sr))}
 .ens,.ens.n1,.ens.n2,.ens.n3{left:var(--sl);right:calc(var(--pw) + var(--sr));bottom:calc(8px + var(--sb))}
-.ens .en .art,.ens.n2 .en .art,.ens.n3 .en .art,.ens.n1 .en:not(.boss) .art{max-width:min(210px,46*var(--vh))}.ens .en.boss .art{max-width:min(290px,58*var(--vh))}
+.ens .en .art,.ens.n2 .en .art,.ens.n3 .en .art,.ens.n1 .en:not(.boss) .art{max-width:min(210px,46*var(--vh))}.ens .en.boss .art{max-width:min(290px,58*var(--vh))}.ens.n2 .en.boss .art{max-width:min(230px,46*var(--vh))}
+.abd .aba{float:right;width:92px;margin:-4px -4px 0 6px}
 .bdock{left:auto;right:0;width:calc(var(--pw) + var(--sr));height:100%;padding:0;background:linear-gradient(90deg,#0b0706,#6e5023 1px,#e6c67c 3px,#8a6630 5px,#0b0706 6px,#0000 7px),radial-gradient(120% 70% at 50% 30%,#3a2b25,#1d1412 60%,#0f0b0c)}
 .bdock::before{left:12px;right:auto;top:8px;bottom:8px;border-top:0;border-left:1.5px dashed #a98a5c66}
 .stat,.bdock .pile{left:20px;right:calc(12px + var(--sr))}.stat{top:calc(50% - 136px)}

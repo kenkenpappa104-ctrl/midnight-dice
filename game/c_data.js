@@ -115,7 +115,7 @@ const STAGES=[
 {n:'雲上の遊園地',d:'観覧車は止まらない。大鶴ソラが空を閉ざす。',a:'#285f49',o:'#f6ecd8',len:28,lv:20,bm:[1.06,1.07],pool:[13,14,26,27,26,27,24,25,6,23,18,43,44,37,40],boss:15},
 {n:'賽の目の間',d:'最後の部屋。待っているのは、よく知る声。',a:'#4c2f7c',o:'#f6ecd8',len:30,lv:25,bm:[1.12,1.12],pool:[2,6,10,14,18,21,23,25,27,29,33,37,41,44,48],boss:30},
 {n:'終わらない夜',d:'踏破するほど深くなる無限の盤。',a:'#742250',o:'#f6ecd8',len:26,lv:13,pool:[2,6,10,14,18,1,5,9,13,17,20,21,22,23,24,25,26,27,28,29,32,33,36,37,40,41,43,44,47,48],boss:-1}];
-Object.assign(STAGES,SIDE,ACT2,{e0:{n:'底なしの回廊',d:'七体で潜る、底のない回廊。主は一階ごとに入れかわる。',a:'#3a3f78',o:'#f6ecd8',len:20,lv:60,pool:STAGES[6].pool,boss:-1,ab:1}}); // 外伝は STAGES.s0 のように名前で引く（番号の夜には混ざらない）
+Object.assign(STAGES,SIDE,ACT2,{e0:{n:'底なしの回廊',d:'七体で潜る、底のない回廊。一階ごとに、二体の主が待つ。',a:'#3a3f78',o:'#f6ecd8',len:20,lv:60,pool:STAGES[6].pool,boss:-1,ab:1}}); // 外伝は STAGES.s0 のように名前で引く（番号の夜には混ざらない）
 // 外伝の盤にいる間は、編成とLvが固定になる。自分の編成と記録には触れない
 // 物語の夜の初回：推奨レベル r.cap を超えた仲間は、そこまで下げる。r.dn=下げる数（夜の間に上がった分は残る） r.ef=アジトに戻ったときの強さ
 const isNew=k=>{const i=A2K.indexOf(k);return i>=0?i===S.a2:k===S.clear&&k<END};
@@ -234,7 +234,7 @@ const fresh=()=>({v:1,coin:100,m:2,q:[],talk:{},rk:{},sd:{},lost:{},it:{po:1,tw:
 const N=lv=>({lv,xp:0,plus:0,ex:null});
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 // 古い記録に足りない項目を補う
-const norm=d=>{const f=fresh();for(const k of['q','talk','rk','gr','sd','lost'])d[k]=d[k]||f[k];d.a2=Math.min(A2K.length,Math.max(0,Math.floor(+d.a2)||0));if(d.mus==null)d.mus=d.snd;for(const k of['fx','vib','so'])if(d[k]==null)d[k]=f[k];d.it={mg:0,fr:0,...d.it};if(!d.m){d.m=2;if(d.run&&d.run.st===3)d.run.st=END}d.abm=Math.max(0,Math.floor(+d.abm)||0);const ow=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(i=>SP[i]&&d.own[i]);if(!Array.isArray(d.abL))d.abL=[];if(!(d.ab&&ow(d.ab.pt,7)&&Array.isArray(d.ab.q)&&abAll().includes(d.ab.boss)&&d.ab.fl>0))d.ab=null;if(d.run&&d.run.st==='e0'&&!(d.ab&&ow(d.run.pt,3)))d.run=null;if(d.run)d.run={law:-1,hot:[],pm:{},dup:[],el:0,...d.run};return d};
+const norm=d=>{const f=fresh();for(const k of['q','talk','rk','gr','sd','lost'])d[k]=d[k]||f[k];d.a2=Math.min(A2K.length,Math.max(0,Math.floor(+d.a2)||0));if(d.mus==null)d.mus=d.snd;for(const k of['fx','vib','so'])if(d[k]==null)d[k]=f[k];d.it={mg:0,fr:0,...d.it};if(!d.m){d.m=2;if(d.run&&d.run.st===3)d.run.st=END}d.abm=Math.max(0,Math.floor(+d.abm)||0);const ow=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(i=>SP[i]&&d.own[i]);if(!Array.isArray(d.abL))d.abL=[];if(!(d.ab&&ow(d.ab.pt,7)&&Array.isArray(d.ab.q)&&abAll().includes(d.ab.boss)&&d.ab.fl>0))d.ab=null;if(d.ab&&!abAll().includes(d.ab.b2))d.ab.b2=null;if(d.run&&d.run.st==='e0'&&!(d.ab&&ow(d.run.pt,3)))d.run=null;if(d.run)d.run={law:-1,hot:[],pm:{},dup:[],el:0,...d.run};return d};
 try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.v===1)S=norm(d)}catch(e){}
 // 引き継ぎコード：記録を文字にする／読みもどす（こわれたコードは null）
 const enc=()=>'MD1.'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));
