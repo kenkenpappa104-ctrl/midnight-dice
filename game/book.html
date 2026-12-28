@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>真夜中ダイス 設定資料集</title>
-<meta name="claude:search" content="ゲーム「真夜中ダイス」の設定資料集（図鑑・アートブック）。キャラクター120体と主人公の絵、性格、生い立ち、癖、札、夜話を、名前や属性で探して読める。40の夜の背景と会話、第三幕の構想ものっている。夜の街と羊皮紙の見た目。">
+<meta name="claude:search" content="ゲーム「真夜中ダイス」の設定資料集（図鑑・アートブック）。キャラクター123体と主人公の絵、性格、生い立ち、癖、札、夜話を、名前や属性で探して読める。43の夜の背景と会話、第三幕の構想ものっている。夜の街と羊皮紙の見た目。">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,7 +120,7 @@ details p{padding-left:4px}
 </head>
 <body>
 <header class="top w"><div class="sky" id="sky"></div>
-<div class="ttl"><h1><span>真夜中ダイス</span> <span>設定資料集</span></h1><p>キャラクター121体と主人公、41の夜、第三幕の構想</p></div>
+<div class="ttl"><h1><span>真夜中ダイス</span> <span>設定資料集</span></h1><p>キャラクター123体と主人公、43の夜、第三幕の構想</p></div>
 <div class="cast" id="cast"></div></header>
 <div class="bar w"><div class="in">
 <div class="tabs" role="tablist"><button role="tab" id="t0" data-t="0">キャラクター</button><button role="tab" id="t1" data-t="1">夜と舞台</button><button role="tab" id="t2" data-t="2">第三幕の構想</button></div>
@@ -156,7 +156,7 @@ function draw(){
   M.innerHTML=`<p class="cnt" aria-live="polite">${list.length}件</p><div class="grid">${h||'<p class="none">あてはまるキャラクターがいません。条件をへらしてみてください。</p>'}</div>`}
  if(tab===1){const L=D.nights.filter(n=>!q||[n.n,n.d,n.j,by(n.boss).n,...(n.pt||[]).map(i=>by(i).n)].join(' ').toLowerCase().includes(q));
   M.innerHTML=NG.map((g,i)=>{const z=L.filter(n=>n.g===i);return z.length?`<h2 class="sect">${g}<small>${z.length}</small></h2><div class="ng" style="padding-bottom:14px">${z.map(NL).join('')}</div>`:''}).join('')||'<p class="none">あてはまる夜がありません。</p>'}
- if(tab===2)M.innerHTML=`<div class="a3"><h2>夜を賭けた者たち</h2><p>第十三夜は、もうゲームで遊べます。そのほかの夜は、これからの案です。名まえも数字も変わることがあります。</p><p>絵本の裏から落ちた質札には「怪盗の名まえ」、借り主は「ダイス卿」とある。取られたものを取り返すため、真夜中のあいだだけ開く地下の賭場へ向かう。</p></div><div class="ac">${D.act3.map(a=>{const e=D.EL.findIndex(z=>a.a.includes('・'+z[0]+'・'));return`<article style="--e:${ec(e)}"><div class="ap" style="background-image:url(${a.in?ART:'a3/'}${a.bg}.webp)"><img src="${a.in?ART:'a3/'}${a.pic}.webp" alt="${a.n}の絵" loading="lazy"></div><button class="bo" data-bo aria-pressed="false">背景だけを見る</button><small class="note">${a.in?'<b>ゲームで遊べます</b>　':''}${a.night}　${a.h.join('　')}</small><h3>${a.n}</h3><ul class="fa"><li>${a.a.split('　')[0]}</li><li>${a.a.split('　')[1]||''}</li></ul><p class="lead">${a.q}</p><dl><dt>生い立ち</dt><dd>${a.bio}</dd><dt>取られたもの</dt><dd>${a.lost}</dd><dt>結末</dt><dd>${a.end}</dd><dt>癖「${a.gim[0]}」</dt><dd>${a.gim[1]}<br>HP半分以下：${a.half}</dd><dt>盤「${a.bd[0]}」</dt><dd>${a.bd[1]}</dd></dl></article>`}).join('')}</div>`;
+ if(tab===2)M.innerHTML=`<div class="a3"><h2>夜を賭けた者たち</h2><p>「ゲームで遊べます」とある夜のほかは、これからの案です。名まえも数字も変わることがあります。</p><p>絵本の裏から落ちた質札には「怪盗の名まえ」、借り主は「ダイス卿」とある。取られたものを取り返すため、真夜中のあいだだけ開く地下の賭場へ向かう。</p></div><div class="ac">${D.act3.map(a=>{const e=D.EL.findIndex(z=>a.a.includes('・'+z[0]+'・'));return`<article style="--e:${ec(e)}"><div class="ap" style="background-image:url(${a.in?ART:'a3/'}${a.bg}.webp)"><img src="${a.in?ART:'a3/'}${a.pic}.webp" alt="${a.n}の絵" loading="lazy"></div><button class="bo" data-bo aria-pressed="false">背景だけを見る</button><small class="note">${a.in?'<b>ゲームで遊べます</b>　':''}${a.night}　${a.h.join('　')}</small><h3>${a.n}</h3><ul class="fa"><li>${a.a.split('　')[0]}</li><li>${a.a.split('　')[1]||''}</li></ul><p class="lead">${a.q}</p><dl><dt>生い立ち</dt><dd>${a.bio}</dd><dt>取られたもの</dt><dd>${a.lost}</dd><dt>結末</dt><dd>${a.end}</dd><dt>癖「${a.gim[0]}」</dt><dd>${a.gim[1]}<br>HP半分以下：${a.half}</dd><dt>盤「${a.bd[0]}」</dt><dd>${a.bd[1]}</dd></dl></article>`}).join('')}</div>`;
 }
 const nav=()=>`<div class="nav"><button data-go="-1" aria-label="前へ">前へ</button><button data-go="1" aria-label="次へ">次へ</button><button class="x" data-x>とじる</button></div>`;
 const pr=t=>`<p>${t}</p>`,lines=(L,n)=>L.map(([w,t])=>{const nm=w===-2?'':w==='p'?'仲間（先頭）':w==='q'?'仲間（二番手）':w==='r'?'仲間（三番手）':by(w)?by(w).n:'';const b=Array.isArray(t)?t.map((z,i)=>`<span class="v3"><em>${D.PERS[i]||''}</em>${z}</span>`).join(''):t;return`<div class="ln ${nm?'':'nr'}">${nm?`<b>${nm}</b><div>${b}</div>`:`<p style="grid-column:1/-1;margin:0">${b}</p>`}</div>`}).join('');

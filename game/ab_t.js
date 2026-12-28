@@ -8,7 +8,7 @@ const boss=async won=>{await E(()=>{S.run.pos=S.run.ns.length-1;fight(2);return 
  await E(w=>{if(w){B.es.forEach(e=>e.hp=0);win()}else{S.run.rel=[];S.run.hp=0;B=null;const f=btEnd;btEnd=null;lose().then(()=>f&&f(false))}return 1},won);await wait(()=>modal.classList.contains('on')&&$$('[data-a=ans]',modal).length>0)};
 try{
 await g.goto('file://'+__dirname+'/../midnight-dice.html?lang='+L);await W(300);
-await E(()=>{S=fresh();S.intro=1;S.clear=6;S.a2=7;S.spd=1.8;S.fx=0;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko','rl'])S.tut[k]=1;stT=0;return 1});
+await E(()=>{S=fresh();S.intro=1;S.clear=6;S.a2=A2K.length;S.spd=1.8;S.fx=0;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko','rl'])S.tut[k]=1;stT=0;return 1});
 ok('主は40体で、本来の夜と、せりふと、癖がそろう',await E(()=>{const a=abAll();return a.length===40&&new Set(a).size===40&&a.every(i=>home(i)!=null&&ECHO[i]&&GIM[i]&&ABM[i]>.4&&poolOf({st:'e0',boss:i}).filter(q=>SP[q].r>1).length>1)}));
 ok('第一幕の前は開かない',await E(()=>{S.clear=5;ACT.stages();const d=$('[data-a=ab]').disabled;S.clear=6;return d}));
 await E(()=>{hub();ACT.stages();return 1});await g.click('[data-a=ab]');await W(300);

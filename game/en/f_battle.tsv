@@ -469,3 +469,25 @@ HPを減らされずに勝つ	Win without losing HP
 当	Win
 外	Miss
 取りもどしたもの	Won Back
+大当たり！	Jackpot!
+いただきます +	Yum, thanks! +
+いただきます	Yum, thanks!
+役が下がった！	Hand lowered!
+キミの勝ち！	You win!
+まいったわ	I fold
+あたしの勝ちね	My win
+大当たり！ ダメージ2倍	Jackpot! 2x damage
+窓 ⟦0⟧	Windows ⟦0⟧
+⟦0⟧主 ⟦1⟧／キミ ⟦2⟧<br>⟦3⟧	⟦0⟧Boss: ⟦1⟧ / You: ⟦2⟧<br>⟦3⟧
+すきあり 1.4倍<br>	Wide open 1.4x<br>
+勝ち 次は1.4倍	Winning: next turn 1.4x
+負け 攻撃+30%	Losing: attack +30%
+三つの絵柄！ 札の<b>属性</b>が窓に入る|三つそろえば2倍。二つだけだと、食べられて回復される	Three Pictures! Your cards' <b>elements</b> fill the windows|Three alike deal 2x. With only two alike, they're eaten and it heals
+三つの絵柄！ 二つそろうと<b>攻撃も上がる</b>|そろえるか、わざと、ばらばらに	Three Pictures! Two alike now <b>raises its attack</b>|Match them all, or make them all different
+手役くらべ！ 使った札の<b>数字</b>で役を作る|主の役に届けば、次のターンは1.4倍。弱点で、主の役が下がる	Battle of Hands! Make a hand from the <b>numbers</b> you use|Match the boss and deal 1.4x next turn. Weakness lowers its hand
+手役くらべ！ 主の役が<b>ひとつ上</b>になった|弱点を突いて、引き下げよう	Battle of Hands! The boss's hand is <b>one rank higher</b>|Hit the weakness to bring it down
+揃	Triple
+食	Eaten
+勝	Beat it
+役	Hand+
+手役が上がった！	Your hand went up!
