@@ -8,16 +8,16 @@ const deal=ps=>E(async ps=>{const e=B.es[0];B.busy=0;B.kt=0;B.ko=[];B.lp=B.cn=0;
 try{
 ok('はじめての外伝の決戦で説明',await boss('s16',0));
 await boss('s16',1);let q=await deal([[0,1],[1,3],[2,5]]);
-ok('呼吸が合うとダメージ',Math.abs(q.lost-.15)<.01&&q.kt===1,JSON.stringify(q));
+ok('呼吸が合うとダメージ',Math.abs(q.lost-.05)<.01&&q.kt===1,JSON.stringify(q));
 ok('主の攻撃が弱まる',Math.abs(q.cut-.25)<.03,q.cut);
 ok('数が進む',/0\/3/.test(q.R[0])&&/1\/3/.test(q.R[1])&&/2\/3/.test(q.R[2])&&await E(()=>/呼吸が合った/.test($('.pile .kok').textContent)),q.R.join());
 q=await deal([[0,1],[1,3],[2,2]]);ok('階段が切れると合わない',!q.kt&&q.lost===0&&q.ko===1,JSON.stringify(q));
 q=await deal([[0,1],[0,3],[1,5]]);ok('二人では合わない',!q.kt&&q.lost===0,JSON.stringify(q));
-q=await deal([[0,1],[1,2],[2,3],[0,4],[1,5],[2,6]]);ok('1ターンに1回だけ',Math.abs(q.lost-.15)<.01,q.lost);
+q=await deal([[0,1],[1,2],[2,3],[0,4],[1,5],[2,6]]);ok('1ターンに1回だけ',Math.abs(q.lost-.05)<.01,q.lost);
 ok('最後のひとりの札に印',await E(()=>{const P=PT();B.busy=0;B.kt=0;B.lp=2;B.cn=1;B.ko=[P[0],P[1]];B.h=[{k:'y',s:'g1',o:P[2],pip:6,m:1}];upd();return $('.hand .tg').textContent==='三人！'}));await g.screenshot({path:`tri${n}.png`});
 ok('下の行がおさまる',await E(()=>{const r=$$('.pile span').map(x=>x.getBoundingClientRect());return r.length===3&&r[0].right<r[1].left&&r[1].right<r[2].left&&r.every(x=>x.height<24)}));
 await E(()=>{ACT.gim();return 1});await W(400);
-ok('癖の窓に説明、上が切れない',await E(()=>/三人の呼吸/.test(modal.textContent)&&/15%/.test(modal.textContent)&&$('.mt',modal).getBoundingClientRect().top>-12));
-await boss('s22',1);q=await deal([[0,1],[1,3],[2,5]]);ok('外伝ごとの強さ',Math.abs(q.lost-.3)<.02,q.lost);
+ok('癖の窓に説明、上が切れない',await E(()=>/三人の呼吸/.test(modal.textContent)&&/最大HPの5%/.test(modal.textContent)&&$('.mt',modal).getBoundingClientRect().top>-12));
+await boss('s22',1);q=await deal([[0,1],[1,3],[2,5]]);ok('どの外伝でも5%',Math.abs(q.lost-.05)<.01,q.lost);
 await boss('t0',1);q=await deal([[0,1],[1,3],[2,5]]);ok('ほかの夜では起きない',!q.kt&&q.lost===0&&await E(()=>!$('.pile .kok')),JSON.stringify(q));
 }catch(e){console.log('NG',n,'停止',e.message.slice(0,300))}}));await b.close()})()
