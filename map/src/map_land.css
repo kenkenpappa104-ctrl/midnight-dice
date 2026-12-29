@@ -1,0 +1,8 @@
+/* 地図：横向き */
+.mhud{position:absolute;left:var(--sl);top:env(safe-area-inset-top);width:calc(100% - 330px - var(--sl) - var(--sr));padding:8px 14px 20px;background:none;text-shadow:0 1px 4px #000}
+.mdock{left:auto;right:var(--sr);width:320px;padding:14px 14px calc(8px + var(--sb));background:linear-gradient(90deg,#0d0b1000,#0d0b10d9 24px)}
+.mhint{font-size:13px}
+.mdock:not(:empty){top:0;display:flex;flex-direction:column;justify-content:flex-end}
+.mart.ntm{display:none}
+.sel .mhud{visibility:hidden}
+.ov.mls>.mart{position:absolute;left:calc(6px + var(--sl));bottom:8px;width:112px;margin:0}
