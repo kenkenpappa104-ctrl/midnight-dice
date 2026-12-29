@@ -556,6 +556,7 @@ body,html{color:#f3ead6}
 .skt_{margin:6px 0}.skx{position:absolute;z-index:3;left:4px;top:58px;width:19px;height:19px;border-radius:50%;background:#6b4a9c;color:#fff;font:400 12px/19px var(--disp);text-align:center;box-shadow:0 0 0 1.5px #0b0706}.skx.pm{background:#b8862f;top:36px;left:auto;right:4px;top:6px}
 .skg.pl .skc:not(.off){filter:none}.dpick button:disabled{opacity:.3}
 .dxt.skt_{grid-template-columns:1fr 1fr}
+.mworld text.sdt{fill:#dcc8f8}
 </style>
 <style id=land media="not all">
 /* ===== 横向きのスマホ（盤と戦闘は左右に分ける）。いつ使うかは c_data.js の fit が決める ===== */
@@ -648,6 +649,7 @@ body,html{color:#f3ead6}
 .ov.sko .skg{flex-wrap:nowrap}.ov.sko .gc{flex:none}
 .mmn button:nth-child(-n+2){flex-direction:column;gap:3px;font-size:16px}.mmn button{font-size:15px}.mmn small{font-size:11px}
 .dpick.plk{grid-template-columns:repeat(6,1fr);gap:12px;padding:0 20px}
+.ov.sdo .pane{padding:12px 18px;font-size:14px;line-height:1.45}
 
 </style>
 </head>
@@ -1136,7 +1138,7 @@ return cast_(BOSST[b],b)};
 const AFTER=[
 ['見事だ、怪盗クン！ 時計の針がひとつ進んだ。次は<b>沈黙の水族館</b>。女王は氷使い、雷がよく効くぞ。'],
 ['凍った時間がほどけていく…。残るは<b>零時の時計塔</b>。エクリプスには炎を持っていくといい。'],
-['…朝だ。何百年ぶりだろう。ありがとう、怪盗クン。','……いや、待ちたまえ。朝日が、街の半分までしか届いていない。','まだ夜にしがみつく者がいるらしい。<b>灼熱の大劇場</b>の竜だ。氷の札を集めておくといい。','盤の底に眠る<b>終わらない夜</b>への道も開いた。腕を磨くなら、そちらもどうぞ。'],
+['…朝だ。何百年ぶりだろう。ありがとう、怪盗クン。','……いや、待ちたまえ。朝日が、街の半分までしか届いていない。','まだ夜にしがみつく者がいるらしい。<b>灼熱の大劇場</b>の竜だ。氷の札を集めておくといい。'],
 ['竜が、舞台を降りたか。……あの劇場には、よく通ったものだよ。','次は<b>雲上の遊園地</b>。大鶴ソラには呪いが効く。……怪盗クン、キミは朝が来たら、どうするつもりかね？'],
 ['これで夜の主はすべて倒れた。……そう、思うかね？','時計の針は、あとひと目盛り残っている。最後の部屋の鍵は、もうキミの手の中だ。','<b>賽の目の間</b>で待っているよ。……ああ、案内役は、もう必要ないだろう。'],
 ['……負けたよ。朝が来れば、もう誰も賽を振りに来なくなる。それが、怖かったのだ。','だがキミは、何度負けても振り直した。なら吾輩も、振り直すとしよう。今度は、<b>仲間として</b>。','さて、朝の街を歩いてみるかね？ ……ふむ、キミはまだ振り足りない顔だな。よろしい。','踏破した夜には、さらに深い<b>「深さ」</b>がある。いちばん底まで、付き合おうじゃないか。']];
@@ -5564,7 +5566,7 @@ const grade=r=>{const h=r.hp/maxHP(),p=[r.turn>=2?2:r.turn>=1?1:0,h>=.6?2:h>=.3?
 async function abClear(){const r=S.run,a=S.ab,f=a.fl,G=grade(r),up=f>S.abm,ms=f%5===0,bon=Math.max(0,r.turn)*15+60+r.lv*8+[0,0,20,50,100][G.g]+(ms?1000:0);S.coin+=bon;S.abm=Math.max(S.abm,f);S.gr.e0=Math.max(S.gr.e0||0,G.g);const D=r.b2!=null?[r.boss,r.b2]:[r.boss],m=D.filter(i=>S.dex[i]===2).map(i=>gain(i,1)).join('<br>');S.run=null;mode='hub';a.fl++;abNext();save();sfx('win');
  await note(`${f}階 踏破`,`<div class="abw">${D.map(i=>`<div>${art(i)}</div>`).join('')}</div>${abN2(r.boss,r.b2)}の影は、闇にほどけていった。${m?`<br>${m}`:''}<div class="gr"><b>${GR[G.g]}</b><span>${['速さ','余力','武勇'].map((t,q)=>`${t} ${'★'.repeat(G.p[q])}${'☆'.repeat(2-G.p[q])}`).join('<br>')}</span></div>コイン<b>${bon}枚</b>${ms?'（5階ごとの祝儀つき）':''}<br>${up?`最高記録を更新！ <b>${S.abm}階</b>`:`最高記録 ${S.abm}階`}<br><span style="font-size:13px">この階のお宝は消え、HPは次の階で全快する。</span>`);trophies();
  if(await ask(`<div class="mt">${rs('次の階へ')}</div><div class="pane">階段は、まだ下へ続いている。</div>`,[{t:'次の主を見る',c:'r'},{t:'アジトにもどる',s:'続きは、あとからでも潜れる'}]))return wipe(hub);await wipe(abBoss);await abShow()}
-async function clear(){if(S.run.pt)return abClear();const r=S.run,i=r.st,sd=SIDE[i],G=grade(r),a2=A2K.indexOf(i),first=a2>=0?a2===S.a2:i===S.clear&&i<END,rk=r.rank||0,up=rk>(S.rk[i]||0),bon=Math.max(0,r.turn)*15+60+r.lv*8+(up?rk*(a2>=0?800:400):0)+[0,0,20,50,100][G.g]+(sd&&!S.sd[i]?500:0);S.gr[i]=Math.max(S.gr[i]||0,G.g);if(up)S.rk[i]=rk;S.coin+=bon;let m='';if(sd)S.sd[i]=(S.sd[i]||0)+1;if(sd||first||S.dex[r.boss]!==2||i===END&&S.clear>=END){m=gain(r.boss,Math.max(1,r.lv+1))}if(i===END)S.endless++;if(first)a2>=0?S.a2++:S.clear++;if(first&&a2===5)stT=3;S.run=null;mode='hub';S.mp.hf=1;save();if(sd){await scene(sd.end,['外伝',sd.n]);if(FBS.includes(i)&&S.sd[i]===1&&fbOK())await fbRead()}if(first&&a2>=0)await scene(cast_(ACT2[i].end,castX(ACT2[i])),[A2J[a2],STAGES[i].n],r.boss).then(async()=>{if(a2===11){await nameAsk();await scene(epi(),['幕切れ','キミの名まえ',STAGES[i].n],30)}});else if(first)await scene(cast_(EDN[i],r.boss),[`第${'一二三四五六'[i]}夜`,STAGES[i].n],r.boss);sfx('win');
+async function clear(){if(S.run.mp===2)return sdClear();if(S.run.pt)return abClear();const r=S.run,i=r.st,sd=SIDE[i],G=grade(r),a2=A2K.indexOf(i),first=a2>=0?a2===S.a2:i===S.clear&&i<END,rk=r.rank||0,up=rk>(S.rk[i]||0),bon=Math.max(0,r.turn)*15+60+r.lv*8+(up?rk*(a2>=0?800:400):0)+[0,0,20,50,100][G.g]+(sd&&!S.sd[i]?500:0);S.gr[i]=Math.max(S.gr[i]||0,G.g);if(up)S.rk[i]=rk;S.coin+=bon;let m='';if(sd)S.sd[i]=(S.sd[i]||0)+1;if(sd||first||S.dex[r.boss]!==2||i===END&&S.clear>=END){m=gain(r.boss,Math.max(1,r.lv+1))}if(i===END)S.endless++;if(first)a2>=0?S.a2++:S.clear++;if(first&&a2===5)stT=3;S.run=null;mode='hub';S.mp.hf=1;save();if(sd){await scene(sd.end,['外伝',sd.n]);if(FBS.includes(i)&&S.sd[i]===1&&fbOK())await fbRead()}if(first&&a2>=0)await scene(cast_(ACT2[i].end,castX(ACT2[i])),[A2J[a2],STAGES[i].n],r.boss).then(async()=>{if(a2===11){await nameAsk();await scene(epi(),['幕切れ','キミの名まえ',STAGES[i].n],30)}});else if(first)await scene(cast_(EDN[i],r.boss),[`第${'一二三四五六'[i]}夜`,STAGES[i].n],r.boss);sfx('win');
  await note(sd?'外伝 踏破':a2>=0?a2>5?'取りもどしたもの':'最後の一行':'夜明け前',`${a2>=0?`<b class="pgl">${qt_(STAGES[i].page)}</b>`:''}${STAGES[i].n}を${rk?`深さ${rk}で`:''}踏破した！<br><div class="gr"><b>${GR[G.g]}</b><span>${['速さ','余力','武勇'].map((t,q)=>`${t} ${'★'.repeat(G.p[q])}${'☆'.repeat(2-G.p[q])}`).join('<br>')}</span></div><span style="font-size:13px">速さ＝残りターン、余力＝残りHP、武勇＝強敵とお題</span><br>評価と残り${Math.max(0,r.turn)}ターンのボーナスほか、コイン<b>${bon}枚</b>${m?`<div style="width:46%;margin:6px auto">${art(r.boss)}</div>${m}`:''}`);
  if(first)await say(i===5?30:-1,a2>=0?AFTER2[a2]:AFTER[i]);await wipe(hub)}
 
@@ -5572,10 +5574,11 @@ const PWA={can:()=>false,ask(){}};
 /* ===== 地図のデータ =====
    ND[名まえ]={x,y,t:種類,r:地域}。名まえは保存に使うので、あとから変えない（足すのはよい）
    種類：inn宿 night夜 battle敵 elite強敵 coin宝箱 event？ train修練 shop店 fog霧 */
-const MW=900,MY0=90,MH=2400;
-const MR=[{n:'不夜の下町',c:[450,1840],h:760},{n:'泡の水路',c:[470,1200],h:760},{n:'針の広場',c:[400,560],h:800}];
+const MW=900,MH=2400;let MY0=90; // MY0=地図の上の端（霧が晴れると、上へのびる）
+const MR=[{n:'不夜の下町',c:[450,1840],h:760},{n:'泡の水路',c:[470,1200],h:760},{n:'針の広場',c:[400,560],h:800},
+ {n:'火の粉の広小路',c:[450,-90],h:780},{n:'雲の桟橋',c:[450,-790],h:820},{n:'賽の目の坂',c:[450,-1760],h:900}];
 const ND={},EG=[];
-const nd=(k,x,y,t,r,o)=>{ND[k]={x:Math.round(x),y:Math.round(y),t,r,...o};return k},eg=(a,b)=>EG.push([a,b]);
+const nd=(k,x,y,t,r,o)=>{if(ND[k])throw Error('マスの名まえが重なった '+k);ND[k]={x:Math.round(x),y:Math.round(y),t,r,...o};return k},eg=(a,b)=>EG.push([a,b]);
 const MT={b:'battle',e:'elite',c:'coin',v:'event',t:'train',s:'shop'};
 // a から b まで、ts の文字の数だけマスを並べて道にする。w=ふくらみ
 const way=(p,a,b,ts,r,w=0)=>{const A=ND[a],B=ND[b],n=ts.length+1,dx=B.x-A.x,dy=B.y-A.y,L=Math.hypot(dx,dy);let q=a;[...ts].forEach((t,i)=>{const s=(i+1)/n,u=Math.sin(s*Math.PI)*w,k=nd(p+(i+1),A.x+dx*s-dy/L*u,A.y+dy*s+dx/L*u,MT[t],r);eg(q,k);q=k});eg(q,b)};
@@ -5591,10 +5594,48 @@ eg('l10','m1');nd('n1',680,860,'night',1,{nt:1});way('o','m4','n1','b',1);
 // 三、針の広場：時計の文字盤。まん中に、時計塔
 nd('i2',475,705,'inn',2);way('p','n1','i2','vb',2,-18);
 ring('q',380,540,190,60,'-bcbtsbvcebv',2,'i2');nd('n2',380,540,'night',2,{nt:2});way('s','q10','n2','b',2);way('t','q4','n2','b',2);
-nd('x3',690,215,'fog',2,{rq:3});way('u','q9','x3','c',2,-12);ND.u1.rq=3;
+nd('x3',690,215,'inn',3);way('u','q9','x3','c',2,-12);ND.u1.rq=3;
+// 弧になった道（両はしは、つながらない）
+const arc=(p,cx,cy,R,a0,a1,ts,r)=>{let q;[...ts].forEach((t,i)=>{const a=(a0+(a1-a0)*i/(ts.length-1))*Math.PI/180,k=nd(p+(i+1),cx+Math.cos(a)*R,cy+Math.sin(a)*R,MT[t],r);if(q)eg(q,k);q=k})};
+// 四、火の粉の広小路：大劇場の客席。まん前が、舞台の門
+arc('v',450,-250,330,20,160,'bcbvebtbc',3);arc('w',450,-250,180,10,170,'bvbcbs',3);
+way('va','x3','v3','c',3);way('vb','v5','w3','b',3);way('vc','v1','w1','v',3);way('vd','v9','w6','b',3);
+nd('n3',450,-360,'night',3,{nt:3});way('ve','w1','n3','eb',3,10);way('vf','w6','n3','tb',3,-10);
+// 五、雲の桟橋：行ったり来たりの、空のレール。はしごで近道
+nd('i4',250,-480,'inn',4);way('xa','n3','i4','cb',4);
+nd('y1',740,-540,'event',4);nd('y2',760,-730,'coin',4);nd('y3',150,-780,'battle',4);nd('y4',140,-970,'shop',4);nd('y5',720,-1010,'battle',4);
+way('ya','i4','y1','bcbtb',4,14);way('yb','y1','y2','b',4);way('yc','y2','y3','bebvbc',4,-10);way('yd','y3','y4','b',4);way('ye','y4','y5','bvbcbt',4,12);
+way('yf','i4','yc6','vb',4);way('yg','yc1','ye6','be',4);
+nd('n4',450,-1180,'night',4,{nt:4});way('yh','y5','n4','bcb',4,-16);way('yi','ye3','n4','b',4);
+// 六、賽の目の坂：四角と、ななめの道。まん中にひとつ
+nd('i5',450,-1400,'inn',5);way('za','n4','i5','vb',5);
+nd('z1',210,-1420,'battle',5);nd('z2',690,-1420,'coin',5);nd('z3',200,-1860,'event',5);nd('z4',700,-1860,'battle',5);nd('z5',450,-1640,'shop',5);nd('z6',450,-1895,'elite',5);
+way('zb','i5','z1','cb',5);way('zc','i5','z2','bv',5);way('zd','z1','z3','btcb',5,-12);way('ze','z2','z4','bebt',5,12);way('zf','z3','z6','cb',5);way('zg','z4','z6','bc',5);
+way('zh','z1','z5','vbc',5);way('zi','z2','z5','bcb',5);way('zj','z5','z3','beb',5);way('zk','z5','z4','bvb',5);
+nd('n5',450,-2055,'night',5,{nt:5});way('zl','z6','n5','b',5);nd('x6',660,-2170,'fog',5,{rq:6});way('zm','n5','x6','cb',5);ND.zm1.rq=ND.zm2.rq=6;
+// 外伝：道のはずれの、行き止まり
+const sd_=(k,at,x,y,r,rq)=>{nd('o'+k,x,y,'side',r,{sd:k,...(rq?{rq}:{})});eg(at,'o'+k)};
+sd_('s0','j1',85,1880,0,1);sd_('s1','j2',815,1870,0,1);sd_('s2','l2',75,1385,1);sd_('s3','m9',800,1455,1);sd_('s4','l7',290,885,1);
+sd_('s5','q4',90,700,2);sd_('s6','q7',150,300,2);sd_('s7','q12',685,605,2);sd_('s8','v9',65,-255,3);sd_('s9','v7',120,115,3);sd_('s10','v1',840,-265,3);
+sd_('s11','y1',840,-430,4);sd_('s12','y2',840,-850,4);sd_('s13','y4',80,-1095,4);sd_('s14','z1',80,-1320,5);sd_('s15','z2',820,-1320,5);
 const NX={};for(const k in ND)NX[k]=[];for(const[a,b]of EG){NX[a].push(b);NX[b].push(a)}
-const MTL={inn:['宿','HPが全快し、歩いた道の敵や宝箱も元にもどる。負けたときは、最後に寄った宿から','#8a5a24',W],night:['夜','この先へ進むには、踏破しなければならない','#6b0f1c',W],fog:['霧','この先は、まだ見えない','#4a4660',W],battle:['敵','カゲに支配されたノクトとの戦い。経験値とコインが手に入る',K,W],elite:['強敵','手強いが、経験値が多く、道具も手に入る','#7a1020',W],coin:['宝箱','コインや道具が手に入る','#d9a441',K],event:['？','何が起こるかはダイス次第','#d9ccb0',R],train:['修練','サイコロの出目で仲間が成長','#d9ccb0',K],shop:['闇市','夜に持っていく道具と、うわさ話が買える','#d9ccb0',K]};
-const LM=t=>t==='inn'||t==='night'||t==='fog'||t==='shop'; // 通りかかれば止まれる目印
+const MTL={inn:['宿','HPが全快し、歩いた道の敵や宝箱も元にもどる。負けたときは、最後に寄った宿から','#8a5a24',W],night:['夜','この先へ進むには、踏破しなければならない','#6b0f1c',W],side:['外伝','会話のあと、いまの編成で主と決戦する。勝つと、主が仲間になる','#4c2f7c',W],fog:['霧','この先は、まだ見えない','#4a4660',W],battle:['敵','カゲに支配されたノクトとの戦い。経験値とコインが手に入る',K,W],elite:['強敵','手強いが、経験値が多く、道具も手に入る','#7a1020',W],coin:['宝箱','コインや道具が手に入る','#d9a441',K],event:['？','何が起こるかはダイス次第','#d9ccb0',R],train:['修練','サイコロの出目で仲間が成長','#d9ccb0',K],shop:['闇市','夜に持っていく道具と、うわさ話が買える','#d9ccb0',K]};
+const LM=t=>t==='inn'||t==='night'||t==='fog'||t==='shop'||t==='side'; // 通りかかれば止まれる目印
+/* ===== 外伝：会話のあと、自分の編成で主と決戦する =====
+   元のゲームの「決まった三人」（pt）は使わない。推奨Lv（lv）は地図の場所で決まり、Lvはそろえない（育てれば楽になる） */
+const SDL={s0:6,s1:7,s2:9,s3:10,s4:11,s5:13,s6:14,s7:15,s8:18,s9:19,s10:20,s11:22,s12:23,s13:24,s14:27,s15:28};
+for(const k in SIDE){SIDE[k].p3=SIDE[k].pt||SIDE[k].p3;delete SIDE[k].pt;if(SDL[k])SIDE[k].lv=SDL[k]}
+// 主の強さ [HP, 攻撃]。sim.js で、道中の仲間3体・推奨Lvちょうどのとき smart 約70% に合わせる
+Object.assign(SBM,{s0:[1.67,1.19],s1:[1.39,1.05],s2:[2.55,1.8],s3:[1.3,1.39],s4:[2.75,1.11],s5:[1.6,1.02],s6:[1.32,1.56],s7:[2.05,1.41],s8:[1.1,1.31],s9:[1.76,1.3],s10:[1.65,1.4],s11:[1.61,1.42],s12:[1.42,1.55],s13:[1.5,1.2],s14:[1.52,1.52],s15:[1.44,1.2],
+ 2:[1.25,1.15],4:[1.4,1.3]}); // 番号は夜（零時の時計塔と雲上の遊園地を、少し手強くした）
+const mRun=(o)=>({mp:1,cap:0,dn:{},ef:0,el:0,t0:0,law:-1,rank:0,fr:0,hot:[],pm:{},dup:[],pos:0,turn:9,tired:[],hand:[],rel:[],tw:0,sm:0,g:0,coin:0,got:0,...o});
+const mDuel=async k=>{const s=SIDE[k];S.run=mRun({mp:2,st:k,ns:[{x:180,lv:0,t:'boss',nx:[1]},{x:180,lv:1,t:'coin',nx:[]}],boss:s.boss,lv:s.lv});S.run.hp=maxHP();theme(k);picFirst(['bg_'+k,pk(s.boss)]);return await fight(2)};
+async function side_(k){const s=SIDE[k],b=s.boss,n=S.sd[k]||0,av=Math.round(avgLv()),we=weakOf(SP[b].e),ha=S.party.some(i=>SP[i].e===we);
+ const v=await ask(`<div class="mart ntm">${n?art(b):`<div style="filter:brightness(0) drop-shadow(0 0 7px #9a6ad8)">${art(b)}</div>`}</div><div class="pane"><h2>外伝　${s.n}</h2>${s.d}<br><b>推奨Lv${s.lv}</b>・いまの平均Lv${av}<br>主 ${elB(SP[b].e)}　弱点 ${elB(we)}${ha?'（編成にいる）':''}<br><span style="font-size:13px">いまの編成とLvで、主と決戦する。HPは満タンで始まる。${n?`<br>踏破${n}回。倒すと、共鳴が上がる。`:'<br>倒すと、主が仲間になる。'}</span></div>`,[{t:'決戦にいどむ',c:'r'},n?{t:'会話を読み返す',c:'k'}:null,{t:'立ち去る'}],'sdo');
+ if(v===1){await scene(s.on,['はじまり',s.n]);await scene(s.bo,['決戦',s.n]);await scene(s.end,['おわり',s.n]);return false}if(v)return false;
+ if(!S.tut['q'+k]){S.tut['q'+k]=1;save();await scene(s.on,['外伝',s.n])}await mDuel(k);return true}
+async function sdClear(){const r=S.run,k=r.st,s=SIDE[k],b=s.boss,f=!S.sd[k],c=(f?300:80)+r.lv*10;S.sd[k]=(S.sd[k]||0)+1;S.coin+=c;const own=!!S.own[b],m=gain(b,r.lv+1);S.run=null;S.mp.hf=1;S.mp.pend=0;mode='hub';save();
+ if(f)await scene(s.end,['外伝',s.n]);sfx('win');if(!own)await cutin(b,'仲間入り！');await note('外伝 踏破',`<b>${s.n}</b>を踏破した！<br>コイン<b>${c}枚</b>を手に入れた。<div style="width:46%;margin:6px auto">${art(b)}</div>${m}`);await wipe(hub)}
 /* ===== 技：4レベルごとに1つ覚え、6枚までを札入れに入れる =====
    はじめの3つ＋Lv4,8,…,60 で15、あわせて18。番号 n は覚える順（0〜2ははじめから、n>2 は Lv(n-2)*4）。
    S.own[id].dk=[札入れに入れた番号]。まだ入れ替えていなければ無く、おすすめ（skA）になる。番号は保存に使うので、順番を変えない */
@@ -5698,33 +5739,36 @@ const dest=(from,n)=>{const D=new Map(),add=(k,p)=>{if(k!==from&&(!D.has(k)||D.g
  const go=(k,pv,p)=>{const l=p.length,o=mNx(k).filter(q=>q!==pv);if(l===n||l&&(gate(k)||!o.length)){add(k,p);return}if(l&&(LM(ND[k].t)||wAt(k)))add(k,p);for(const q of o)go(q,k,[...p,q])};go(from,null,[]);return D};
 /* 画面 */
 let mK=1,mDs=null;
-const mTile=k=>{const n=ND[k],t=MTL[n.t],dm=S.mp.q[k],gt=n.t==='night',cl=gt&&n.nt<S.clear,lm=LM(n.t);
- return `<g class="mt_ ${dm?'dm':''}" data-a="mtap" data-v="${k}" transform="translate(${n.x} ${n.y})${lm?' scale(1.25)':''}" color="${t[3]}"><path d="M-34-10L28-18 35 9 35 19-26 27-34 0z" fill="#0b090e" stroke="#0b090e" stroke-width="5" stroke-linejoin="round"/><path d="M-34-10L28-18 35 9-26 17z" fill="${cl?'#7d6a3a':t[2]}" stroke="${t[2]==='#d9ccb0'||t[2]==='#d9a441'?'#2a1d14':'#b9b4a8'}" stroke-width="2.5" stroke-linejoin="round"/>${gt?'':`<g transform="translate(-13 -15) skewX(-6) scale(1.1)">${IC[{inn:'rest',fog:'event'}[n.t]||n.t]}</g>`}${gt?`<image href="${PIC[pk(STAGES[n.nt].boss)]}" x="-54" y="-94" width="108" height="108" ${cl?'':'style="filter:brightness(0) drop-shadow(0 0 5px #d23a4a)"'}/>`:''}</g>`};
+const mTile=k=>{const n=ND[k],t=MTL[n.t],dm=S.mp.q[k],sd=n.t==='side',gt=n.t==='night'||sd,cl=sd?S.sd[n.sd]>0:gt&&n.nt<S.clear,lm=LM(n.t),bs=sd?SIDE[n.sd].boss:gt?STAGES[n.nt].boss:0;
+ return `<g class="mt_ ${dm?'dm':''}" data-a="mtap" data-v="${k}" transform="translate(${n.x} ${n.y})${lm?' scale(1.25)':''}" color="${t[3]}"><path d="M-34-10L28-18 35 9 35 19-26 27-34 0z" fill="#0b090e" stroke="#0b090e" stroke-width="5" stroke-linejoin="round"/><path d="M-34-10L28-18 35 9-26 17z" fill="${cl?sd?'#8a74ad':'#7d6a3a':t[2]}" stroke="${t[2]==='#d9ccb0'||t[2]==='#d9a441'?'#2a1d14':'#b9b4a8'}" stroke-width="2.5" stroke-linejoin="round"/>${gt?'':`<g transform="translate(-13 -15) skewX(-6) scale(1.1)">${IC[{inn:'rest',fog:'event'}[n.t]||n.t]}</g>`}${gt?`<image href="${PIC[pk(bs)]}" x="${sd?-40:-54}" y="${sd?-68:-94}" width="${sd?80:108}" height="${sd?80:108}" ${cl?'':`style="filter:brightness(0) drop-shadow(0 0 5px ${sd?'#a878e8':'#d23a4a'})"`}/>`:''}</g>`};
 // 名札と、行き先の印は、マスより手前にまとめて描く
-const mTag=k=>{const n=ND[k],g=n.t==='night';return LM(n.t)?`<text x="${n.x}" y="${n.y+(g?49:51)}" text-anchor="middle" font-size="${g?19:16}">${g?STAGES[n.nt].n:n.t==='inn'?MR[n.r].n+'の宿':MTL[n.t][0]}</text>`:''},mMk=k=>`<g class="mk" data-k="${k}" transform="translate(${ND[k].x} ${ND[k].y})"></g>`;
+const mTag=k=>{const n=ND[k],g=n.t==='night';if(n.t==='side')return`<text x="${Math.min(MW-SIDE[n.sd].n.length*8-8,Math.max(SIDE[n.sd].n.length*8+8,n.x))}" y="${n.y+48}" text-anchor="middle" font-size="16" class="sdt">${SIDE[n.sd].n}</text>`;return LM(n.t)?`<text x="${n.x}" y="${n.y+(g?49:51)}" text-anchor="middle" font-size="${g?19:16}">${g?STAGES[n.nt].n:n.t==='inn'?MR[n.r].n+'の宿':MTL[n.t][0]}</text>`:''},mMk=k=>`<g class="mk" data-k="${k}" transform="translate(${ND[k].x} ${ND[k].y})"></g>`;
 const wH=(w,i)=>`<g class="wk_" data-w="${i}" data-a="mtap" data-v="${w.at}" style="transform:translate(${ND[w.at].x}px,${ND[w.at].y}px)"><ellipse cy="2" rx="22" ry="7" fill="#0009"/><g class="wb_"><image href="${PIC[pk(w.id)]}" x="-38" y="-70" width="76" height="76"/>${S.dex[w.id]===2?'':'<g transform="translate(26 -58)"><circle r="10" fill="#e2b250" stroke="#1a1210" stroke-width="2.5"/><text y="5" text-anchor="middle" font-size="14" style="stroke:none;fill:#1a1210">！</text></g>'}</g></g>`;
-function hub(){fit();if(S.run&&S.run.mp)S.run=null;mode='hub';busy=false;mDs=null;capIn();if(S.run)fixRun();wFill();fillQ();mapV();save();trophies();if(S.mp.pend&&!S.run)setTimeout(()=>{if($('.mview')&&!busy&&!modal.classList.contains('on'))mLand()},350)}
-function mapV(){const r=ND[S.mp.pos].r,m=S.mp;theme(r,1);mK=0;picFirst([...S.party.map(pk),...m.w.map(w=>pk(w.id)),...MR.map((_,i)=>'bg_'+i)]);
+function hub(){fit();if(S.run&&S.run.mp)S.run=null;mode='hub';busy=false;mDs=null;capIn();if(S.run)fixRun();wFill();fillQ();mapV();save();trophies();if((S.mp.sc||0)<S.clear){const c=S.mp.sc=S.clear;save();if(S.intro)setTimeout(()=>{if($('.mview'))toast(c<END?`霧が晴れて、<b>${MR[c].n}</b>への道が開いた`:'地図の霧が、すべて晴れた')},500)}if(S.mp.pend&&!S.run)setTimeout(()=>{if($('.mview')&&!busy&&!modal.classList.contains('on'))mLand()},350)}
+const mTop=()=>{const c=Math.min(S.clear,MR.length-1),t=q=>MR[q].c[1]-MR[q].h/2;return Math.round(c<MR.length-1?Math.min(t(c),MR[c+1].c[1]+40):t(c)-30)};
+function mapV(){const r=ND[S.mp.pos].r,m=S.mp;MY0=mTop();theme(r,1);mK=0;picFirst([...S.party.map(pk),...m.w.map(w=>pk(w.id)),'bg_'+r]);
  const V=Object.keys(ND).filter(open_),line=EG.filter(([a,b])=>open_(a)&&open_(b)).map(([a,b])=>`M${ND[a].x} ${ND[a].y}L${ND[b].x} ${ND[b].y}`).join('');
  const pc=(y,h)=>`top:${(y-h/2-MY0)/(MH-MY0)*100}%;height:${h/(MH-MY0)*100}%`;
- draw(`<div class="mview"><div class="mworld">${MR.map((q,i)=>i<=S.clear?`<i class="mbg" style="${pc(q.c[1],q.h)};background-image:url(${PIC['bg_'+i]})"></i>`:'').join('')}<svg viewBox="0 ${MY0} ${MW} ${MH-MY0}"><path d="${line}" class="ml0"/><path d="${line}" class="ml1"/>${V.sort((a,b)=>ND[a].y-ND[b].y).map(mTile).join('')}<g id="mws">${m.w.filter(w=>open_(w.at)).map(wH).join('')}</g>${V.map(mTag).join('')}${V.map(mMk).join('')}<g id="mpw"><g id="mpwb"><ellipse cy="4" rx="17" ry="6" fill="#0008"/>${PAWN}</g></g></svg>${MR.map((q,i)=>i>S.clear?`<div class="mfog" style="${pc(q.c[1],q.h)}"><span>霧の向こう<small>「${STAGES[i-1].n}」を踏破すると晴れる</small></span></div>`:'').join('')}</div></div><div class="mhud"></div><div class="mdock"></div>`);
+ draw(`<div class="mview"><div class="mworld">${MR.map((q,i)=>i<=S.clear?`<i class="mbg" style="${pc(q.c[1],q.h)};background-image:url(${PIC['bg_'+i]})"></i>`:'').join('')}<svg viewBox="0 ${MY0} ${MW} ${MH-MY0}"><path d="${line}" class="ml0"/><path d="${line}" class="ml1"/>${V.sort((a,b)=>ND[a].y-ND[b].y).map(mTile).join('')}<g id="mws">${m.w.filter(w=>open_(w.at)).map(wH).join('')}</g>${V.map(mTag).join('')}${V.map(mMk).join('')}<g id="mpw"><g id="mpwb"><ellipse cy="4" rx="17" ry="6" fill="#0008"/>${PAWN}</g></g></svg>${MR.map((q,i)=>i===S.clear+1?`<div class="mfog" style="${pc(q.c[1],q.h)}"><span>霧の向こう<small>「${STAGES[i-1].n}」を踏破すると晴れる</small></span></div>`:'').join('')}</div></div><div class="mhud"></div><div class="mdock"></div>`);
  mFit();mDock()}
 const mFit=()=>{const v=$('.mview');if(!v)return;const k=Math.max(v.clientWidth/MW,LS()?.62:v.clientWidth/470);if(k!==mK){mK=k;const w=$('.mworld');w.style.width=MW*k+'px';w.style.height=(MH-MY0)*k+'px'}mPlace(true)};
 const mPlace=now=>{const n=ND[S.mp.pos],v=$('.mview');if(!v)return;$('#mpw').setAttribute('style',`transform:translate(${n.x}px,${n.y-4}px)${now?';transition:none':''}`);const pw=LS()?($('.mdock').offsetWidth||0):0;v.scrollTo({left:n.x*mK-(v.clientWidth-pw)/2,top:(n.y-MY0)*mK-v.clientHeight*(LS()?.55:.48),behavior:now?'auto':'smooth'})};
 addEventListener('resize',()=>{if($('.mview'))mFit()});
 // いまいるマスで、いつでもできること
-const mHere=()=>{const k=S.mp.pos,n=ND[k];return n.t==='night'?S.run&&S.run.st===n.nt?'夜のつづきへ':n.nt<S.clear?'もう一度、夜へ':'夜に入る':n.t==='inn'?'宿で休む':n.t==='shop'?'店をのぞく':''};
+const mHere=()=>{const k=S.mp.pos,n=ND[k];return n.t==='night'?S.run&&S.run.st===n.nt?'夜のつづきへ':n.nt<S.clear?'もう一度、夜へ':'夜に入る':n.t==='side'?(S.sd[n.sd]?'もう一度、外伝へ':'外伝にいどむ'):n.t==='inn'?'宿で休む':n.t==='shop'?'店をのぞく':''};
 function mDock(){const d=$('.mdock');if(!d)return;const m=S.mp,R=recipes().filter(q=>fuC(q.f)<=S.coin),h=mHP(),M=maxHP(),r=ND[m.pos].r,b=(a,t,s,n)=>`<button data-a="${a}" class="${n?'nw':''}">${t}<small>${s}</small></button>`,he=mHere();
  $('.mhud').innerHTML=`<div class="mpl"><b>${MR[r].n}</b><small>夜の奪還 ${Math.min(S.clear,END)}/${END}</small></div><div class="hpw"><div class="hpl"><span>HP</span><span class="n">${h}/${M}</span></div><div class="bar"><i class="g" style="width:${h/M*100}%"></i></div></div><div class="coin">${COIN}<span>${S.coin}</span></div>`;
  d.innerHTML=`<div class="mhint">${nmR(tip())}</div>${S.run&&!(ND[m.pos].t==='night'&&S.run.st===ND[m.pos].nt)?`<button class="btn r" data-a="resume">夜のつづきへ<small>${STAGES[S.run.st].n}</small></button>`:''}${he?`<button class="btn r" data-a="mhere">${he}</button>`:''}<div class="mrow"><div class="mmn">${b('team','仲間',S.party.some(talkOK)?'夜話あり':Object.keys(S.own).length+'体',S.party.some(talkOK))}${b('fuse','合体',R.length?`新顔${R.length}`:'',R.length)}${b('dex','図鑑',`${dexN()}/${SP.length}`)}${b('quest','依頼',S.q.some(qOK)?'達成！':'3件',S.q.some(qOK))}${b('opt','設定','')}</div><button class="roll" data-a="mroll">${die(5)}振る</button></div>`}
 const MARK='<path class="reach" d="M-44-18L36-28 46 15-34 35z" fill="none" stroke="#e2b250" stroke-width="7"/>';
 const mkOf=k=>$(`.mk[data-k="${k}"]`);
 // 行き先がぜんぶ見えるように、地図を引いて見せる
-const mSee=L=>{const v=$('.mview'),w=$('.mworld');if(!L){w.style.transform='';return}const d=$('.mdock'),ls=LS(),X=L.map(k=>ND[k].x),Y=L.map(k=>ND[k].y-MY0),x0=Math.min(...X)-55,x1=Math.max(...X)+55,y0=Math.min(...Y)-95,y1=Math.max(...Y)+60,tp=ls?6:70,aw=v.clientWidth-(ls?d.offsetWidth:0),ah=v.clientHeight-tp-(ls?0:d.offsetHeight-20),z0=Math.min(1,aw/((x1-x0)*mK),ah/((y1-y0)*mK)),z=Math.max(z0,.36/mK),fit=z===z0,P=ND[S.mp.pos],cx=fit?(x0+x1)/2:P.x,cy=fit?(y0+y1)/2:P.y-MY0;w.style.transform=`translate(${v.scrollLeft+aw/2-cx*mK*z}px,${v.scrollTop+tp+ah/2-cy*mK*z}px) scale(${z})`;return fit};
+const mSee=L=>{const v=$('.mview'),w=$('.mworld');if(!L){w.style.transform='';return}const d=$('.mdock'),ls=LS(),X=L.map(k=>ND[k].x),Y=L.map(k=>ND[k].y-MY0),x0=Math.min(...X)-55,x1=Math.max(...X)+55,y0=Math.min(...Y)-95,y1=Math.max(...Y)+60,tp=ls?6:70,aw=v.clientWidth-(ls?d.offsetWidth:0),ah=v.clientHeight-tp-(ls?0:d.offsetHeight-20),z0=Math.min(1,aw/((x1-x0)*mK),ah/((y1-y0)*mK)),z=Math.max(z0,.36/mK),fit=z===z0,P=ND[S.mp.pos],cx=fit?(x0+x1)/2:P.x,cy=fit?(y0+y1)/2:P.y-MY0;let tx=v.scrollLeft+aw/2-cx*mK*z,ty=v.scrollTop+tp+ah/2-cy*mK*z;
+ // 引ききれないときは、いちばん左と上の行き先まで、指で動かせるようにずらす
+ const dx=fit?0:Math.max(0,-x0*mK*z-tx),dy=fit?0:Math.max(0,tp-y0*mK*z-ty);w.style.transform=`translate(${tx+dx}px,${ty+dy}px) scale(${z})`;if(dx)v.scrollLeft+=dx;if(dy)v.scrollTop+=dy;return fit};
 // 行き先は、少しずれて押しても、いちばん近いものを選ぶ
 const mNear=(x,y)=>{let b=null,m=46;for(const k of mDs.D.keys()){const q=mkOf(k).getBoundingClientRect(),d=Math.hypot(q.x+q.width/2-x,q.y+q.height/2-y);if(d<m){m=d;b=k}}return b};
 document.addEventListener('click',e=>{if(!mDs||!e.isTrusted||!e.target.closest('.mview'))return;const k=mNear(e.clientX,e.clientY);if(k){e.stopPropagation();mDs.r(k)}},true);
-ACT.mtap=v=>{if(mDs){if(mDs.D.has(v))mDs.r(v);else toast('そこには、この出目では止まれない');return}if(busy||!ND[v])return;if(v===S.mp.pos&&mHere())return ACT.mhere();const w=wAt(v),n=ND[v];if(w){const s=SP[w.id];return toast(`${S.dex[w.id]===2?s.n:'見なれないノクト'} ${stars(s.r)}<br><span style="font-size:13px">そばを通れば、声をかけられる</span>`)}toast(n.t==='night'?`第${'一二三四五六'[n.nt]}夜「${STAGES[n.nt].n}」<br><span style="font-size:13px">推奨Lv${STAGES[n.nt].lv}${n.nt<S.clear?'・踏破済み':''}</span>`:`${MTL[n.t][0]}${S.mp.q[v]?'（いまは静かだ）':''}<br><span style="font-size:13px">${S.mp.q[v]?'宿で休むと、元にもどる':MTL[n.t][1]}</span>`)};
+ACT.mtap=v=>{if(mDs){if(mDs.D.has(v))mDs.r(v);else toast('そこには、この出目では止まれない');return}if(busy||!ND[v])return;if(v===S.mp.pos&&mHere())return ACT.mhere();const w=wAt(v),n=ND[v];if(w){const s=SP[w.id];return toast(`${S.dex[w.id]===2?s.n:'見なれないノクト'} ${stars(s.r)}<br><span style="font-size:13px">そばを通れば、声をかけられる</span>`)}if(n.t==='side')return toast(`外伝「${SIDE[n.sd].n}」<br><span style="font-size:13px">推奨Lv${SIDE[n.sd].lv}${S.sd[n.sd]?'・踏破済み':'・勝つと、主が仲間になる'}</span>`);toast(n.t==='night'?`第${'一二三四五六'[n.nt]}夜「${STAGES[n.nt].n}」<br><span style="font-size:13px">推奨Lv${STAGES[n.nt].lv}${n.nt<S.clear?'・踏破済み':''}</span>`:`${MTL[n.t][0]}${S.mp.q[v]?'（いまは静かだ）':''}<br><span style="font-size:13px">${S.mp.q[v]?'宿で休むと、元にもどる':MTL[n.t][1]}</span>`)};
 ACT.mroll=async()=>{if(busy)return;busy=true;if(S.run){if(await ask('<div class="pane">途中の夜があります。地図を歩きだすと、その盤は消えます。</div>',[{t:'やめておく'},{t:'歩きだす',c:'r'}])!==1){busy=false;return}S.run=null;save()}
  const n=d6();await showDie(n);const D=dest(S.mp.pos,n);let to=[...D.keys()][0];
  if(D.size>1){D.forEach((p,k)=>{mkOf(k).innerHTML=MARK+(p.length<n?`<g transform="translate(-34 -22)"><rect x="-19" y="-11" width="38" height="20" rx="4" fill="#e2b250" stroke="#000" stroke-width="2"/><text y="4" text-anchor="middle" font-size="12" style="stroke:none;fill:#1a1210">寄る</text></g>`:'')});$('.scr').classList.add('sel');
@@ -5735,9 +5779,9 @@ ACT.mhere=async()=>{if(busy)return;busy=true;await mLand(1)};
 // ノクトが一歩ずつ歩く
 const wWalk=()=>{S.mp.w.forEach((w,i)=>{if(rnd(2))return;const o=NX[w.at].filter(k=>open_(k)&&ND[k].r===ND[w.at].r&&!LM(ND[k].t)&&!wAt(k)&&k!==S.mp.pos);if(!o.length)return;w.at=pick(o)});const g=$('#mws');if(!g)return;const L=S.mp.w.filter(w=>open_(w.at)),E=$$('.wk_',g);if(E.length!==L.length){g.innerHTML=L.map(wH).join('');return}L.forEach((w,i)=>{E[i].dataset.v=w.at;E[i].style.transform=`translate(${ND[w.at].x}px,${ND[w.at].y}px)`})};
 // 地図の戦い：一戦だけの小さな盤 S.run を作り、元の戦いをそのまま使う
-const mFight=async(k,ids)=>{const r=ND[S.mp.pos].r,lv=mLv(r);S.run={mp:1,cap:0,dn:{},ef:0,el:0,t0:0,law:-1,rank:0,fr:0,hot:[],pm:{},dup:[],st:r,ns:[{x:180,lv:0,t:k?'elite':'battle',nx:[1]},{x:180,lv:1,t:'coin',nx:[]}],pos:0,turn:9,hp:mHP(),tired:[],hand:[],rel:[],tw:0,sm:0,g:0,coin:0,got:0,boss:STAGES[r].boss,lv};return await fight(k,0,ids)};
+const mFight=async(k,ids)=>{const r=ND[S.mp.pos].r,lv=mLv(r)+(k&&r?2:0);S.run=mRun({st:r,ns:[{x:180,lv:0,t:k?'elite':'battle',nx:[1]},{x:180,lv:1,t:'coin',nx:[]}],hp:mHP(),boss:STAGES[r].boss,lv});theme(r);return await fight(k,0,ids)};
 function mBack(){const r=S.run;if(r){S.mp.hf=Math.min(1,r.hp/maxHP());S.run=null}mode='hub';mapV()}
-async function mLose(){busy=true;const r=S.run,av=avgLv();S.run=null;mode='hub';sfx('lose');toInn();await ask(`<div class="mt">${rs('力つきた')}</div><div class="pane">気がつくと、<b>${MR[ND[S.mp.inn].r].n}の宿</b>の寝台だった。<br>仲間・経験値・コインは、そのままです。</div><div class="pane" style="font-size:14px"><b>ダイス卿の見立て</b><br>${av<r.lv?`いまの平均はLv${Math.round(av)}。このあたりの敵は、Lv${r.lv}くらいだ。特訓で力をつけたまえ。`:'HPが減ったまま歩きまわるのは危ない。こまめに宿へ寄りたまえ。'}</div>`,[{t:'起きあがる',c:'r'}]);await wipe(hub);return false}
+async function mLose(){busy=true;const r=S.run,av=avgLv();if(r.mp===2){const s=SIDE[r.st],b=r.boss,we=weakOf(SP[b].e);S.run=null;mode='hub';sfx('lose');save();const v=await ask(`<div class="mt">${rs('決戦に敗れた')}</div><div class="pane">仲間・経験値・コインは、そのままです。</div><div class="pane" style="font-size:14px"><b>ダイス卿の見立て</b><br>主の癖は「<b>${GIM[b][0]}</b>」。${GIM[b][1]}。<br>${S.party.some(i=>SP[i].e===we)?'':`${elB(we)}の仲間を編成に入れると、弱点を突けるぞ。`}${av<s.lv+3?`いまの平均はLv${Math.round(av)}、推奨はLv${s.lv}。少し育てるだけで、ずいぶん楽になる。`:'階段をつないだまま、三人全員の札を使いたまえ。「三人の呼吸」で、主の攻撃が弱まるぞ。'}</div>`,[{t:'もう一度いどむ',c:'r'},{t:'宿へ戻る'}]);if(v){toInn();await wipe(hub)}else{busy=true;await mDuel(r.st)}return false}S.run=null;mode='hub';sfx('lose');toInn();await ask(`<div class="mt">${rs('力つきた')}</div><div class="pane">気がつくと、<b>${MR[ND[S.mp.inn].r].n}の宿</b>の寝台だった。<br>仲間・経験値・コインは、そのままです。</div><div class="pane" style="font-size:14px"><b>ダイス卿の見立て</b><br>${av<r.lv?`いまの平均はLv${Math.round(av)}。このあたりの敵は、Lv${r.lv}くらいだ。特訓で力をつけたまえ。`:'HPが減ったまま歩きまわるのは危ない。こまめに宿へ寄りたまえ。'}</div>`,[{t:'起きあがる',c:'r'}]);await wipe(hub);return false}
 const mItem=()=>{const i=pick(['po','po','tw','sm','hg','mg','fr']);S.it[i]++;sfx('get');return `<b>${ITEM[i][0]}</b>を手に入れた。<br><span style="font-size:14px">${ITEM[i][1]}（夜の盤で使える）</span>`};
 const mCoin=n=>{S.coin+=n;sfx('get');return n};
 // マスに着いたときの出来事。最後に、ノクトたちが歩く
@@ -5745,8 +5789,9 @@ async function mLand(re){busy=true;const m=S.mp,k=m.pos,n=ND[k],lv=mLv(n.r),w=wA
  if(w){if(await meet(w)===false)return;q=0}
  else if(n.t==='inn')await inn(k);
  else if(n.t==='night'){m.pend=0;save();if(await night_(n.nt))return}
+ else if(n.t==='side'){m.pend=0;save();if(await side_(n.sd))return}
  else if(n.t==='shop')await mShop(n.r);
- else if(n.t==='fog')await note('霧の中','針の広場の先は、まだ霧にとざされている。<br><b>第四夜からのつづきは、準備中です。</b><br>それまでは、地図のノクトを集め、育てて待とう。','わかった');
+ else if(n.t==='fog')await note('地図のはし','ここで、この地図はおしまい。零時の鐘が、遠くで<b>十三回</b>鳴った。<br><b>第二幕の地図は、準備中です。</b><br>それまでは、外伝の主や、地図のノクトを集め、育てて待とう。','わかった');
  else if(!m.q[k]){
   if(n.t==='battle'||n.t==='elite'){if(!await mFight(n.t==='elite'?1:0))return;if(n.t==='elite')await note('強敵の忘れもの',mItem())}
   if(n.t==='coin')await note('宝箱',rnd(10)<7?`コイン<b>${mCoin(25+rnd(20)+lv*4)}枚</b>を手に入れた。`:mItem());
@@ -5761,7 +5806,7 @@ async function night_(i){const s=STAGES[i],cl=i<S.clear,b=s.boss;if(S.run&&S.run
 /* 出会い：断られるたびに顔なじみになり、三度目は必ず仲間になる */
 async function meet(w){const id=w.id,s=SP[id],m=S.mp,f=m.fc[id]||0,lv=mLv(ND[w.at].r),own=S.own[id];S.dex[id]=S.dex[id]||1;save();
  await tut('mw',['地図を歩いているノクトは、まだ<b>だれの支配も受けていない</b>者たちだ。話せば、仲間になってくれるかもしれぬ。','断られても、気を落とすな。会うたびに<b>顔なじみ</b>になり、<b>三度目には必ず</b>仲間になってくれる。','腕ずくで認めさせる手もある。手強いが、勝てば確実だ。負ければ、宿に逆もどりだがね。']);
- const v=await ask(`<div class="mart">${art(id)}</div><div class="pane"><h2>${s.n} ${stars(s.r)}</h2>${elB(s.e)} 性格 ${PERS[s.per]}${own?`・共鳴 +${own.plus}`:'・<b>まだ仲間にいない</b>'}<br>${s.d}<br><b>顔なじみ</b> ${'●'.repeat(f)}${'○'.repeat(Math.max(0,3-f))}</div>`,[f>1?{t:'声をかける',s:'もう、すっかり顔なじみだ。必ず仲間になる',c:'r'}:{t:'話して誘う',s:'性格に合う返事で、賽の目が有利になる',c:'r'},{t:'戦って誘う',s:`Lv${lv}の強敵。勝てば必ず仲間になる`,c:'k'},{t:'見送る'}],'mls');
+ const v=await ask(`<div class="mart">${art(id)}</div><div class="pane"><h2>${s.n} ${stars(s.r)}</h2>${elB(s.e)} 性格 ${PERS[s.per]}${own?`・共鳴 +${own.plus}`:'・<b>まだ仲間にいない</b>'}<br>${s.d}<br><b>顔なじみ</b> ${'●'.repeat(f)}${'○'.repeat(Math.max(0,3-f))}</div>`,[f>1?{t:'声をかける',s:'もう、すっかり顔なじみだ。必ず仲間になる',c:'r'}:{t:'話して誘う',s:'性格に合う返事で、賽の目が有利になる',c:'r'},{t:'戦って誘う',s:`Lv${lv+(ND[w.at].r?2:0)}の強敵。勝てば必ず仲間になる`,c:'k'},{t:'見送る'}],'mls');
  if(v===2)return;let ok;
  if(v===1){ok=await mFight(1,[id]);if(!ok)return false}else ok=f>1||await nego(id,1);
  if(ok){S.st.rec++;m.w=m.w.filter(q=>q!==w);m.fc[id]=0;const t=gain(id,lv);save();sfx('win');flash();if(!own)await cutin(id,s.r>3?'極上！':s.r>2?'大物だ！':'仲間入り！');await note('仲間入り',`<div style="width:50%;margin:auto">${art(id)}</div>${t}`)}
@@ -5780,9 +5825,9 @@ async function mEvent(r,lv){const E=[
  async()=>{await note('落としもの',mItem())},
  async()=>{const x=10+lv*5,u=S.party.map(i=>addXP(i,x));sfx('get');await note('月あかりの広場',`三人で、しばらく月を見た。経験値<b>${x}</b>を得た。${u.map(lvRow).join('')}`)}];await pick(E)()}
 /* 案内と、はじまり */
-const MTIP=['<b>合体</b>をしても、素材の2体はいなくならない。コインがたまったら、ためしたまえ。','おなじノクトとまた会えば<b>共鳴</b>が深まる。共鳴が深まれば、<b>昇格</b>で★が上がるぞ。','<b>札みがき</b>で数字をそろえれば共鳴、ずらせば階段だ。','技は<b>4レベルごと</b>に覚える。札入れは6枚まで。「仲間」から、好きに入れ替えたまえ。','賽は、何度振ってもいい。この地図に、夜明けの刻限はないのだからね。','<b>宿</b>や<b>店</b>、<b>夜の門</b>は、通りかかれば寄っていける。','静かになったマスは、宿で休むと元にもどる。鍛えたいときは、ぐるぐる歩くといい。','<b>！</b>のついたノクトは、まだ仲間にいない者だ。そばを通って、声をかけたまえ。','闇市の<b>うわさ話</b>を買うと、新顔が近くに現れるぞ。','夜の盤でも、勧誘はできる。全員ダウンが合図だ。','三色そろえるか、一色に染めるか。編成は美学だよ。','控えの仲間にも、戦いの経験値の半分が入る。'];
+const MTIP=['道のはずれの<b>紫のマス</b>は<b>外伝</b>だ。主に勝てば、強い仲間になってくれる。','外伝の主には、弱点の属性をひとり連れていきたまえ。','<b>合体</b>をしても、素材の2体はいなくならない。コインがたまったら、ためしたまえ。','おなじノクトとまた会えば<b>共鳴</b>が深まる。共鳴が深まれば、<b>昇格</b>で★が上がるぞ。','<b>札みがき</b>で数字をそろえれば共鳴、ずらせば階段だ。','技は<b>4レベルごと</b>に覚える。札入れは6枚まで。「仲間」から、好きに入れ替えたまえ。','賽は、何度振ってもいい。この地図に、夜明けの刻限はないのだからね。','<b>宿</b>や<b>店</b>、<b>夜の門</b>は、通りかかれば寄っていける。','静かになったマスは、宿で休むと元にもどる。鍛えたいときは、ぐるぐる歩くといい。','<b>！</b>のついたノクトは、まだ仲間にいない者だ。そばを通って、声をかけたまえ。','闇市の<b>うわさ話</b>を買うと、新顔が近くに現れるぞ。','夜の盤でも、勧誘はできる。全員ダウンが合図だ。','三色そろえるか、一色に染めるか。編成は美学だよ。','控えの仲間にも、戦いの経験値の半分が入る。'];
 tip=()=>{const a=[],p=ND[S.mp.pos],w=S.party.find(i=>S.own[i].lv<CAP&&S.coin>=trainCost(S.own[i].lv)),t=owned().find(talkOK);if(S.run)return'夜の途中だ。準備ができたら、つづきへ戻りたまえ。';if(S.mp.hf<.45)return'だいぶ傷ついているな。<b>宿</b>で休んでは、どうだね。';if(p.t==='night'&&p.nt===S.clear)return`ここが<b>${STAGES[p.nt].n}</b>の門だ。支度ができたら、入りたまえ。`;if(S.q.some(qOK))a.push('<b>依頼</b>がひとつ片づいたようだ。報酬を受け取りたまえ。');if(t!=null)a.push(`<b>${disp(t)}</b>が話したそうにしているぞ。「仲間」から声をかけたまえ。`);const u=owned().find(i=>rkO(i)<5&&S.own[i].plus>=PRO[rkO(i)+1][0]&&S.coin>=PRO[rkO(i)+1][1]);if(u!=null)a.push(`<b>${disp(u)}</b>は、<b>昇格</b>できるぞ。「仲間」から★を上げたまえ。`);if(w!=null)a.push(`コインに余裕があるな。<b>${disp(w)}</b>を特訓してはどうだね？`);return a.length&&rnd(3)?pick(a):pick(MTIP)};
-help=()=>note('遊び方',`<ul class="help" style="font-size:14px"><li><b>地図</b>：賽を振り、光ったマスから行き先を選ぶ。何度でも振れて、来た道にも戻れる。宿・店・夜の門・ノクトのいるマスは、通りかかれば寄れる。</li><li><b>夜の門</b>：踏破するまで、その先へは進めない。中は、すごろくの盤と主との決戦。</li><li><b>宿</b>：HPが全快し、敵や宝箱が元にもどる。負けると、最後に寄った宿へもどる。仲間・経験値・コインは減らない。</li><li><b>出会い</b>：話すか、戦って誘う。断られても顔なじみになり、三度目は必ず仲間になる。同じノクトをまた誘うと、共鳴が上がる。</li><li><b>夜の盤</b>：サイコロか、カードの数字で進む。使ったカードは疲れて次の戦闘に出られない。</li><li><b>戦闘</b>：毎ターン出目が決まり、同じ数字のカードは<b>共鳴して0コスト</b>。サイコロを押せば、エナジー1で出目を+1できる（ひねる）。</li><li><b>階段</b>：前より大きい数字を続けて出すと、1段ごとに威力+20%。</li><li><b>弱点</b>：突くとダウン、エナジー+1・1枚ドロー。全員ダウンで総攻撃か勧誘。</li><li><b>技</b>：4レベルごとに1つ覚える（Lv60で18個）。戦いに持っていける札は、ひとり6枚まで。「仲間」の画面で、いつでも入れ替えられる。</li><li><b>札みがき</b>：札の数字を、コインで好きな目に変えられる。</li><li><b>昇格</b>：共鳴を深めると★が上がり、威力と最大HPがのびる。★1も★5まで育つ。</li><li><b>合体</b>：2体の力を合わせて、上の★を呼ぶ。素材の2体はいなくならない。同じ相手をまた呼ぶと、共鳴が上がる。</li><li><b>育成</b>：Lv8で覚醒。Lv6・12・20・28で「夜話」が一話ずつ開く。</li></ul><div class="kv" style="font-size:14px;gap:4px"><b style="width:100%">弱点の輪</b>${[0,1,2,3,4,0].map(e=>elB(e)).join('←')}</div><div style="font-size:13px">右の属性が、左の属性に強い</div>`,'わかった');
+help=()=>note('遊び方',`<ul class="help" style="font-size:14px"><li><b>地図</b>：賽を振り、光ったマスから行き先を選ぶ。何度でも振れて、来た道にも戻れる。宿・店・夜の門・ノクトのいるマスは、通りかかれば寄れる。</li><li><b>夜の門</b>：踏破するまで、その先へは進めない。中は、すごろくの盤と主との決戦。</li><li><b>外伝</b>：道のはずれの、紫のマス。会話のあと、いまの編成で主と決戦する。Lvはそろえないので、育てるほど楽になる。勝つと、主が仲間になる。</li><li><b>宿</b>：HPが全快し、敵や宝箱が元にもどる。負けると、最後に寄った宿へもどる。仲間・経験値・コインは減らない。</li><li><b>出会い</b>：話すか、戦って誘う。断られても顔なじみになり、三度目は必ず仲間になる。同じノクトをまた誘うと、共鳴が上がる。</li><li><b>夜の盤</b>：サイコロか、カードの数字で進む。使ったカードは疲れて次の戦闘に出られない。</li><li><b>戦闘</b>：毎ターン出目が決まり、同じ数字のカードは<b>共鳴して0コスト</b>。サイコロを押せば、エナジー1で出目を+1できる（ひねる）。</li><li><b>階段</b>：前より大きい数字を続けて出すと、1段ごとに威力+20%。</li><li><b>弱点</b>：突くとダウン、エナジー+1・1枚ドロー。全員ダウンで総攻撃か勧誘。</li><li><b>技</b>：4レベルごとに1つ覚える（Lv60で18個）。戦いに持っていける札は、ひとり6枚まで。「仲間」の画面で、いつでも入れ替えられる。</li><li><b>札みがき</b>：札の数字を、コインで好きな目に変えられる。</li><li><b>昇格</b>：共鳴を深めると★が上がり、威力と最大HPがのびる。★1も★5まで育つ。</li><li><b>合体</b>：2体の力を合わせて、上の★を呼ぶ。素材の2体はいなくならない。同じ相手をまた呼ぶと、共鳴が上がる。</li><li><b>育成</b>：Lv8で覚醒。Lv6・12・20・28で「夜話」が一話ずつ開く。</li></ul><div class="kv" style="font-size:14px;gap:4px"><b style="width:100%">弱点の輪</b>${[0,1,2,3,4,0].map(e=>elB(e)).join('←')}</div><div style="font-size:13px">右の属性が、左の属性に強い</div>`,'わかった');
 function title(){fit();theme(0,1);draw(`${bg()}<div class="hero" style="background-image:url(${PIC.title})"></div><div class="logo">${rs('真夜中')}<br>${rs('ダイス')}<br><p>朝までの地図</p></div><div class="go">タップではじめる</div>`);const c=$('.scr');c.classList.add('title');c.dataset.a='begin';if(!picS.all)picAll(['title','hero','navi','bg',...S.party.map(pk),...MR.map((_,i)=>'bg_'+i),...S.mp.w.map(w=>pk(w.id)),pk(11),pk(7),pk(19)])}
 ACT.begin=async()=>{delete $('.scr').dataset.a;await wipe(hub);if(!S.intro){await say(-1,['ようこそ、怪盗クン。吾輩はダイス卿。この街の夜を取り仕切る……いや、取り仕切って<b>いた</b>者だ。','「夜の主」たちが時計を止め、街から朝を奪ってしまった。これは、<b>朝までの地図</b>だ。','賽を振り、好きな道を歩きたまえ。夜の住人<b>「ノクト」</b>が、あちこちを歩いている。声をかけ、仲間にして、育てるのだ。','道の先には<b>夜の門</b>がある。中で待つ主を倒せば、霧が晴れて、その先へ進める。','さあ、最初の仲間を三体預けよう。賽を振りたまえ！']);S.intro=1;save()}};
 /* ===== 起動 ===== */

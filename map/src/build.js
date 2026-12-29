@@ -23,6 +23,8 @@ const P=[
 ['d_hub.js',"<div class=\"sec\">夜話 ","${proSec(id)}<div class=\"sec\">夜話 "],
 ['d_hub.js',"const fuseRes=","let fuseRes="],['d_hub.js',"const recipes=","let recipes="],['d_hub.js',"const drawFuse=","let drawFuse="],
 ['d_hub.js',"深い夜の強敵にまれに混じる","まれに、旅人として地図を歩いている"],
+['f_battle.js',"async function clear(){if(S.run.pt)","async function clear(){if(S.run.mp===2)return sdClear();if(S.run.pt)"],
+['c2_story.js',",'盤の底に眠る<b>終わらない夜</b>への道も開いた。腕を磨くなら、そちらもどうぞ。'",""],   // 終わらない夜は、あとで入れる
 ['d_hub.js',"const tip=","let tip="],['d_hub.js',"const help=","let help="],
 ['d_hub.js',"まだいません。盤で勧誘するか、召喚しよう。","まだいません。地図を歩くノクトに、声をかけてみよう。"],
 ['d_hub.js',"if(q)a.push(`合体：<b>${disp(q.a)}＋${disp(q.b)}</b>で作れる`);if(SP[id].r<5&&nbOK(id))a.push(`召喚：★${SP[id].r}から出る`);","const wk=S.mp.w.find(w=>w.id===id);if(q)a.push(`合体：<b>${disp(q.a)}＋${disp(q.b)}</b>で呼べる`);if(wk)a.unshift(`<b>いま、「${MR[ND[wk.at].r].n}」を歩いている</b>`);"],
@@ -45,7 +47,7 @@ JS.forEach(f=>src[f]=rd(f));
 for(const[f,a,b,opt]of P){const n=src[f].split(a).length-1;if(opt&&!n)continue;if(n!==1)die(`${f} に「${a.slice(0,50)}」が ${n} 回`);src[f]=src[f].replace(a,()=>b)}
 // 地図の部分は、起動のすぐ前に入れる
 const BOOT='/* ===== 起動 ===== */';if(src['f_battle.js'].split(BOOT).length!==2)die('起動の印がない');
-const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_skill.js')+my('m_grow.js')+my('m_map.js');
+const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_side.js')+my('m_skill.js')+my('m_grow.js')+my('m_map.js');
 src['f_battle.js']=src['f_battle.js'].replace(BOOT,()=>map+BOOT);
 const body=JS.map(f=>src[f]).join('');
 // 絵は、元のゲームの art/ をそのまま使う（版の番号も同じ形なので、控えも共通になる）
