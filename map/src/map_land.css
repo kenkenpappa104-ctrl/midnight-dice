@@ -10,3 +10,4 @@
 .mmn button:nth-child(-n+2){flex-direction:column;gap:3px;font-size:16px}.mmn button{font-size:15px}.mmn small{font-size:11px}
 .dpick.plk{grid-template-columns:repeat(6,1fr);gap:12px;padding:0 20px}
 .ov.sdo .pane{padding:12px 18px;font-size:14px;line-height:1.45}
+.ov.sdo .ptl>div{display:flex;align-items:center;justify-content:center;gap:6px;padding:2px}.ov.sdo .ptl>div>:first-child{width:38px;margin:0}

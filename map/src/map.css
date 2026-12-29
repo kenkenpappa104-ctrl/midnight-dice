@@ -32,3 +32,5 @@
 .skg.pl .skc:not(.off){filter:none}.dpick button:disabled{opacity:.3}
 .dxt.skt_{grid-template-columns:1fr 1fr}
 .mworld text.sdt{fill:#dcc8f8}
+.ov.sdo .ptl{margin:8px 0 6px}.ov.sdo .ptl>div>:first-child{width:64px;margin:0 auto}.ov.sdo .ptl>div{font-size:12px}
+.ov.sdo{display:grid;grid-template-columns:1fr 1fr;gap:8px 8px;align-content:center}.ov.sdo>*{margin:0;grid-column:1/-1}.ov.sdo>.mart{margin:0 auto -14px}.ov.sdo>.btn:not(:nth-last-child(1):nth-child(odd)){grid-column:auto}.ov.sdo>.btn{padding:10px 14px}.ov.sdo .no>:first-child{filter:brightness(0) opacity(.7)}

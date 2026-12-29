@@ -9,6 +9,7 @@ const P=[
 ['c_data.js',"const KEY='midnight-dice-v1'","const KEY='midnight-dice-map-v1'"],   // セーブは必ず別にする
 ['c_data.js',"const fresh=","let fresh="],['c_data.js',"const norm=","let norm="],
 ['c_data.js',"'MD1.'+btoa","'MDM1.'+btoa"],['c_data.js',"/^MD1\\./","/^MDM1\\./"],
+['c_data.js',"return o&&r&&r.cap?","return o&&r&&r.fix?{...o,lv:r.fix}:o&&r&&r.cap?"],   // 外伝：Lvを固定
 ['c_data.js',"const skills=","let skills="],['c_data.js',"const addXP=","let addXP="],
 ['c_data.js',"a.push({k:id+':'+i,o:id","a.push({k:id+':'+(s[2]??i),o:id"],
 ['e_board.js',"mode='board';capOut();","mode='board';capOut();fixRun();"],
