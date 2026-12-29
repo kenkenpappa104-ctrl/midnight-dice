@@ -5,3 +5,4 @@
 .title .hero::after{display:block!important;left:0;right:0;top:0;bottom:0;height:auto!important;background:linear-gradient(90deg,#6a5fc0 38%,#6a5fc000 62%)!important}
 .ylg b{font-size:min(19vh,78px)}
 .evs{width:min(40vw,52vh)}.evz{width:30vh}
+.ypet{width:min(100%,50vh)!important;margin:auto}
