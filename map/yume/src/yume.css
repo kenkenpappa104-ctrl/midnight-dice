@@ -79,3 +79,4 @@ html,body{background:#232a5c;font-family:"Zen Maru Gothic","Hiragino Maru Gothic
 /* 合体がないので、地図のボタンは4つ */
 .mmn button:nth-child(n){grid-column:span 3}
 @media(max-width:350px){.mhud{gap:6px;padding-left:8px;padding-right:8px}.mpl{padding:5px 7px}.mpl b{font-size:13px}.mpl small{font-size:10px}.mhud .hpw{min-width:84px}.hpl>span:first-child{display:none}.hpl .n{font-size:15px}.mhud .coin{padding:0 9px;font-size:16px}}
+.ptl>div{background:#fffdf6!important;color:#5a3d3a!important;border-radius:14px;box-shadow:0 0 0 2px #7a5650!important;clip-path:none!important}.ptl .no{opacity:.75}
