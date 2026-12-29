@@ -6,9 +6,9 @@ from PIL import Image,ImageFilter
 from scipy import ndimage as nd
 H=os.path.dirname(os.path.abspath(__file__));ART=os.path.join(H,'../art');IMG=os.path.join(H,'img');N=900
 # 閉じたすき間でも、背景でない所（しろ目など）を守る。名まえ:[(x,y)…] は「ここは背景」と教える点（元の絵を1000として）
-HOLE={'n4':[(655,530),(334,536)],'n0':[(683,573)]}
-# 火などの光：[(x,y,半径)…]。うすい光を、すけるように残す
-GLOW={'n0':[(770,455,110)],'n4':[(205,560,75),(785,590,75)]}
+HOLE={'n4':[(655,530),(334,536)],'n0':[(683,573)],'n8':[(532,225),(297,512),(691,521)],'n11':[(335,464),(509,583),(432,503),(437,518),(463,552),(561,582),(483,602),(499,627),(564,649)]}
+# 火などの光：[(x,y,半径,強さ)…]。強さは小さいほど濃い（なければ75）。うすい光を、すけるように残す
+GLOW={'n8':[(300,625,60),(700,512,60),(292,380,45)],'n11':[(590,635,95,24),(612,592,40,40)],'n0':[(770,455,110)],'n4':[(205,560,75),(785,590,75)]}
 def cut(name,src):
     im=Image.open(src).convert('RGB').resize((1600,1600),1);a=np.asarray(im).astype('f4')
     # 背景の色は、ふちから少しずつ変わるので、面でならす
@@ -25,15 +25,15 @@ def cut(name,src):
         else: print(name,'背景でない点',px,py)
     # 知らせ：閉じていて、背景と同じ色の大きな所
     for k in range(1,n+1):
-        if size[k]>500 and k not in out:
+        if size[k]>int(os.environ.get('MIN','500')) and k not in out:
             cy,cx=nd.center_of_mass(lab==k);print(name,'閉じた所',int(cx/1.6),int(cy/1.6),'広さ',int(size[k]))
     o=np.isin(lab,list(out));fg=~o;fl,k=nd.label(fg);s=nd.sum(fg,fl,range(1,k+1));big=max(s)
     keep=np.isin(fl,[i+1 for i,v in enumerate(s) if v>max(60,big*.00015)])
     # 半透明：背景との差で決める（光や水たまりのふちを、やわらかく残す）。体の中は不透明
     inn=nd.binary_erosion(nd.binary_fill_holes(keep)&keep,iterations=4);al=np.clip((d-3)/22,0,1);al=np.where(inn,1,al)*keep
-    for gx,gy,gr in GLOW.get(name,[]):
+    for gx,gy,gr,*dv in GLOW.get(name,[]):
         r_=np.hypot(X/1.6-gx,Y/1.6-gy);g=r_<gr;l2,_=nd.label((o|(d<70))&g);k=set(np.unique(l2[o&g]))-{0};z=nd.binary_dilation(np.isin(l2,list(k)),iterations=1)&g
-        al=np.where(z,np.clip((d-4)/75,0,1)*np.clip((gr-r_)/(gr*.25),0,1),al);inn=inn&~z
+        al=np.where(z,np.clip((d-4)/(dv[0] if dv else 75),0,1)*np.clip((gr-r_)/(gr*.25),0,1),al);inn=inn&~z
     al=np.asarray(Image.fromarray((al*255).astype('u1')).filter(ImageFilter.GaussianBlur(.7))).astype('f4')/255;al=np.where(inn,1,al)
     # ふちに残る背景の色を取りのぞく
     c=np.where(al[...,None]>.02,(a-bg*(1-al[...,None]))/np.maximum(al[...,None],.02),a);c=np.clip(c,0,255)

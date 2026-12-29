@@ -641,7 +641,7 @@ html,body{background:#232a5c;font-family:"Zen Maru Gothic","Hiragino Maru Gothic
 .tls button{background:linear-gradient(#fff,#ffeccb);color:#5a3d3a;box-shadow:0 0 0 2.5px #7a5a58}.tls .nw{background:linear-gradient(#ffb1c1,#ff7f9d);color:#fff}
 .dlg .who,.cast{filter:drop-shadow(0 8px 10px #232a5c66)}
 .cast>div:not(.on){filter:brightness(.72) saturate(.8)!important}
-.title .hero::after{height:54%!important;background:linear-gradient(#0000,#8f6fc0b0 34%,#4a4590 60%)!important}
+.title .hero::after{height:50%!important;background:linear-gradient(#0000 18%,#6a58b0 52%,#4a4590 62%)!important}
 </style>
 <style id=land media="not all">
 /* ===== 横向きのスマホ（盤と戦闘は左右に分ける）。いつ使うかは c_data.js の fit が決める ===== */
@@ -754,15 +754,17 @@ const PIC={bg:"art/bg.webp?v=1cb9852e",
 bg_0:"art/bg_0.webp?v=fafb11d2",
 hero:"art/hero.webp?v=0cab2c74",
 n0:"art/n0.webp?v=4b6d47a5",
+n11:"art/n11.webp?v=a465e2f6",
 n4:"art/n4.webp?v=fdd261b0",
+n8:"art/n8.webp?v=346d77d3",
 navi:"art/navi.webp?v=1fa7ef61",
 none0:"art/none0.webp?v=18513f01",
 none1:"art/none1.webp?v=edf3e53a",
 none2:"art/none2.webp?v=d2fa6d30",
 none3:"art/none3.webp?v=4f1361b1",
 none4:"art/none4.webp?v=36bde30b",
-title:"art/title.webp?v=cebda737"};
-const BUST={"n0":[90,20,760],"n4":[100,60,740],"navi":[150,140,690],"hero":[70,20,720],"none0":[120,150,760],"none1":[120,150,760],"none2":[120,150,760],"none3":[120,150,760],"none4":[120,150,760]};
+title:"art/title.webp?v=6c3fb38b"};
+const BUST={"n8":[170,110,660],"n11":[330,30,430],"n0":[90,20,760],"n4":[100,60,740],"navi":[150,140,690],"hero":[70,20,720],"none0":[120,150,760],"none1":[120,150,760],"none2":[120,150,760],"none3":[120,150,760],"none4":[120,150,760]};
 
 /* ===== 絵の読み込み =====
    PIC[番号] は絵の場所。題字の絵を先に、残りは裏で順に読む。場面が変わるときは picWait で、その場面の絵がそろうのを待つ */

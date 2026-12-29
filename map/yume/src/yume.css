@@ -74,4 +74,4 @@ html,body{background:#232a5c;font-family:"Zen Maru Gothic","Hiragino Maru Gothic
 .tls button{background:linear-gradient(#fff,#ffeccb);color:#5a3d3a;box-shadow:0 0 0 2.5px #7a5a58}.tls .nw{background:linear-gradient(#ffb1c1,#ff7f9d);color:#fff}
 .dlg .who,.cast{filter:drop-shadow(0 8px 10px #232a5c66)}
 .cast>div:not(.on){filter:brightness(.72) saturate(.8)!important}
-.title .hero::after{height:54%!important;background:linear-gradient(#0000,#8f6fc0b0 34%,#4a4590 60%)!important}
+.title .hero::after{height:50%!important;background:linear-gradient(#0000 18%,#6a58b0 52%,#4a4590 62%)!important}
