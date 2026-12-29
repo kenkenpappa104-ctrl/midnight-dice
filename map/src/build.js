@@ -48,7 +48,7 @@ JS.forEach(f=>src[f]=rd(f));
 for(const[f,a,b,opt]of P){const n=src[f].split(a).length-1;if(opt&&!n)continue;if(n!==1)die(`${f} に「${a.slice(0,50)}」が ${n} 回`);src[f]=src[f].replace(a,()=>b)}
 // 地図の部分は、起動のすぐ前に入れる
 const BOOT='/* ===== 起動 ===== */';if(src['f_battle.js'].split(BOOT).length!==2)die('起動の印がない');
-const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_side.js')+my('m_skill.js')+my('m_grow.js')+my('m_map.js');
+const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_side.js')+my('m_skill.js')+my('m_grow.js')+my('m_list.js')+my('m_map.js');
 src['f_battle.js']=src['f_battle.js'].replace(BOOT,()=>map+BOOT);
 const body=JS.map(f=>src[f]).join('');
 // 絵は、元のゲームの art/ をそのまま使う（版の番号も同じ形なので、控えも共通になる）

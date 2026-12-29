@@ -34,3 +34,9 @@
 .mworld text.sdt{fill:#dcc8f8}
 .ov.sdo .ptl{margin:8px 0 6px}.ov.sdo .ptl>div>:first-child{width:64px;margin:0 auto}.ov.sdo .ptl>div{font-size:12px}
 .ov.sdo{display:grid;grid-template-columns:1fr 1fr;gap:8px 8px;align-content:center}.ov.sdo>*{margin:0;grid-column:1/-1}.ov.sdo>.mart{margin:0 auto -14px}.ov.sdo>.btn:not(:nth-last-child(1):nth-child(odd)){grid-column:auto}.ov.sdo>.btn{padding:10px 14px}.ov.sdo .no>:first-child{filter:brightness(0) opacity(.7)}
+/* 地域の仲間 */
+.mpl{pointer-events:auto;text-align:left;padding:5px 10px;margin:-3px 0;background:var(--lea);box-shadow:inset 0 0 0 1.5px #0b0706,inset 0 0 0 2.5px #b08a45;border-radius:3px}.mpl b{white-space:nowrap}.mpl small{display:block;white-space:nowrap}.mpl small b{display:inline;font:inherit;color:#f0c766}
+.sel .mpl{pointer-events:none}
+.rgs{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:20px}.rgs em{font:700 12px/1 "Zen Kaku Gothic New",sans-serif;color:#1a1210;background:#e2b250;padding:3px 6px;margin-left:7px;vertical-align:2px}.rgn{font:700 13px/1.2 "Zen Kaku Gothic New",sans-serif;white-space:nowrap}.rgn .n{font-size:22px;color:#f0c766;margin-right:6px}.rgb{margin:0 0 9px}
+.nc.rno:not(.q) .a{filter:grayscale(1) brightness(.5)}
+.rgs em{white-space:nowrap;text-shadow:none;font-style:normal}.rgs>:first-child{white-space:nowrap}
