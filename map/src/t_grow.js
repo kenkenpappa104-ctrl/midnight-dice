@@ -1,0 +1,26 @@
+// 昇格・札みがき・合体の試験：node map/src/t_grow.js（約10秒）。引数に置き場所を渡すと、画面も撮る
+const {chromium}=require('playwright'),path=require('path'),U='file://'+path.join(__dirname,'../index.html'),OUT=process.argv[2];let ng=0;const ok=(n,v,x='')=>{if(!v)ng++;console.log(v?'よし':'だめ',n,v?'':JSON.stringify(x))};
+(async()=>{const b=await chromium.launch(),open=async(w,h)=>{const g=await(await b.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:true})).newPage();g.setDefaultTimeout(6000);g.on('pageerror',e=>ok('不具合',0,e.message+(e.stack||'').split('\n')[1]));await g.goto(U);await g.waitForTimeout(400);await g.evaluate(()=>{S.intro=1;S.spd=30;S.tut=new Proxy({},{get:()=>1});ACT.begin()});await g.waitForFunction(()=>$('.mview')&&!$('#wipe').className&&!busy);return g};
+await Promise.all([
+(async()=>{const g=await open(390,844),r=await g.evaluate(()=>{const o={};
+ // 決まり：合体の結果は、主でなく、上の★か同じくらい。どの普通のノクトも、★4まではどこかの組で呼べるか
+ const N0=SP.filter(s=>!BSS.has(s.id)).map(s=>s.id),hit=new Set();o.boss=[];for(const a of SP.map(s=>s.id))for(const c of SP.map(s=>s.id))if(a<c){const f=fuseRes(a,c);if(BSS.has(f))o.boss.push([a,c,f]);hit.add(f)}o.cnt=hit.size;
+ S.own={0:N(20),4:N(10),8:N(1)};S.party=[0,4,8];const p1=pow(0),h1=maxHP();S.own[0].up=2;o.pw=pow(0)/p1;o.hp=maxHP()-h1;o.en=mkE(0,5,0).max;S.own[0].up=0;o.en2=mkE(0,5,0).max;delete S.own[0].up;
+ S.own[0].pm={0:6,200:3,1:9};S.own[0].up=99;S.own[0].ex=['ないふだ',1];const d=dec(enc()).own[0];o.fix=[d.up,JSON.stringify(d.pm),d.ex];
+ S.own[0]=N(20);S.own[0].pm={0:6};o.dk=deck().find(k=>k.k==='0:0').pip;o.lt=learn(0)[0][1];
+ // まれな旅人
+ S.clear=3;const R=new Set();let q=0;for(let i=0;i<600;i++){S.mp.w=[];newW(i%3);if(RARE.includes(S.mp.w[0].id)){q++;R.add(S.mp.w[0].id)}}o.rare=[q,R.size];S.clear=1;o.rare0=0;for(let i=0;i<300;i++){S.mp.w=[];newW(0);if(RARE.includes(S.mp.w[0].id))o.rare0++}return o});
+ ok('合体で主は来ない',!r.boss.length,r.boss.slice(0,4));console.log('　　合体で呼べる種類',r.cnt);ok('昇格の力',r.pw>1.1&&r.hp===4&&r.en===r.en2,r);ok('こわれた記録',r.fix[0]>0&&r.fix[0]<5&&r.fix[1]==='{"0":6}'&&r.fix[2]===null,r.fix);ok('みがいた数字が山札に',r.dk===6&&r.lt!==6,r);ok('まれな旅人',r.rare[0]>5&&r.rare[0]<60&&r.rare[1]===4&&!r.rare0,[r.rare,r.rare0])})(),
+...[[390,844,'p'],[360,640,'s'],[844,390,'l']].map(async([w,h,n])=>{const g=await open(w,h),E=(f,a)=>g.evaluate(f,a),sh=async q=>{if(OUT){await g.waitForTimeout(450);await g.screenshot({path:`${OUT}/g${n}${q}.png`})}},tap=async s=>{const e=await g.waitForSelector(s);await e.scrollIntoViewIfNeeded();await e.tap();await g.waitForTimeout(180)},fit=()=>E(()=>[...modal.querySelectorAll('.btn,.gc,.dpick button,.pane')].every(e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1})&&document.documentElement.scrollWidth<=innerWidth);
+ await E(()=>{S.own={0:N(20),4:N(14),8:N(9),12:N(9),16:N(9)};S.own[0].plus=2;S.own[0].up=0;S.coin=6000;S.mp.w=[];S.st.win=0;hub()});await sh(1);const F=[];
+ // 昇格
+ const r0=await E(()=>SP[0].r);await tap('.mmn [data-a=team]');await tap('.nc[data-v="0"]');await sh(2);await tap('[data-a=pro]');F.push(await fit());await sh(3);const c0=await E(()=>S.coin);await tap('#modal .btn.r');await g.waitForTimeout(300);ok(`昇格 ${n}`,await E(([r,c])=>rkO(0)===r+1&&S.own[0].plus===2&&S.coin>=c-PRO[r+1][1]&&S.coin<c,[r0,c0]),await E(()=>[rkO(0),S.coin]));
+ // 札みがき
+ await tap('[data-a=skl]');await tap('[data-v="0:1"][data-a=skm]');await sh(4);const c1=await E(()=>S.coin),p0=await E(()=>learn(0)[0][1]),to=p0===6?5:6;await tap('.skc[data-v="0:0"]');F.push(await fit());await sh(5);await tap(`#modal [data-v="${to}"]`);const m=await E(()=>[S.own[0].pm[0],S.coin,skills(0)[0][1]]);await tap('.skc[data-v="0:0"]');await tap(`#modal [data-v="${p0}"]`);const m2=await E(()=>[S.own[0].pm,S.coin]);ok(`札みがき ${n}`,m[0]===to&&m[2]===to&&m[1]===c1-100&&m2[0]===undefined&&m2[1]===c1-100,[m,m2,c1]);await E(()=>ACT.skm('0:0'));
+ // 合体：素材は残る。二度目は共鳴、値段が上がる
+ await E(()=>ACT.hub());await tap('.mmn [data-a=fuse]');await sh(6);await tap('[data-a=rcp]');const [f,c2,k0,src]=await E(()=>{const f=fuseRes(...fz);return[f,S.coin,Object.keys(S.own).length,fz.slice()]});await sh(7);await tap('[data-a=dofuse]');F.push(await fit());await sh(8);const ex=await E(()=>modal.querySelector('.gc .t').textContent);await tap('#modal .gc');await g.waitForTimeout(500);F.push(await fit());await sh(9);await tap('#modal .btn');
+ const z=await E(f=>[S.own[f]&&SK[S.own[f].ex[0]].n,S.coin,Object.keys(S.own).length,fuC(f)/(FC[SP[f].r]),skills(f).some(k=>k[2]===EXN),dec(enc()).own[f].ex.length],f);ok(`合体 ${n}`,z[0]===ex&&z[1]<c2&&z[2]===k0+1&&z[3]===2&&z[4]&&z[5]===2,[z,ex,k0,c2]);
+ await E(s=>{fz=s;drawFuse()},src);await tap('[data-a=dofuse]');await E(()=>[...modal.querySelectorAll('.btn')][0].click());await g.waitForTimeout(500);const y=await E(f=>[S.own[f].plus,SK[S.own[f].ex[0]].n],f);ok(`もう一度合体で共鳴 ${n}`,y[0]===1&&y[1]===ex,y);await tap('#modal .btn');
+ // やめると、何も減らない
+ await E(s=>{fz=s;drawFuse()},src);const c3=await E(()=>S.coin);await tap('[data-a=dofuse]');await E(()=>[...modal.querySelectorAll('.btn')].at(-1).click());await g.waitForTimeout(150);ok(`合体をやめる ${n}`,await E(([f,c])=>S.coin===c&&S.own[f].plus===1,[f,c3]));ok(`はみ出しなし ${n}`,F.every(Boolean),F)})]);
+await b.close();console.log(ng?`だめ ${ng}件`:'すべてよし');process.exit(ng?1:0)})().catch(e=>{console.log('だめ',e.message.slice(0,300));process.exit(1)});
