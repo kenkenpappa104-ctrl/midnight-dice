@@ -16,7 +16,7 @@ const evoFlush=async()=>{if(evB)return 0;evB=1;let c=0;try{for(const id of Objec
  modal.innerHTML=`<div class="ov evo"><div class="evt">……おや？　${n0}のようすが……</div><div class="evs"><div class="ev0">${pic(A,'')}</div><div class="ev1">${pic(Z,'')}</div></div></div>`;modal.classList.add('on');sfx('all');await picWait(modal);$$('.toast',fx).forEach(n=>n.remove());await new Promise(r=>setTimeout(r,S.spd>1?1900:3000));o.ev=b;save();flash();sfx('win');
  await ask(`<div class="mt">${rs('進化！')}</div><div class="mart evz">${pic(Z,'')}</div><div class="pane"><b>${n0}</b>は、<b style="font-size:20px">${ynm(id,b)}</b>に進化した！<br><span style="font-size:14px">${A===Z?'（進化した姿の絵は、いま準備中だよ）':YEV[id][b+2]+'。'}</span></div>`,[{t:'おめでとう！',c:'r'}])}}finally{evB=0}return c};
 // ノクトの画面に出す、進化の道すじ
-const yEvo=id=>{const o=S.own[id],s=ySt(id);return `<div class="sec">進化</div><div class="yev">${[0,1,2].map(i=>`<div class="${i===s?'on':i>s?'no':''}">${pic(pkS(id,i),'',1)}<b>${i<=s?ynm(id,i):'？？？'}</b><small>${['はじめ','Lv20','Lv40'][i]}</small></div>`).join('<i>▶</i>')}</div>`};
+const yEvo=id=>{const o=S.own[id],s=ySt(id);return `<div class="sec">進化</div><div class="yev">${[0,1,2].map(i=>`<div class="${i===s?'on':i>s?'no':''}">${pic(pkS(id,i),'')}<b>${i<=s?ynm(id,i):'？？？'}</b><small>${['はじめ','Lv20','Lv40'][i]}</small></div>`).join('<i>▶</i>')}</div>`};
 /* 色と属性 */
 [['火','#ef7d52'],['水','#4fb0e6'],['雷','#eeb02c'],['草','#5fb56b'],['夜','#8a7bd4'],['打','#a59a94'],['助','#ec86a8']].forEach((q,i)=>{EL[i].n=q[0];EL[i].c=q[1]});
 /* 札の名まえ */

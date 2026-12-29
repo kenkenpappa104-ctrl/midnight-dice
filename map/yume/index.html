@@ -787,9 +787,13 @@ bg_s1:"art/bg_s1.webp?v=1d3800ef",
 bg_s2:"art/bg_s2.webp?v=3b1ce90f",
 hero:"art/hero.webp?v=0cab2c74",
 n0:"art/n0.webp?v=4b6d47a5",
+n1:"art/n1.webp?v=a1e280a5",
 n11:"art/n11.webp?v=a465e2f6",
 n12:"art/n12.webp?v=8329e0b4",
+n13:"art/n13.webp?v=be41fec9",
 n16:"art/n16.webp?v=5d418d7c",
+n17:"art/n17.webp?v=3d9a1ec3",
+n20:"art/n20.webp?v=8a31a3bf",
 n24:"art/n24.webp?v=de06b349",
 n28:"art/n28.webp?v=60870ad1",
 n31:"art/n31.webp?v=70b98854",
@@ -798,8 +802,10 @@ n39:"art/n39.webp?v=11defa6f",
 n4:"art/n4.webp?v=fdd261b0",
 n42:"art/n42.webp?v=d538a271",
 n46:"art/n46.webp?v=3de01e07",
+n5:"art/n5.webp?v=1cdf6419",
 n7:"art/n7.webp?v=b302b0f6",
 n8:"art/n8.webp?v=346d77d3",
+n9:"art/n9.webp?v=58192bd5",
 navi:"art/navi.webp?v=1fa7ef61",
 none0:"art/none0.webp?v=18513f01",
 none1:"art/none1.webp?v=edf3e53a",
@@ -807,7 +813,7 @@ none2:"art/none2.webp?v=d2fa6d30",
 none3:"art/none3.webp?v=4f1361b1",
 none4:"art/none4.webp?v=36bde30b",
 title:"art/title.webp?v=69a267db"};
-const BUST={"n7":[220,110,560],"n46":[190,310,560],"n42":[90,50,660],"n39":[180,90,640],"n35":[190,40,620],"n31":[260,130,580],"n28":[230,10,650],"n24":[230,120,500],"n16":[180,10,680],"n12":[190,60,600],"n8":[170,110,660],"n11":[330,30,430],"n0":[90,20,760],"n4":[100,60,740],"navi":[150,140,690],"hero":[70,20,720],"none0":[120,150,760],"none1":[120,150,760],"none2":[120,150,760],"none3":[120,150,760],"none4":[120,150,760]};
+const BUST={"n20":[290,300,560],"n17":[220,0,560],"n13":[200,60,580],"n9":[50,50,640],"n5":[60,190,600],"n1":[110,260,560],"n7":[220,110,560],"n46":[190,310,560],"n42":[90,50,660],"n39":[180,90,640],"n35":[190,40,620],"n31":[260,130,580],"n28":[230,10,650],"n24":[230,120,500],"n16":[180,10,680],"n12":[190,60,600],"n8":[170,110,660],"n11":[330,30,430],"n0":[90,20,760],"n4":[100,60,740],"navi":[150,140,690],"hero":[70,20,720],"none0":[120,150,760],"none1":[120,150,760],"none2":[120,150,760],"none3":[120,150,760],"none4":[120,150,760]};
 
 /* ===== 絵の読み込み =====
    PIC[番号] は絵の場所。題字の絵を先に、残りは裏で順に読む。場面が変わるときは picWait で、その場面の絵がそろうのを待つ */
@@ -5834,7 +5840,7 @@ const evoFlush=async()=>{if(evB)return 0;evB=1;let c=0;try{for(const id of Objec
  modal.innerHTML=`<div class="ov evo"><div class="evt">……おや？　${n0}のようすが……</div><div class="evs"><div class="ev0">${pic(A,'')}</div><div class="ev1">${pic(Z,'')}</div></div></div>`;modal.classList.add('on');sfx('all');await picWait(modal);$$('.toast',fx).forEach(n=>n.remove());await new Promise(r=>setTimeout(r,S.spd>1?1900:3000));o.ev=b;save();flash();sfx('win');
  await ask(`<div class="mt">${rs('進化！')}</div><div class="mart evz">${pic(Z,'')}</div><div class="pane"><b>${n0}</b>は、<b style="font-size:20px">${ynm(id,b)}</b>に進化した！<br><span style="font-size:14px">${A===Z?'（進化した姿の絵は、いま準備中だよ）':YEV[id][b+2]+'。'}</span></div>`,[{t:'おめでとう！',c:'r'}])}}finally{evB=0}return c};
 // ノクトの画面に出す、進化の道すじ
-const yEvo=id=>{const o=S.own[id],s=ySt(id);return `<div class="sec">進化</div><div class="yev">${[0,1,2].map(i=>`<div class="${i===s?'on':i>s?'no':''}">${pic(pkS(id,i),'',1)}<b>${i<=s?ynm(id,i):'？？？'}</b><small>${['はじめ','Lv20','Lv40'][i]}</small></div>`).join('<i>▶</i>')}</div>`};
+const yEvo=id=>{const o=S.own[id],s=ySt(id);return `<div class="sec">進化</div><div class="yev">${[0,1,2].map(i=>`<div class="${i===s?'on':i>s?'no':''}">${pic(pkS(id,i),'')}<b>${i<=s?ynm(id,i):'？？？'}</b><small>${['はじめ','Lv20','Lv40'][i]}</small></div>`).join('<i>▶</i>')}</div>`};
 /* 色と属性 */
 [['火','#ef7d52'],['水','#4fb0e6'],['雷','#eeb02c'],['草','#5fb56b'],['夜','#8a7bd4'],['打','#a59a94'],['助','#ec86a8']].forEach((q,i)=>{EL[i].n=q[0];EL[i].c=q[1]});
 /* 札の名まえ */
@@ -5913,7 +5919,7 @@ MTIP.push('「仲間」の画面で、ユメモンを<b>なでて</b>みて。�
    ゆめいろ（色ちがい）S.own[id].sh=1、.so=1で元の色にもどして見せる／なでる .pd=なでた日／連れ歩き／町のごほうび S.yr[地域]=もらった段階／モコロのおくりもの S.yd=日・S.yn=回数 */
 const yDay=()=>{const d=new Date();return d.getFullYear()*1e4+(d.getMonth()+1)*100+d.getDate()};
 /* ゆめいろ：絵はそのまま、画面で色を変える。YHU は、きれいに見える色を選んだもの（ない番号は、番号から決める） */
-const YHU={0:165,4:120,7:95,8:300,11:190,12:120,16:75,24:290,28:290,31:290,35:165,39:290,42:215,46:90},yHue=id=>YHU[id]||[165,75,215,120,290][id%5],yFil=id=>`sepia(.2) hue-rotate(${yHue(id)}deg) saturate(1.45)`;
+const YHU={1:200,5:165,9:240,13:240,17:290,20:200,0:165,4:120,7:95,8:300,11:190,12:120,16:75,24:290,28:290,31:290,35:165,39:290,42:215,46:90},yHue=id=>YHU[id]||[165,75,215,120,290][id%5],yFil=id=>`sepia(.2) hue-rotate(${yHue(id)}deg) saturate(1.45)`;
 let SHW=-1; // いま会っている、ゆめいろの子
 const yOn=id=>SHW===id||!!(S.own[id]&&S.own[id].sh&&!S.own[id].so),yStar=`<g fill="#fff6b8" stroke="#e8a93a" stroke-width="10" paint-order="stroke" stroke-linejoin="round">${[[130,170,1],[860,120,.7],[900,560,.9]].map(([x,y,s])=>`<path class="ysp" transform="translate(${x} ${y}) scale(${s})" d="M0-70Q8-8 70 0 8 8 0 70-8 8-70 0-8-8 0-70z"/>`).join('')}</g>`;
 const yPic=(id,h)=>h.replace('<image ',`<image style="filter:${yFil(id)}" `).replace('</svg>',yStar+'</svg>');
