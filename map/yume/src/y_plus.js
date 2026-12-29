@@ -2,7 +2,7 @@
    ゆめいろ（色ちがい）S.own[id].sh=1、.so=1で元の色にもどして見せる／なでる .pd=なでた日／連れ歩き／町のごほうび S.yr[地域]=もらった段階／モコロのおくりもの S.yd=日・S.yn=回数 */
 const yDay=()=>{const d=new Date();return d.getFullYear()*1e4+(d.getMonth()+1)*100+d.getDate()};
 /* ゆめいろ：絵はそのまま、画面で色を変える。YHU は、きれいに見える色を選んだもの（ない番号は、番号から決める） */
-const YHU={22:120,23:200,26:240,40:200,47:60,1:200,5:165,9:240,13:240,17:290,20:200,0:165,4:120,7:95,8:300,11:190,12:120,16:75,24:290,28:290,31:290,35:165,39:290,42:215,46:90},yHue=id=>YHU[id]||[165,75,215,120,290][id%5],YFX={36:'sepia(.55) hue-rotate(290deg) saturate(1.9)'},yFil=id=>YFX[id]||`sepia(.2) hue-rotate(${yHue(id)}deg) saturate(1.45)`;
+const YHU={22:120,23:200,26:240,40:200,47:60,1:200,5:165,9:240,13:240,17:290,20:200,0:165,4:120,7:290,51:325,52:200,8:300,11:190,12:120,16:75,24:290,28:290,31:290,35:165,39:290,42:215,46:90},yHue=id=>YHU[id]||[165,75,215,120,290][id%5],YFX={36:'sepia(.55) hue-rotate(290deg) saturate(1.9)'},yFil=id=>YFX[id]||`sepia(.2) hue-rotate(${yHue(id)}deg) saturate(1.45)`;
 let SHW=-1; // いま会っている、ゆめいろの子
 const yOn=id=>SHW===id||!!(S.own[id]&&S.own[id].sh&&!S.own[id].so),yStar=`<g fill="#fff6b8" stroke="#e8a93a" stroke-width="10" paint-order="stroke" stroke-linejoin="round">${[[130,170,1],[860,120,.7],[900,560,.9]].map(([x,y,s])=>`<path class="ysp" transform="translate(${x} ${y}) scale(${s})" d="M0-70Q8-8 70 0 8 8 0 70-8 8-70 0-8-8 0-70z"/>`).join('')}</g>`;
 const yPic=(id,h)=>h.replace('<image ',`<image style="filter:${yFil(id)}" `).replace('</svg>',yStar+'</svg>');
