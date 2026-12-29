@@ -8,6 +8,8 @@
 - 全試験は `bash all.sh`（約9分、4本並列。流している間はビルドしない）。`r3.txt:ERR test` と a11 の「停止中の表示」は想定内。r5 は混雑で時間切れになることがあり、`node pwa_t.js` 単独で確かめる
 - 難しさは `node sim.js '{"st":"s16","camp":1}' 回数 greedy|smart` で測る。外伝の目標は greedy（大雑把）約25%、smart（上手）との差はなるべく大きく。主の強さは `f_battle.js` の `SBM`
 
+- `map/` はマップ版（別バージョン）で、別のチャットの担当。こちらからは書きかえない
+
 ## 設定資料集（book/）
 - `book/index.html` は自動生成。キャラ・夜・設定メモ（docs/）を変えたら `cd game && python3 mkbook.py && node mkbook.js` で作り直す。見た目は `game/book.html`。
 - 第三幕の絵：六夜ぶん（n120〜n125・bg_u0〜bg_u5）はすべて組み込み済み。元の絵は `game/img/` の同じ名前の jpg。
