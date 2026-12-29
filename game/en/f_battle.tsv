@@ -491,3 +491,23 @@ HPを減らされずに勝つ	Win without losing HP
 勝	Beat it
 役	Hand+
 手役が上がった！	Your hand went up!
+上へ	Up
+下へ	Down
+思いのまま	Any way
+倍返し！	Double back!
+怒り ⟦0⟧倍	Rage ⟦0⟧x
+矢印は思いのまま！	The arrow is yours!
+怒りが止まった！	The rage stopped!
+逆の矢 	Wrong way 
+矢印 <b>⟦0⟧</b>⟦1⟧	Arrow: <b>⟦0⟧</b>⟦1⟧
+<br>あと⟦0⟧枚で反転	<br>Flips in ⟦0⟧
+怒り ⟦0⟧倍⟦1⟧<br>受けきると⟦2⟧返る	Rage ⟦0⟧x⟦1⟧<br>Block it all: ⟦2⟧ back
+ もう上がらない	 (held)
+気まぐれの矢！ 矢印の<b>向き</b>に数字をつなげよう|上なら大きく、下なら小さく。逆へ進むと傷を負う。弱点を突けば、思いのまま	Fickle Arrow! Chain numbers the way it <b>points</b>|Up means higher, down means lower. Going the wrong way hurts. Hit the weakness to go either way
+気まぐれの矢！ 札を<b>2枚</b>使うたびに反転する|どこで折り返すかを、先に決めておこう	Fickle Arrow! It flips every <b>2 cards</b>|Decide where to turn around before you start
+倍々の怒り！ 攻撃のたびに<b>重くなる</b>|防御で受けきると、たまった怒りが主に返る。弱点を突いたターンは上がらない	Doubling Rage! Each attack gets <b>heavier</b>|Block it completely and the rage goes back to the boss. Hit the weakness and it won't grow that turn
+倍々の怒り！ <b>2.5倍</b>まで上がる|こわいけれど、返せば大きい	Doubling Rage! It climbs to <b>2.5x</b>|Scary, but a huge payback if you return it
+<b>⟦0⟧より⟦1⟧数字</b>で階段がつながる	<b>⟦1⟧ than ⟦0⟧</b> continues the Stairs
+<b>⟦0⟧以外の数字</b>なら階段がつながる	<b>Anything but ⟦0⟧</b> continues the Stairs
+逆	Wrong
+受	Catch

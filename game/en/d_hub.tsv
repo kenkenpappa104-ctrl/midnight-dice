@@ -347,3 +347,7 @@ Lv⟦0⟧を超えた仲間は、今夜だけLv⟦1⟧になる	Allies above Lv�
 止まったマスの種類が、絵になって窓に入る。三つたまると判定。そろえば<b>金のお宝</b>、二つならコイン、ばらばらなら少し回復<br>戦い：敵・強敵・罠・舞台<br>宝：宝箱・闇市・賭場<br>ひと休み：そのほか	Each space you land on puts a picture in a window. Three pictures decide. All the same: <b>Gold Treasure</b>. Two the same: coins. All different: a small heal<br>Fight: Enemy, Elite, Trap, Stage<br>Riches: Chest, Night Market, Gambling Den<br>Rest: everything else
 歩いた手役	A Hand of Steps
 進んだマスの数が、札として一枚たまる。四枚で手役になる<br>ペア：コイン<br>続き3枚・ツーペア：銅のお宝<br>スリーカード：銀のお宝<br>最高の役（同じ数字4枚か、続き4枚）：<b>金のお宝</b>	The number of spaces you move becomes a card. Four cards make a hand<br>Pair: coins<br>Run of 3, Two Pair: Bronze Treasure<br>Three of a Kind: Silver Treasure<br>Top Hand (four of a kind or a run of 4): <b>Gold Treasure</b>
+上か、下か	Up or Down
+矢印が「上」か「下」を向く。前のターンに進んだ数より、矢印のほうの数で進むと、恋文が1通たまる。はずれても減らない。3通たまると、「HPを大きく回復」か「<b>銀のお宝</b>」を選べる	An arrow points up or down. Move by a number on the arrow's side of the number you moved last turn, and you collect 1 love letter. You never lose any for missing. At 3, choose a big HP recovery or a <b>Silver Treasure</b>
+二つの賽	Two Dice
+サイコロを二つ振り、どちらの数で進むかを選べる<br>合計が7：見のがされて、そのターンは数えない<br>ぞろ目：用心棒に見つかり、進んだ先で強敵と戦う<br>カードで進めば、どちらも起きない	Roll two dice and choose which number to move<br>Total of 7: you slip by, and the turn isn't counted<br>Doubles: the bouncer spots you, and you fight an elite where you land<br>Move with a card, and neither happens
