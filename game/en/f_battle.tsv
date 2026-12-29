@@ -535,3 +535,22 @@ HPを減らされずに勝つ	Win without losing HP
 親の総取り！ どちらの<b>勝負</b>にするか選ぼう|勝てば1.5倍、負ければHPを取られる。弱点を突けば、かならず勝ち	House Takes All! Choose which <b>bet</b> to play|Win for 1.5x damage, lose and pay HP. Hitting the weakness always wins
 親の総取り！ <b>倍がけ</b>ができるようになった|勝てば2倍。負けも2倍。受けるかどうかは、キミしだい	House Takes All! Now you can <b>double down</b>|Win for 2x, but losing doubles, too. Whether to take it is up to you
 賭	Bet
+この主は、<b>三つの章</b>で戦う。一の章と二の章では、キミの仲間の<b>癖</b>をまねてくるぞ。	This boss fights in <b>three chapters</b>. In chapters one and two, it copies your own allies' <b>quirks</b>.
+まねた癖は、弱点を突いても解けない。<b>癖の持ち主の札を2枚</b>使えば、そのターンは解ける。	Hitting its weakness won't undo a copied quirk. Play <b>2 cards of the quirk's owner</b> and it's undone for that turn.
+HPが40%を切ると、三の章だ。主だけの<b>いましめ</b>が、いちばん重くなる。心してかかりたまえ。	Below 40% HP comes chapter three. The boss's very own <b>Warning</b> weighs heaviest then. Steel yourself.
+もう一度押すと、<b>『⟦0⟧』</b>が起きる	Press again to wake <b>⟦0⟧</b>
+⟦0⟧⟦1⟧ダメージ⟦2⟧⟦3⟧⟦4⟧⟦5⟧	⟦0⟧⟦1⟧ damage⟦2⟧⟦3⟧⟦4⟧⟦5⟧
+いまは使えない</b>	Can't be used now</b>
+逆らう：主の攻撃2倍</b>	Defy: boss attack 2x</b>
+解	Key
+その数字は、海にあずけてある<br>	That number is in the sea<br>
+とりもどせば、使えるようになる	Take it back to use it again
+まっすぐ歩け<br>	Walk Straight<br>
+逆らえるのは、1ターンに1度だけ	You can only defy it once per turn
+いましめ	Warning
+はじめ	Start
+三の章（HP40%以下）	Ch. 3 (40% HP or less)
+HP半分以下	Half HP or less
+⟦0⟧<br><b>弱点では解けない</b>。癖の持ち主の札を2枚使うか、奥義で、そのターンだけ解ける。	⟦0⟧<br><b>Weakness won't undo it</b>. Play 2 cards of the quirk's owner, or use an Ultimate, to undo it for that turn.
+<b>⟦0⟧：⟦1⟧</b>（⟦2⟧の癖）⟦3⟧<br>⟦4⟧	<b>⟦0⟧: ⟦1⟧</b> (⟦2⟧’s quirk) ⟦3⟧<br>⟦4⟧
+ いま	 now

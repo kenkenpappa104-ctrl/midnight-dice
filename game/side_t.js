@@ -216,6 +216,74 @@ const X={s1:{boss:51,name:'プリムラ',tro:'g2',gim:async(g,E,W,ok,n)=>{
   ok('弱点で火が消える',await E(async()=>{B.en=9;B.busy=0;const e=B.es[0],i=B.h.findIndex(k=>!k.br),k=B.h[i];k.s='i1';k.fz=0;const h=e.hp;e.bl=0;await playC(i);e.hp=h;upd();return brN()===0&&!$('.hand .gc.br')}));
   let bad=0;for(let i=0;i<5;i++){await nx();if(await E(()=>brN()!==1||[...B.dr,...B.di].some(k=>k.br)))bad++}ok('火は手札だけ、毎ターン1枚',!bad,bad);
   await E(()=>{B.es[0].ph=1;return 1});const c=await nx();ok('後半は2枚',c[2]===2,c.join());await g.screenshot({path:'brh'+n+'.png'});await E(()=>{B.es[0].ph=0;return 1});
+}},s28:{boss:126,name:'ドロワ',tro:'j0',gim:async(g,E,W,ok,n)=>{
+  const H=L=>E(L=>{const P=PT();B.busy=0;B.en=30;B.h=L.map(([s,p,o],i)=>({k:'z'+i,s,o:o==null?-1:P[o],pip:p,m:1}));B.die=1;B.es[0].bl=99999;S.run.hp=maxHP();upd()},L);
+  const play=()=>E(async()=>{const z=B.h.length;await playC(0);return z-B.h.length});
+  ok('一の章はルージュの癖',await E(()=>{const G=B.es[0];return G.cp===1&&G.bh===66&&B.h.some(k=>k.tmp)&&/ルージュの札 0\/2/.test($('.blm').innerText)}));
+  await E(()=>{B.lx=[];B.fd=0});await H([['g1',4],['g1',2],['g1',1],['g1',5]]);
+  await play();ok('小さい数字に印',await E(()=>offR(B.h[0])&&!fNo(B.h[0])&&/4以上/.test($('.blm').innerText)));
+  const a0=await E(()=>idmg(B.es[0],{k:'at',m:1,h:1}));await play();
+  ok('逆らうと、攻撃2倍と1.5倍',await E(a0=>B.fd===1&&Math.abs(idmg(B.es[0],{k:'at',m:1,h:1})/a0-2)<.02&&Math.abs(fiM(B.h[1])-1.5)<.01,a0));
+  ok('二度目は使えない',await play()===0&&await E(()=>fNo(B.h[0])&&$$('.gc')[0].classList.contains('off')));
+  await E(()=>{const G=B.es[0];G.fD=1;B.fd=0;B.lx=[];B.wq=0;G.wq=0});await H([['t1',3]]);await play();
+  ok('弱点で、2倍が消える',await E(()=>B.es[0].fD===0&&!B.es[0].rl&&B.wh===1));
+  ok('弱点では、借りた癖は解けない',await E(()=>{const G=B.es[0];G.ft=2;G.fw=0;cut_();return G.ft===2&&!!isG(66)}));
+  await E(()=>{const G=B.es[0];G.oc=0;B.lx=[];B.fd=0;G.ft=2;G.fw=0});await H([['g1',3,0],['g1',4,0],['g1',5]]);await play();
+  ok('持ち主の札1枚で1/2',await E(()=>B.es[0].oc===1&&!!isG(66)));await play();
+  ok('2枚で解ける',await E(()=>B.es[0].rl===1&&!isG(66)&&B.es[0].ft===1&&/は解けた/.test($('.blm').innerText)));
+  const nt=async hp=>{await E(hp=>{const e=B.es[0];e.hp=Math.round(e.max*hp);e.bl=0;B.busy=0;B.ask=1;S.run.hp=99999;B.h=[];ACT.endt();return 1},hp);await W(700);for(let i=0;i<80&&!await E(()=>!!B&&!B.busy&&B.h.length>0);i++)await W(100);await W(200)};
+  await nt(.6);ok('70%で二の章、ロートの癖',await E(()=>{const G=B.es[0];return G.cp===2&&G.bh===108&&!G.ph&&!G.rl&&B.am.length===1&&!B.h.some(k=>k.tmp)}));
+  await nt(.3);ok('40%で三の章',await E(()=>{const G=B.es[0];return G.cp===3&&!G.bh&&G.ph===1&&!gB(108)}));
+  await E(()=>{B.lx=[4];B.fd=0});ok('同じ数字も逆らいになる',await E(()=>offR({s:'g1',pip:4})&&!offR({s:'g1',pip:5})));
+  await E(()=>{B.busy=0;ACT.gim();return 1});await W(400);ok('癖の窓に三つの章',await E(()=>/一の章/.test(modal.innerText)&&/赤い照準/.test(modal.innerText)&&/HP40%以下/.test(modal.innerText)&&$('.ov',modal).scrollWidth<=$('.ov',modal).clientWidth));await g.screenshot({path:'fg'+n+'.png'});await E(()=>ACT.ans(0));await W(300);
+}},s29:{boss:127,name:'ベニーノ',tro:'j1',gim:async(g,E,W,ok,n)=>{
+  ok('約束が三つならぶ',await E(()=>fiQ()===1&&$$('.bet2 .c1 button').length===3));
+  ok('枠が、主の名まえと手札を隠さない',await E(()=>{const a=$('.bet2').getBoundingClientRect(),b=$('.en .nm').getBoundingClientRect(),c=$('.hand').getBoundingClientRect();return a.bottom<=b.top+1&&a.bottom<=c.top&&a.top>=0}));
+  ok('えらぶまで動けない',await E(async()=>{const z=B.h.length,t=B.turn;await playC(0);await ACT.endt();await ACT.ult();return B.h.length===z&&B.turn===t}));
+  await E(()=>{B.es[0].fP=[0,1,2];upd()});await g.click('.bet2 button:nth-child(2)');await W(200);
+  ok('えらぶと枠が消える',await E(()=>!$('.bet2')&&B.es[0].fC.join()==='1'));
+  ok('約束の判定',await E(()=>{const f=(i,q)=>{Object.assign(B,{uc:3,fh:0,lx:[1,2,3],fm:0,fO:[],fz:0},q);return!!prmOK(i)},r=[f(0,{uc:4}),!f(0),f(1),!f(1,{fh:1}),!f(1,{uc:1}),f(2),!f(2,{lx:[2,2]}),f(3,{fm:2}),!f(3,{fm:1}),f(4,{fO:PT()}),!f(4,{fO:PT().slice(1)}),f(5),!f(5,{fz:1})];return r.every(Boolean)}));
+  const q=await E(()=>{const G=B.es[0];G.fC=[1];Object.assign(B,{uc:3,fh:1});const a=altA1(G,127);fiE();const b=altA1(G,127),n1=G.fN;G.fP=[1];G.fC=[1];B.fh=0;fiE();const n2=G.fN;fiP();return[a,b,n1,n2,B.fg,fiM({s:'g1',pip:1})]});
+  ok('破ると+15%、守ると次に1.4倍',Math.abs(q[1]-q[0]-.15)<.001&&!q[2]&&q[3]===1&&q[4]===1&&Math.abs(q[5]-1.4)<.01,q.join());
+  ok('弱点で枝が1本折れる',await E(()=>{const G=B.es[0];G.fB=3;G.fx=0;fiW();fiW();return G.fB===2}));
+  ok('後半は二つえらぶ',await E(()=>{const G=B.es[0];G.ph=1;G.fP=[0,1,2];G.fC=[];B.busy=0;ACT.prm(0);const a=fiQ();ACT.prm(0);ACT.prm(1);ACT.prm(2);const r=a===1&&fiQ()===0&&G.fC.join()==='1,2';G.ph=0;return r}));
+  ok('のびる鼻と増設を借りる',await E(()=>{const G=B.es[0],a=isG(67)===G;G.bh=109;G.wp=[0];const b=gB(109)===G&&Math.abs(altA1(G,109)-1.2)<.01;G.rl=1;const c=!gB(109);G.rl=0;G.bh=67;return a&&b&&c}));
+}},s30:{boss:128,name:'マレア',tro:'j2',gim:async(g,E,W,ok,n)=>{
+  ok('六つの数字がならぶ',await E(()=>fiQ()===2&&$$('.bet2 .c6 button').length===6&&!$('.rcl')));
+  ok('枠が、主の名まえを隠さない',await E(()=>$('.bet2').getBoundingClientRect().bottom<=$('.en .nm').getBoundingClientRect().top+1));
+  await g.click('.bet2 .c6 button:nth-child(4)');await W(200);
+  ok('あずけた数字は使えない',await E(async()=>{B.h[0].pip=4;B.en=9;const z=B.h.length;await playC(0);return fiQ()===0&&B.h.length===z&&fNo(B.h[0])&&!$('.rcl')}));
+  await E(()=>{B.es[0].fV=[2,4,6];upd()});
+  ok('とりもどすボタン',await E(()=>{const r=$('.rcl').getBoundingClientRect(),i=$('.en .it').getBoundingClientRect(),h=$$('.hud>*').map(x=>x.getBoundingClientRect());return/1.75倍/.test($('.rcl').innerText)&&r.right<=i.left+1&&h.every(q=>q.bottom<=r.top||q.left>=r.right||q.right<=r.left)}));await g.screenshot({path:'fr'+n+'.png'});
+  await g.click('.rcl');await W(200);
+  ok('まとめてもどり、強くなる',await E(()=>B.fr===3&&B.es[0].fV.length===0&&Math.abs(fiM({s:'g1',pip:4})-1.75)<.01&&!fNo({s:'g1',pip:4})&&!$('.rcl')));
+  ok('五つで大波',await E(()=>{const G=B.es[0];G.fV=[1,2,3,4];G.fA=0;B.busy=0;ACT.vox(5);const r=G.fW===1&&G.it.k==='big'&&G.it.m===2.4&&/大波/.test($('.it').innerText);fiP();return r&&G.fV.length===0&&!G.fW}));
+  ok('後半は二つずつ',await E(()=>{const G=B.es[0];G.ph=1;G.fA=0;G.fV=[];ACT.vox(1);const a=fiQ();ACT.vox(2);const r=a===2&&fiQ()===0;G.ph=0;return r}));
+  ok('満ち潮と宛先ちがいを借りる',await E(()=>{const G=B.es[0],a=isG(68)===G;G.bh=116;B.bq=[];B.uc=0;const k={s:'t1',pip:1,o:PT()[2],m:1},b=botK(k);G.bo=100;const h=G.hp;rel_(G);const c=h-G.hp===140&&!botK(k);G.rl=0;G.bh=68;return a&&b&&c}));
+}},s31:{boss:129,name:'ポムローズ',tro:'j4',gim:async(g,E,W,ok,n)=>{
+  ok('手札が赤と白に分かれる',await E(()=>B.h.every(k=>k.cl)&&B.h.some(k=>k.cl==='r')&&B.h.some(k=>k.cl==='w')&&$$('.gc.clr').length+$$('.gc.clw').length===B.h.length));
+  const deal=L=>E(async L=>{const G=B.es[0];G.bl=99999;B.busy=0;B.en=30;B.px=0;B.fR=B.fW=0;B.die=1;B.h=L.map(([c,p],i)=>({k:'z'+i,s:'g1',o:-1,pip:p,m:1,cl:c}));const m=fiM(B.h[0]);while(B.h.length)await playC(0);const h=hlf(),px=B.px;S.run.hp=Math.round(maxHP()*.5);const a=S.run.hp;fiE();return[m,h,px,B.px,S.run.hp-a,Math.round(maxHP()*.08)]},L);
+  let q=await deal([['r',2],['w',5],['r',3]]);ok('合計が同じなら、毒が消えて回復',Math.abs(q[0]-1.5)<.01&&q[1]===true&&q[2]===4&&q[3]===0&&Math.abs(q[4]-q[5])<2,q.join());
+  q=await deal([['r',2],['w',5]]);ok('ちがえば、毒が残る',!q[1]&&q[3]===2&&q[4]===0,q.join());
+  ok('毒のダメージは1つ2.5%',await E(()=>{B.px=4;const r=pxD()===Math.round(maxHP()*.1);B.es[0].fx=0;fiW();return r&&B.px===1}));
+  ok('後半は、どちらかが1枚',await E(()=>{const G=B.es[0];G.ph=1;B.h=[1,2,3,4,5].map(i=>({k:'y'+i,s:'g1',o:-1,pip:i,m:1}));fiH();const c=B.h.filter(k=>k.cl==='r').length;G.ph=0;upd();return c===1||c===4}));
+}},s32:{boss:130,name:'クリスタリナ',tro:'j5',gim:async(g,E,W,ok,n)=>{
+  const r=await E(async()=>{const G=B.es[0],o=[];G.bl=99999;B.busy=0;B.en=60;B.die=1;S.run.hp=maxHP();o.push(G.fS,shM({pip:3}),shM({pip:6}),shM({pip:2}));B.h=[3,4,5,6,1].map((p,i)=>({k:'z'+i,s:'g1',o:-1,pip:p,m:1}));for(let i=0;i<4;i++){await playC(0);o.push(G.fX?'X':G.fS)}o.push(shM({pip:1}));return o});
+  ok('ぴったり1.5倍、はみ出すと弱い',r[0]===3&&r[1]===1.5&&Math.abs(r[2]-.55)<.01&&r[3]===1,r.join());
+  ok('3→4→5→6で割れる',r.slice(4).join()==='4,5,6,X,1.6',r.join());
+  ok('弱点で、ひとつ広がる',await E(()=>{const G=B.es[0];G.fX=0;G.fS=3;G.fx=0;fiW();fiW();return G.fS===4}));
+  ok('後半は1から',await E(()=>{const G=B.es[0];G.ph=1;fiP();const a=G.fS;G.ph=0;fiP();return a===1&&G.fS===3}));
+  ok('十二の鐘と六枚の翼を借りる',await E(()=>{const G=B.es[0],a=isG(70)===G;G.bh=112;G.wg=6;const b=Math.abs(altD(G)-.4)<.01;rel_(G);const c=G.wg===0&&altD(G)===1.4;G.rl=0;G.bh=70;delete G.wg;upd();return a&&b&&c}));
+}},s33:{boss:131,name:'マティーナ',tro:'j6',gim:async(g,E,W,ok,n)=>{
+  ok('起こす札をえらぶ',await E(()=>fiQ()===3&&/起こす札をえらぶ/.test($('.info').innerText)));
+  ok('えらぶまで終われない',await E(async()=>{const t=B.turn;await ACT.endt();return B.turn===t&&!B.busy}));
+  const z=await E(()=>[B.h.length,B.h.length+B.dr.length+B.di.length]);
+  await E(()=>{const i=B.h.findIndex(k=>!k.tmp);ACT.card(B.h[i].u)});ok('一度目は、たしかめる',await E(z=>B.h.length===z&&/もう一度押すと/.test($('.info').innerText),z[0]));await g.screenshot({path:'fw'+n+'.png'});
+  await E(()=>ACT.card(B.h[B.sel].u));ok('札が消え、残りが強くなる',await E(z=>B.h.length+B.dr.length+B.di.length===z-1&&fiQ()===0&&Math.abs(fiM({s:'g1',pip:1})-1.05)<.001,z[1]));
+  ok('朝日は7ターン目の終わり',await E(()=>{const G=B.es[0],t=B.turn;G.fT=0;B.turn=6;S.run.hp=maxHP();fiE();const a=S.run.hp===maxHP();B.turn=7;fiE();const b=maxHP()-S.run.hp===sunD();B.turn=t;return a&&b}));
+  ok('弱点で、朝が遠のく（3回まで）',await E(()=>{const G=B.es[0],a=sunN(G);for(let i=0;i<5;i++){G.fx=0;fiW()}return sunN(G)===a+3}));
+  ok('後半は2枚',await E(()=>{const G=B.es[0];G.ph=1;fiH();const a=G.fK;G.ph=0;G.fK=0;return a===2}));
+  ok('つぎはぎのお話を借りる。倒しても立ち上がらない',await E(()=>{const G=B.es[0];return G.bh===71&&(G.pg||[]).length===1&&G.el===SP[G.pg[0]].e&&!!isG(G.pg[0])&&!isA_()}));
 }}};
 const shotM=async(g,n)=>{await g.evaluate(()=>{B.busy=0;B.uc=4;B.wh=0;upd()});await g.waitForTimeout(400);await g.screenshot({path:'mute'+n+'.png'})};
 Object.assign(X,require('./side_x.js'));
@@ -226,7 +294,7 @@ const more=async(b,n,w,h,id)=>{
   const talk=async first=>{const seen=[];for(let k=0;k<20;k++){const s=await E(()=>{if(!$('.scn',modal))return null;const q=$('.box',modal),r=q.getBoundingClientRect(),m=$('.cast .on',modal);return{over:q.scrollHeight>q.clientHeight+1||r.bottom>innerHeight,on:m?SP[+m.dataset.w].n:null,n:$('.nmw',modal).textContent}});if(!s)break;seen.push(s);if(k===first)await shot();const p=await E(()=>$('.pgn',modal)?.textContent);await g.mouse.click(w/2,h-60);await g.waitForFunction(p=>!$('.scn',modal)||$('.pgn',modal)?.textContent!==p,p,{timeout:2500}).catch(()=>{});await W(60)}return seen};
   try{
     await g.goto('file://'+__dirname+'/../midnight-dice.html');await W(300);
-    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1,ko:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
+    await E(k=>{S.intro=1;for(const t of TRO)S.tro[t[0]]=1;S.tro[k.tro]=0;S.clear=2;if(SIDE[k.id].a2){S.clear=6;S.a2=6}S.sd={s0:1};S.dex[50]=2;S.tut={b:1,n:1,bt:1,tw:1,cn:1,bs:1,ko:1,ch:1};for(const i of SIDE[k.id].pt)S.dex[i]=2;hub();stT=1;ACT.stages()},{tro:x.tro,id});await shot();
     ok('一覧に出る',await E(k=>!!$(`.stg.sd[data-v=${k}]:not(.lock) .slh`),id));
     await g.click(`.stg.sd[data-v=${id}]`);await shot();
     ok('説明が収まる',await E(()=>{const o=$('.ov',modal);return o.scrollWidth<=o.clientWidth}));

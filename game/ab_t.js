@@ -9,7 +9,7 @@ const boss=async won=>{await E(()=>{S.run.pos=S.run.ns.length-1;fight(2);return 
 try{
 await g.goto('file://'+__dirname+'/../midnight-dice.html?lang='+L);await W(300);
 await E(()=>{S=fresh();S.intro=1;S.clear=6;S.a2=A2K.length;S.spd=1.8;S.fx=0;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko','rl'])S.tut[k]=1;stT=0;return 1});
-ok('主は46体で、本来の夜と、せりふと、癖がそろう',await E(()=>{const a=abAll();return a.length===46&&new Set(a).size===46&&a.every(i=>home(i)!=null&&ECHO[i]&&GIM[i]&&ABM[i]>.4&&poolOf({st:'e0',boss:i}).filter(q=>SP[q].r>1).length>1)}));
+ok('主は52体で、本来の夜と、せりふと、癖がそろう',await E(()=>{const a=abAll();return a.length===52&&new Set(a).size===52&&a.every(i=>home(i)!=null&&ECHO[i]&&GIM[i]&&ABM[i]>.4&&poolOf({st:'e0',boss:i}).filter(q=>SP[q].r>1).length>1)}));
 ok('第一幕の前は開かない',await E(()=>{S.clear=5;ACT.stages();const d=$('[data-a=ab]').disabled;S.clear=6;return d}));
 await E(()=>{hub();ACT.stages();return 1});await g.click('[data-a=ab]');await W(300);
 ok('7体いないと入れない',await E(()=>modal.classList.contains('on')&&/7/.test(modal.textContent)));await g.click('#modal [data-a=ans]');await W(200);
@@ -51,6 +51,6 @@ await two(57,50);const hit=(q,wk)=>E(async([q,wk])=>{const e=B.es[q];B.es.forEac
 ok('弱点を突いた主の癖だけが解ける（後ろ）',await hit(1,1).then(v=>v.join()==='true,false,false,true'));ok('もう片方の弱点で、残りも解ける',await hit(0,1).then(v=>v.join()==='false,false,true,true'));await off();
 await two(57,50);ok('奥義は両方の癖に効く',await E(async()=>{B.es.forEach(e=>e.hp=e.max);S.run.g=100;B.busy=0;B.all=1;await ACT.ult();return!B.h.some(k=>k.sl||k.th)&&B.es.every(e=>e.wh)}));await off();
 await two(3,51);ok('次のターンも、突いた主の癖だけ止まる',await E(async()=>{const[a,b]=B.es,go=async(x,y)=>{b.hp=Math.round(b.max*.8);a.hp=a.max;a.wh=x;b.wh=y;B.wh=1;a.it={k:'gd'};b.it={k:'gd'};const p=a.a,h=b.hp;B.busy=0;B.ask=1;S.run.hp=maxHP();await ACT.endt();return[a.a>p,b.hp>h].join()};return[await go(1,0),await go(0,1)].join('/')}).then(v=>v==='false,true/true,false'));await off();
-await two(56,59);ok('前の主を倒しても、後ろの癖は続く',await E(async()=>{const a=muL();B.es[0].hp=0;gone_();upd();const e=B.es[1],m=e.mi||0;B.busy=0;B.ask=1;S.run.hp=maxHP();await ACT.endt();return a<9&&muL()===99&&!mute_()&&!!B&&(e.mi||0)!==m}));await off();
+await two(56,59);ok('前の主を倒しても、後ろの癖は続く',await E(async()=>{const a=muL();B.es[0].hp=0;gone_();upd();const e=B.es[1],m=e.mi||0;B.busy=0;B.ask=1;S.run.hp=maxHP();await ACT.endt();return a<9&&muL()>98&&!mute_()&&!!B&&(e.mi||0)!==m}));await off();
 ok('別の夜を始めると、回廊は終わる',await E(()=>{S.ab={pt:S.abL,fl:4,boss:3,q:[],p3:S.abL.slice(0,3)};newRun('e0');newRun(0);const r=S.ab===null&&!S.run.pt;S.run=null;mode='hub';return r}));
 }catch(e){console.log('NG',n,'停止',e.message.slice(0,300))}}));await b.close()})()

@@ -1,6 +1,6 @@
 # 完成品を作る。英語版は、日本語のソースと対訳表（en/*.tsv）から差し替え表を作って、いっしょに入れる
 set -e
-JS="b_art.js c2_story.js c3_talk.js c4_act2.js c5_book.js c6_alt.js c7_last.js c8_act3.js c_data.js d_hub.js e_board.js f_battle.js g_pwa.js"
+JS="b_art.js c2_story.js c3_talk.js c4_act2.js c5_book.js c6_alt.js c7_last.js c8_act3.js c9_first.js c_data.js d_hub.js e_board.js f2_first.js f_battle.js g_pwa.js"
 OUT=../midnight-dice.html; [ "$1" = one ] && OUT=../midnight-dice-one.html  # sh build.sh one で、絵も中に入れた1ファイル版
 python3 mkimg.py $1
 { printf '\n'; cat $JS; } | node tr.js build

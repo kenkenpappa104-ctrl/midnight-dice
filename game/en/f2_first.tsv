@@ -1,0 +1,84 @@
+一の章	Chapter 1
+二の章	Chapter 2
+三の章	Chapter 3
+⟦0⟧：<b>⟦1⟧</b>（⟦2⟧の癖）<br>	⟦0⟧: <b>⟦1⟧</b> (⟦2⟧’s quirk)<br>
+⟦3⟧<br>⟦4⟧の札を2枚使うと、そのターンは解ける	⟦3⟧<br>Play 2 of ⟦4⟧’s cards to undo it for that turn
+いましめ「<b>⟦0⟧</b>」が重くなった<br>	The warning “<b>⟦0⟧</b>” grows heavier<br>
+⟦0⟧が解けた！	⟦0⟧ undone!
+札を4枚使う	Play 4 cards
+守りと回復の札を使わない	Play no Block or healing cards
+同じ数字の札を使わない	Play no two cards of the same number
+三人全員の札を使う	Play cards from all three allies
+0コストの札を使わない	Play no 0-cost cards
+この札は起こせない	You can't wake this card
+『⟦0⟧』が起きた	⟦0⟧ woke up
+まず、約束をえらぼう	Choose a promise first
+まず、海にあずける数字をえらぼう	Choose a number to leave in the sea first
+まず、起こす札をえらぼう	Choose a card to wake first
+大波が来る！	A great wave is coming!
+⟦0⟧つの声がもどった！	⟦0⟧ voices came back!
+海	Sea
+起	Wake
+合	Fit
+大	Big
+赤	Red
+白	Wht
+約束のごほうび 1.4倍	Promise reward 1.4x
+海は、また空に	The sea is empty again
+日の出まで、あと⟦0⟧	Sunrise in ⟦0⟧
+朝日が、のぼる	The morning sun rises
+番人が、目をそらした！	The keeper looked away!
+金の枝が折れた！	A golden branch snapped!
+靴が⟦0⟧に広がった！	The shoe grew to ⟦0⟧!
+朝が、遠のいた！	Morning moved further off!
+逆らった！ 1.5倍	Defied! 1.5x
+つぎの攻撃が2倍	Next attack 2x
+半分こ！	Halves!
+靴が割れた！ 1.6倍	The shoe broke! 1.6x
+ぴったり！ 靴は⟦0⟧	Perfect fit! Shoe: ⟦0⟧
+約束を破った 攻撃+⟦0⟧%	Promise broken: attack +⟦0⟧%
+約束を守った！	Promise kept!
+半分こ！ +⟦0⟧	Halves! +⟦0⟧
+朝日 	Sunrise 
+使える数字なし	No number works
+⟦0⟧以上だけ	⟦0⟧ or higher only
+どの数字でも	Any number
+攻撃2倍	Attack 2x
+もう逆らえない	Can't defy again
+1度は逆らえる	Can defy once
+金の枝⟦0⟧ 攻撃+⟦1⟧%	Branches ⟦0⟧: attack +⟦1⟧%
+約束をえらんでいる	Choosing a promise
+声がもどった ⟦0⟧倍	Voices back ⟦0⟧x
+あずけた数 ⟦0⟧	In the sea: ⟦0⟧
+海は空っぽ	The sea is empty
+赤⟦0⟧／白⟦1⟧⟦2⟧	Red ⟦0⟧ / White ⟦1⟧⟦2⟧
+ 半分こ！	 Halves!
+ 毒⟦0⟧ -⟦1⟧	 Poison ⟦0⟧ -⟦1⟧
+靴は割れた 1.6倍	Shoe broken 1.6x
+靴の大きさ ⟦0⟧	Shoe size ⟦0⟧
+日の出まで ⟦0⟧	Sunrise in ⟦0⟧
+終わりに朝日 -⟦0⟧	Sunrise at end -⟦0⟧
+⟦0⟧は解けた	⟦0⟧ undone
+⟦0⟧<br>⟦1⟧の札 ⟦2⟧/2で解ける	⟦0⟧<br>⟦1⟧’s cards ⟦2⟧/2 to undo
+どの約束をする？	Which promise will you make?
+⟦0⟧守ると次のターン<b>1.4倍</b>、破ると主の攻撃<b>+15%</b>	⟦0⟧Keep it: next turn <b>1.4x</b>. Break it: boss attack <b>+15%</b>
+あと⟦0⟧つえらぶ。	Choose ⟦0⟧ more. 
+どの数字を海にあずける？	Which number goes to the sea?
+⟦0⟧その数字の札は使えなくなる。5つで<b>大波</b>	⟦0⟧Its cards can't be played. At 5, a <b>great wave</b>
+海の中	In sea
+手札⟦0⟧	Hand ⟦0⟧
+とりもどす	Take back
+⟦0⟧倍	⟦0⟧x
+<b>起こす札をえらぶ</b>（あと⟦0⟧枚）	<b>Choose a card to wake</b> (⟦0⟧ left)
+まっすぐ歩け！ <b>前の数字より小さい札</b>は使えない|1ターンに1度だけ逆らえる。あとの札は1.5倍、主のつぎの攻撃は2倍	Walk Straight! No <b>lower number than the last</b>|Defy it once per turn: later cards 1.5x, the boss's next attack 2x
+まっすぐ歩け！ <b>同じ数字</b>も続けて使えない|弱点を突けば、攻撃は2倍にならない	Walk Straight! No <b>same number</b> in a row either|Hit its weakness and the attack isn't doubled
+いい子の約束！ 毎ターン<b>約束</b>をひとつ|守ると次のターン1.4倍。破ると、主の攻撃が上がったままになる	The Good Child's Promise! One <b>promise</b> a turn|Keep it for 1.4x next turn. Break it and its attack stays raised
+いい子の約束！ 約束が<b>2つ</b>になった|弱点を突くと、金の枝が1本折れる	The Good Child's Promise! Now <b>2</b> promises|Hit its weakness to snap off a golden branch
+声をあずける！ 毎ターン<b>数字をひとつ</b>海へ|その数字は使えない。まとめてとりもどすと、強くなる	Leave Your Voice! <b>One number</b> goes to sea each turn|It can't be used. Take them all back to grow stronger
+声をあずける！ <b>2つずつ</b>あずける|5つたまると、大波が来る	Leave Your Voice! Now <b>2 at a time</b>|When 5 build up, a great wave comes
+半分こ！ <b>赤い札</b>は1.5倍、でも毒がたまる|赤と白の数字の合計を同じにすると、毒が消えて回復	Going Halves! <b>Red cards</b> are 1.5x but add poison|Match the red and white totals to cure it and heal
+半分こ！ どちらかの色が<b>1枚だけ</b>|弱点を突くと、毒が3つ抜ける	Going Halves! <b>Only 1</b> of one color|Hit its weakness to remove 3 poison
+靴の大きさ！ <b>ぴったりの数字</b>は1.5倍|靴がひとつ大きくなる。はみ出した数字は弱くなる	Shoe Size! <b>A perfect fit</b> is 1.5x|The shoe grows by 1. Numbers that stick out are weaker
+靴の大きさ！ 靴が<b>1から</b>始まる|弱点を突くと、ひとつ広がる	Shoe Size! The shoe starts <b>at 1</b>|Hit its weakness to grow it by 1
+めざまし！ 毎ターン<b>1枚起こす</b>|その札は消え、残りの札は5%ずつ強くなる。7ターン目に朝日が来る	Wake-Up Call! <b>Wake 1 card</b> every turn|It's gone, and the rest grow 5% stronger. The sun comes on turn 7
+めざまし！ <b>2枚ずつ</b>起こす|弱点を突くと、朝が1ターン遠のく	Wake-Up Call! <b>Wake 2</b> each turn|Hit its weakness to put morning off by 1 turn

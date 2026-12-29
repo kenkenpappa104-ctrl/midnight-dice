@@ -1,7 +1,7 @@
 // 設定資料集を作る。node mkbook.js → ../book/index.html。ゲームのデータと docs の設定メモを読む（絵の小さい版は mkbook.py）
 const fs=require('fs'),vm=require('vm'),d=__dirname+'/';
 const D=new Proxy(function(){},{get:(t,k)=>k===Symbol.toPrimitive?()=>0:k===Symbol.iterator?function*(){}:k==='then'?undefined:D,set:()=>true,apply:()=>D});
-const src=['c2_story.js','c3_talk.js','c4_act2.js','c5_book.js','c6_alt.js','c7_last.js','c8_act3.js','c_data.js','d_hub.js','e_board.js','f_battle.js'].map(f=>fs.readFileSync(d+f,'utf8')).join('\n').replace(/^((?:let [\w=\[\]]+;)?)const /gm,'$1var ').replace(/\/\* ===== 起動[\s\S]*/,'').replace("document.addEventListener('click'","D.x('click'").replace(/^let /gm,'var ');
+const src=['c2_story.js','c3_talk.js','c4_act2.js','c5_book.js','c6_alt.js','c7_last.js','c8_act3.js','c9_first.js','c_data.js','d_hub.js','e_board.js','f2_first.js','f_battle.js'].map(f=>fs.readFileSync(d+f,'utf8')).join('\n').replace(/^((?:let [\w=\[\]]+;)?)const /gm,'$1var ').replace(/\/\* ===== 起動[\s\S]*/,'').replace("document.addEventListener('click'","D.x('click'").replace(/^let /gm,'var ');
 const g={matchMedia:()=>({matches:false,addEventListener(){}}),innerWidth:390,innerHeight:844,addEventListener(){},location:{search:''},navigator:{},console,Math,JSON,Promise,D,Object,setTimeout:()=>0,document:D,window:{},localStorage:{getItem:()=>null,setItem(){}},PIC:{},BUST:{},IC:{},ART:{push(){}}};
 for(const k of['K','W','R','E','G','STAR','COIN','NAVI','NAVIUP'])g[k]='';for(const k of['pk','pic','art','die','l','p','c','mir'])g[k]=()=>'';
 vm.createContext(g);vm.runInContext(src,g);const x=c=>vm.runInContext(c,g);
@@ -34,4 +34,4 @@ const data={side:sd,EL:EL.map(e=>[e.n,e.c]),PERS,ch,nights,act3,V,hero:x('HEROSK
 for(const a of act3)a.in=!!V[a.pic];
 const out=fs.readFileSync(d+'book.html','utf8').replace('/*DATA*/',()=>JSON.stringify(data).replace(/</g,'\\u003c'));
 fs.writeFileSync(d+'../book/index.html',out);
-const miss=ch.filter(c=>c.g<3&&!c.m).map(c=>c.n);console.log('キャラ',ch.length,'夜',nights.length,'第三幕',act3.length,'外伝の案',sd.length,'英名なし',ch.filter(c=>!c.en).length,'メモなしの主',miss.join('・'),Math.round(out.length/1024)+'KB');
+const miss=ch.filter(c=>c.g<3&&!c.m).map(c=>c.n);console.log('キャラ',ch.length,'夜',nights.length,'第三幕',act3.length,'外伝29〜34',sd.length,'英名なし',ch.filter(c=>!c.en).length,'メモなしの主',miss.join('・'),Math.round(out.length/1024)+'KB');
