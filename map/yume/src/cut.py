@@ -1,0 +1,49 @@
+# ユメモンの絵の切り抜き：python3 map/yume/src/cut.py 名まえ 元の絵 [名まえ 元の絵 …]
+# 無地のうすいグレーの背景を抜き、体の大きさをそろえて map/yume/art/名まえ.webp（900×900）に書く。元の絵は src/img/名まえ.jpg に残す
+import sys,os
+import numpy as np
+from PIL import Image,ImageFilter
+from scipy import ndimage as nd
+H=os.path.dirname(os.path.abspath(__file__));ART=os.path.join(H,'../art');IMG=os.path.join(H,'img');N=900
+# 閉じたすき間でも、背景でない所（しろ目など）を守る。名まえ:[(x,y)…] は「ここは背景」と教える点（元の絵を1000として）
+HOLE={'n4':[(655,530),(334,536)],'n0':[(683,573)]}
+# 火などの光：[(x,y,半径)…]。うすい光を、すけるように残す
+GLOW={'n0':[(770,455,110)],'n4':[(205,560,75),(785,590,75)]}
+def cut(name,src):
+    im=Image.open(src).convert('RGB').resize((1600,1600),1);a=np.asarray(im).astype('f4')
+    # 背景の色は、ふちから少しずつ変わるので、面でならす
+    h,w,_=a.shape;m=np.zeros((h,w),bool);m[:60]=m[-60:]=1;m[:,:60]=m[:,-60:]=1
+    y,x=np.nonzero(m);y=y[::97];x=x[::97];A=np.c_[np.ones(len(x)),x/w,y/h,(x/w)**2,(y/h)**2,x*y/w/h]
+    Y,X=np.mgrid[0:h,0:w];B=np.stack([np.ones((h,w)),X/w,Y/h,(X/w)**2,(Y/h)**2,X*Y/w/h],-1)
+    bg=np.stack([B@np.linalg.lstsq(A,a[y,x,c],rcond=None)[0] for c in range(3)],-1).astype('f4')
+    d=np.abs(a-bg).max(-1);near=nd.binary_opening(d<7,iterations=1);lab,n=nd.label(near)
+    out=set(np.unique(np.r_[lab[0],lab[-1],lab[:,0],lab[:,-1]]))-{0}
+    size=nd.sum(near,lab,range(n+1))
+    for px,py in HOLE.get(name,[]):
+        k=lab[int(py*1.6),int(px*1.6)]
+        if k: out.add(k)
+        else: print(name,'背景でない点',px,py)
+    # 知らせ：閉じていて、背景と同じ色の大きな所
+    for k in range(1,n+1):
+        if size[k]>500 and k not in out:
+            cy,cx=nd.center_of_mass(lab==k);print(name,'閉じた所',int(cx/1.6),int(cy/1.6),'広さ',int(size[k]))
+    o=np.isin(lab,list(out));fg=~o;fl,k=nd.label(fg);s=nd.sum(fg,fl,range(1,k+1));big=max(s)
+    keep=np.isin(fl,[i+1 for i,v in enumerate(s) if v>max(60,big*.00015)])
+    # 半透明：背景との差で決める（光や水たまりのふちを、やわらかく残す）。体の中は不透明
+    inn=nd.binary_erosion(nd.binary_fill_holes(keep)&keep,iterations=4);al=np.clip((d-3)/22,0,1);al=np.where(inn,1,al)*keep
+    for gx,gy,gr in GLOW.get(name,[]):
+        r_=np.hypot(X/1.6-gx,Y/1.6-gy);g=r_<gr;l2,_=nd.label((o|(d<70))&g);k=set(np.unique(l2[o&g]))-{0};z=nd.binary_dilation(np.isin(l2,list(k)),iterations=1)&g
+        al=np.where(z,np.clip((d-4)/75,0,1)*np.clip((gr-r_)/(gr*.25),0,1),al);inn=inn&~z
+    al=np.asarray(Image.fromarray((al*255).astype('u1')).filter(ImageFilter.GaussianBlur(.7))).astype('f4')/255;al=np.where(inn,1,al)
+    # ふちに残る背景の色を取りのぞく
+    c=np.where(al[...,None]>.02,(a-bg*(1-al[...,None]))/np.maximum(al[...,None],.02),a);c=np.clip(c,0,255)
+    r=Image.fromarray(np.dstack([c,al*255]).astype('u1'),'RGBA')
+    x0,y0,x1,y1=Image.fromarray(((al>.05)*255).astype('u1')).getbbox();s=max(x1-x0,y1-y0);p=int(s*.04);s+=2*p
+    q=Image.new('RGBA',(s,s));q.paste(r.crop((x0,y0,x1,y1)),((s-(x1-x0))//2,s-p-(y1-y0)))  # 足もとをそろえる
+    q=q.resize((N,N),1);os.makedirs(ART,exist_ok=True);os.makedirs(IMG,exist_ok=True);q.save(f'{ART}/{name}.webp',quality=86,method=6)
+    dst=f'{IMG}/{name}.jpg'
+    if os.path.abspath(src)!=dst: Image.open(src).convert('RGB').resize((1400,1400),1).save(dst,quality=88)
+    print(name,os.path.getsize(f'{ART}/{name}.webp')//1024,'KB')
+if __name__=='__main__':
+    a=sys.argv[1:]
+    for i in range(0,len(a),2): cut(a[i],a[i+1])
