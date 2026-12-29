@@ -2,6 +2,10 @@
 exports.P=[
 // セーブは別にする
 ["KEY='midnight-dice-map-v1'","KEY='yumemon-v1'"],["'MDM1.'+btoa","'YM1.'+btoa"],["/^MDM1\\./","/^YM1\\./"],
+// 合体はなし（遊ぶ人の依頼）。お願いの6番「合体する」は選ばれず、とちゅうのセーブからも外す
+["${b('fuse','合体',R.length?`新顔${R.length}`:'',R.length)}",""],["R=recipes().filter(q=>fuC(q.f)<=S.coin),",""],["<li><b>合体</b>：2体の力を合わせて、上の★を呼ぶ。素材の2体はいなくならない。同じ相手をまた呼ぶと、共鳴が上がる。</li>",""],
+["(QU[i][0]!=='qs'||S.clear>=3)","QU[i][0]!=='fus'&&(QU[i][0]!=='qs'||S.clear>=3)"],["if(d.run&&d.run.mp)d.run=null;return d}","if(d.run&&d.run.mp)d.run=null;if(Array.isArray(d.q))d.q=d.q.filter(q=>q&&q.i!==6);return d}"],
+["<b>育成</b>：Lv8で覚醒。Lv6","<b>育成</b>：Lv20とLv40で進化。Lv6"],
 // あとで差し替えるもの
 ["const pk=","let pk="],["const disp=","let disp="],["const tut=","let tut="],
 ["tAv=lv=>TL.filter(l=>lv>=l).length","tAv=lv=>lv>=6?1:0"],["tale=(id,i)=>i?","tale=(id,i)=>1?YTALE(id):i?"],

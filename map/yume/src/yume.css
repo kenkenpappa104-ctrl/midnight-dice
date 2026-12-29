@@ -75,3 +75,7 @@ html,body{background:#232a5c;font-family:"Zen Maru Gothic","Hiragino Maru Gothic
 .dlg .who,.cast{filter:drop-shadow(0 8px 10px #232a5c66)}
 .cast>div:not(.on){filter:brightness(.72) saturate(.8)!important}
 .title .hero::after{height:50%!important;background:linear-gradient(#0000 18%,#6a58b0 52%,#4a4590 62%)!important}
+
+/* 合体がないので、地図のボタンは4つ */
+.mmn button:nth-child(n){grid-column:span 3}
+@media(max-width:350px){.mhud{gap:6px;padding-left:8px;padding-right:8px}.mpl{padding:5px 7px}.mpl b{font-size:13px}.mpl small{font-size:10px}.mhud .hpw{min-width:84px}.hpl>span:first-child{display:none}.hpl .n{font-size:15px}.mhud .coin{padding:0 9px;font-size:16px}}
