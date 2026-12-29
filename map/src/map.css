@@ -22,3 +22,8 @@
 .mmn small{font:700 12px/1 "Zen Kaku Gothic New",sans-serif;color:#d9c79a}.mmn small:empty{display:none}.mmn .nw small{color:#f0c766}
 .mworld{transform-origin:0 0;transition:transform .35s ease-out}.mk{pointer-events:none}.mworld text{pointer-events:none}
 .mhint.big small{grid-column:1/-1;font:700 12px/1.4 "Zen Kaku Gothic New",sans-serif;color:#d9c79a}
+/* 札入れ */
+.skg{justify-content:center}.skc .skl{position:absolute;z-index:3;left:0;right:0;top:32px;font:400 21px/1.2 var(--num);text-align:center;color:#fff;text-shadow:0 0 5px #000,0 1px 3px #000}
+.skc.in::after{content:"札入れ";position:absolute;z-index:3;right:3px;top:44px;padding:3px 7px;font:400 12px/1 var(--disp);color:#1a1210;background:#e2b250}.skc.in::before{box-shadow:inset 0 0 0 4px #f0c766!important}
+.skg .skc:not(.in):not(.off){filter:brightness(.78)}
+.skh{display:flex;align-items:center;gap:8px;margin-bottom:4px}.skh>:first-child{width:84px;flex:none}.skh p{margin:0;font-size:14px;background:#0d0b10b8;padding:7px 12px;flex:1}

@@ -9,6 +9,12 @@ const P=[
 ['c_data.js',"const KEY='midnight-dice-v1'","const KEY='midnight-dice-map-v1'"],   // セーブは必ず別にする
 ['c_data.js',"const fresh=","let fresh="],['c_data.js',"const norm=","let norm="],
 ['c_data.js',"'MD1.'+btoa","'MDM1.'+btoa"],['c_data.js',"/^MD1\\./","/^MDM1\\./"],
+['c_data.js',"const skills=","let skills="],['c_data.js',"const addXP=","let addXP="],
+['c_data.js',"a.push({k:id+':'+i,o:id","a.push({k:id+':'+(s[2]??i),o:id"],
+['e_board.js',"mode='board';capOut();","mode='board';capOut();fixRun();"],
+['d_hub.js',"<div class=\"sec\">カード</div><div class=\"cards\">${skills(id).map((k,i)=>`<button class=\"gc\" data-a=\"cinfo\" data-v=\"${id}:${i}\">${cardH({s:k[0],pip:k[1],o:id,m:pow(id)})}</button>`).join('')}${o.lv<15?`<div class=\"gc off\" style=\"display:grid;place-items:center;text-align:center;font-size:13px\">Lv${o.lv<4?4:o.lv<8?8:15}で<br>新カード</div>`:''}</div>","${skSec(id)}"],
+['d_hub.js',"`Lv${o.lv}！ 新カード「${u.nw}」`","`Lv${o.lv}！ 新しい技「${u.nw}」を覚えた`"],
+['c_data.js',"新カード「${u.nw}」","新しい技「${u.nw}」"],
 ['c2_story.js',"(QU[i][0]!=='qs'||S.clear>=3)","QU[i][0]!=='fus'&&(QU[i][0]!=='qs'||S.clear>=3)"],
 ['d_hub.js',"const tip=","let tip="],['d_hub.js',"const help=","let help="],
 ['d_hub.js',"まだいません。盤で勧誘するか、召喚しよう。","まだいません。地図を歩くノクトに、声をかけてみよう。"],
@@ -32,7 +38,7 @@ JS.forEach(f=>src[f]=rd(f));
 for(const[f,a,b,opt]of P){const n=src[f].split(a).length-1;if(opt&&!n)continue;if(n!==1)die(`${f} に「${a.slice(0,50)}」が ${n} 回`);src[f]=src[f].replace(a,()=>b)}
 // 地図の部分は、起動のすぐ前に入れる
 const BOOT='/* ===== 起動 ===== */';if(src['f_battle.js'].split(BOOT).length!==2)die('起動の印がない');
-const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_map.js');
+const map="const PWA={can:()=>false,ask(){}};\n"+my('m_data.js')+my('m_skill.js')+my('m_map.js');
 src['f_battle.js']=src['f_battle.js'].replace(BOOT,()=>map+BOOT);
 const body=JS.map(f=>src[f]).join('');
 // 絵は、元のゲームの art/ をそのまま使う（版の番号も同じ形なので、控えも共通になる）

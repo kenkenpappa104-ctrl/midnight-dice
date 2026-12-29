@@ -6,3 +6,4 @@
 .mart.ntm{display:none}
 .sel .mhud{visibility:hidden}
 .ov.mls>.mart{position:absolute;left:calc(6px + var(--sl));bottom:8px;width:112px;margin:0}
+.ov.sko .skg{flex-wrap:nowrap}.ov.sko .gc{flex:none}
