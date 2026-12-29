@@ -511,3 +511,27 @@ HPを減らされずに勝つ	Win without losing HP
 <b>⟦0⟧以外の数字</b>なら階段がつながる	<b>Anything but ⟦0⟧</b> continues the Stairs
 逆	Wrong
 受	Catch
+手役	Poker Hand
+⟦0⟧の札を3枚	Play 3 ⟦0⟧ cards
+同じ属性の攻撃を2枚	2 attacks of one element
+同じ数字の札を2枚	2 cards of one number
+数字を上へ、3枚つづける	3 in a row going up
+数字を下へ、3枚つづける	3 in a row going down
+つづけた2枚の合計が7	2 in a row that total 7
+まず、どちらで勝負するかを選ぼう	First, choose which bet to play
+どちらで勝負する？	Which bet will you play?
+勝てばダメージ<b>⟦0⟧倍</b>、負ければ<b>-⟦1⟧</b>	Win: <b>⟦0⟧x</b> Lose: <b>-⟦1⟧</b>
+いまの手札で届く	Your hand can do it
+引く札しだい	Depends on your draw
+倍がけ：⟦1⟧	Double Down: ⟦1⟧
+する	Yes
+しない	No
+親の総取り 	House Takes All 
+キミの勝ち！ ⟦0⟧倍	You win! ⟦0⟧x
+⟦0⟧ <b>⟦1⟧</b><br>⟦2⟧負ければ-⟦3⟧	⟦0⟧ <b>⟦1⟧</b><br>⟦2⟧Lose: -⟦3⟧
+次に⟦0⟧	Next: ⟦0⟧
+倍がけ 	Doubled. 
+勝負を選んでいる	Choosing a bet
+親の総取り！ どちらの<b>勝負</b>にするか選ぼう|勝てば1.5倍、負ければHPを取られる。弱点を突けば、かならず勝ち	House Takes All! Choose which <b>bet</b> to play|Win for 1.5x damage, lose and pay HP. Hitting the weakness always wins
+親の総取り！ <b>倍がけ</b>ができるようになった|勝てば2倍。負けも2倍。受けるかどうかは、キミしだい	House Takes All! Now you can <b>double down</b>|Win for 2x, but losing doubles, too. Whether to take it is up to you
+賭	Bet

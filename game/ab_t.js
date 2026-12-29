@@ -9,7 +9,7 @@ const boss=async won=>{await E(()=>{S.run.pos=S.run.ns.length-1;fight(2);return 
 try{
 await g.goto('file://'+__dirname+'/../midnight-dice.html?lang='+L);await W(300);
 await E(()=>{S=fresh();S.intro=1;S.clear=6;S.a2=A2K.length;S.spd=1.8;S.fx=0;for(const t of TRO)S.tro[t[0]]=1;for(const k of['b','n','bt','tw','cn','bs','ko','rl'])S.tut[k]=1;stT=0;return 1});
-ok('主は40体で、本来の夜と、せりふと、癖がそろう',await E(()=>{const a=abAll();return a.length===40&&new Set(a).size===40&&a.every(i=>home(i)!=null&&ECHO[i]&&GIM[i]&&ABM[i]>.4&&poolOf({st:'e0',boss:i}).filter(q=>SP[q].r>1).length>1)}));
+ok('主は46体で、本来の夜と、せりふと、癖がそろう',await E(()=>{const a=abAll();return a.length===46&&new Set(a).size===46&&a.every(i=>home(i)!=null&&ECHO[i]&&GIM[i]&&ABM[i]>.4&&poolOf({st:'e0',boss:i}).filter(q=>SP[q].r>1).length>1)}));
 ok('第一幕の前は開かない',await E(()=>{S.clear=5;ACT.stages();const d=$('[data-a=ab]').disabled;S.clear=6;return d}));
 await E(()=>{hub();ACT.stages();return 1});await g.click('[data-a=ab]');await W(300);
 ok('7体いないと入れない',await E(()=>modal.classList.contains('on')&&/7/.test(modal.textContent)));await g.click('#modal [data-a=ans]');await W(200);
@@ -37,7 +37,7 @@ for(const i of[2,4,6])await g.click(`.abg .nc:nth-child(${i})`);await g.click('[
 ok('お宝は消え、HPは全快',await E(()=>S.run.rel.length===0&&S.run.hp===maxHP()&&S.run.g===0));
 await boss(0);ok('負けると階の記録が出る',await E(()=>S.ab===null&&S.abm===1&&/2/.test($('.pane',modal).textContent)));await shot(6);
 await g.click('#modal [data-v="1"]');await wait(()=>!!$('[data-a=abin]'));ok('もう一度は、前の七体が選ばれている',await E(()=>abS.length===7&&!S.run));
-ok('主は二体ずつ。重ならず、まんべんなく出る',await E(()=>{S.ab={pt:S.abL,fl:1,boss:-1,b2:-1,q:[]};const c={};let bad=0,p=[];for(let i=0;i<400;i++){abNext();const q=[S.ab.boss,S.ab.b2];if(!abOK(...q)||q.some(x=>!abAll().includes(x))||q[0]===p[0]&&q[1]===p[1])bad++;p=q;q.forEach(x=>c[x]=(c[x]||0)+1)}S.ab=null;const v=abAll().map(i=>c[i]||0);return!bad&&Math.min(...v)>=15&&Math.max(...v)<=26}));
+ok('主は二体ずつ。重ならず、まんべんなく出る',await E(()=>{S.ab={pt:S.abL,fl:1,boss:-1,b2:-1,q:[]};const c={};let bad=0,p=[];for(let i=0;i<400;i++){abNext();const q=[S.ab.boss,S.ab.b2];if(!abOK(...q)||q.some(x=>!abAll().includes(x))||q[0]===p[0]&&q[1]===p[1])bad++;p=q;q.forEach(x=>c[x]=(c[x]||0)+1)}S.ab=null;const v=abAll().map(i=>c[i]||0);return!bad&&Math.min(...v)>=12&&Math.max(...v)<=24}));
 ok('主が一体だった頃の記録には、二体目が補われる',await E(()=>{S.ab={pt:S.abL,fl:4,boss:3,q:[7,11],p3:null};S=norm(JSON.parse(JSON.stringify(S)));const a=S.ab.b2;abBoss();const r=a===null&&abAll().includes(S.ab.b2)&&S.ab.b2!==3&&S.ab.fl===4;S.ab=null;return r}));
 // 二体の癖：両方が働き、弱点で両方が止まり、倒した主の癖だけ消える
 const two=async(x,y)=>{await E(([x,y])=>{S.ab={pt:S.abL,fl:2,boss:x,b2:y,q:[],p3:S.abL.slice(0,3)};S.dex[x]=S.dex[y]=2;newRun('e0');board();S.run.pos=S.run.ns.length-1;fight(2);return 1},[x,y]);await wait(()=>!!$('.skp'));await g.click('.skp');await wait(()=>!!B&&!B.busy&&B.h.length>0)},off=()=>E(()=>{B=null;S.run=null;S.ab=null;modal.className='';mode='hub';return 1});

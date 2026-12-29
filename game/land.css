@@ -75,3 +75,5 @@
 }
 
 .scr:has(.bview)>.hud::before{display:none}
+
+.bet{left:calc(12px + var(--sl,0px));right:calc(var(--pw) + var(--sr) + 12px);bottom:12px}

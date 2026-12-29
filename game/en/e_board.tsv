@@ -290,3 +290,11 @@ HP⟦0⟧回復、疲れたカードも復活	Recover ⟦0⟧ HP and restore tir
 か	 or 
 ⟦1⟧どちらの数で進む？	⟦1⟧Which number will you move?
 合計7。<b>見のがし</b>だ。このターンは数えない。<br>	Total of 7. You <b>slip by</b>. This turn isn't counted.<br>
+「回転盤」のマスが増える。止まれば、針の指す褒美	Adds Wheel spaces. Stop on one for the reward it points to
+止まったマスの絵柄を、三つそろえる	Match three pictures from the spaces you land on
+進んだ数を四つためて、手役を作る	Collect four moves to make a poker hand
+矢印のほうの数で進み、恋文を集める	Move the way the arrow points to collect love letters
+賽を二つ振り、好きなほうで進む	Roll two dice and move by the one you like
+伏せた札が、二枚めくれた。次の卓まで、どちらの遊びにする？<br>	Two face-down cards turn over. Which game will you play until the next Table?<br>
+このターンは数えない	This turn isn't counted
+はじめの<b>卓</b>で、この夜の遊びを選ぶ	Choose tonight's game at the first <b>Table</b>
