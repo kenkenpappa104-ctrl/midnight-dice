@@ -7,7 +7,7 @@ const ySt=id=>{const o=S&&S.own[id];if(!o)return BSS.has(id)?1:0;if(o.ev==null)o
 const pkS=(id,s)=>{if(id===30&&PIC.navi)return PIC['navi'+['','b','c'][s]]?'navi'+['','b','c'][s]:'navi';for(let i=s;i>=0;i--){const k='n'+id+['','b','c'][i];if(PIC[k])return k}return'none'+(SP[id]?SP[id].e:0)};
 pk=id=>pkS(id,ySt(id));
 const ynm=(id,s)=>YEV[id]?YEV[id][s]:'？？？';
-SP.forEach((s,i)=>{if(i>=YN)return;s.d=YNM[i][1].replace(/。?$/,'。');Object.defineProperty(s,'n',{get:()=>ynm(i,ySt(i)),configurable:true})});
+SP.forEach((s,i)=>{if(i>=YN)return;Object.defineProperty(s,'d',{get:()=>{const t=ySt(i);return(t?YEV[i][t+2]:YNM[i][1]).replace(/。?$/,'。')},configurable:true});Object.defineProperty(s,'n',{get:()=>ynm(i,ySt(i)),configurable:true})});
 disp=id=>SP[id].n;
 const eSt=e=>Math.max(stL(e.lv),e.k===2?1:0),artE=e=>pic(pkS(e.id,eSt(e)),''),nmE=e=>ynm(e.id,eSt(e));
 // 進化の場面。見せた数を返す
